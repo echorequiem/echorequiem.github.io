@@ -1,0 +1,20 @@
+{
+  "ad": "Paul de Senneville",
+  "sira": 3,
+  "rol": { "tr": "Besteci", "en": "Composer", "de": "Komponist", "fr": "Compositeur", "es": "Compositor", "it": "Compositore", "pt": "Compositor", "pl": "Kompozytor", "ru": "Композитор", "ja": "作曲家", "zh": "作曲家", "ko": "작곡가" },
+  "aciklama": {
+    "tr": "Fransız besteci ve yapımcı; Mariage d'Amour'un bestecisi. Eserleri telif kapsamında olduğu için burada yalnızca Echo Requiem'in piyano düzenlemelerinin videoları yer alır.",
+    "en": "French composer and producer, the composer of Mariage d'Amour. His works are under copyright, so this page only features videos of Echo Requiem's piano arrangements.",
+    "de": "Französischer Komponist und Produzent, Komponist von Mariage d'Amour. Seine Werke sind urheberrechtlich geschützt; hier gibt es daher nur Videos der Klavierbearbeitungen von Echo Requiem.",
+    "fr": "Compositeur et producteur français, auteur de Mariage d'Amour. Ses œuvres étant protégées par le droit d'auteur, cette page présente uniquement les vidéos des arrangements pour piano d'Echo Requiem.",
+    "es": "Compositor y productor francés, autor de Mariage d'Amour. Sus obras están protegidas por derechos de autor, por lo que aquí solo hay vídeos de los arreglos para piano de Echo Requiem.",
+    "it": "Compositore e produttore francese, autore di Mariage d'Amour. Le sue opere sono protette dal diritto d'autore: qui si trovano solo i video degli arrangiamenti per pianoforte di Echo Requiem.",
+    "pt": "Compositor e produtor francês, autor de Mariage d'Amour. As suas obras estão protegidas por direitos autorais, por isso aqui há apenas vídeos dos arranjos para piano de Echo Requiem.",
+    "pl": "Francuski kompozytor i producent, twórca Mariage d'Amour. Jego utwory są chronione prawem autorskim, dlatego są tu tylko nagrania wideo aranżacji fortepianowych Echo Requiem.",
+    "ru": "Французский композитор и продюсер, автор Mariage d'Amour. Его произведения защищены авторским правом, поэтому здесь есть только видео фортепианных аранжировок Echo Requiem.",
+    "ja": "フランスの作曲家・プロデューサーで、『Mariage d'Amour』の作曲者。作品は著作権で保護されているため、ここでは Echo Requiem によるピアノ編曲の動画のみを紹介しています。",
+    "zh": "法国作曲家、制作人，《Mariage d'Amour》的作曲者。其作品受版权保护，因此这里只收录 Echo Requiem 钢琴改编版的视频。",
+    "ko": "프랑스의 작곡가이자 프로듀서로 《Mariage d'Amour》의 작곡가입니다. 작품이 저작권으로 보호되므로 이곳에는 Echo Requiem의 피아노 편곡 영상만 있습니다."
+  },
+  "baglantilar": { "spotify": "", "appleMusic": "", "youtube": "", "imslp": "" }
+}

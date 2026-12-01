@@ -106,6 +106,9 @@
     "Piano": { tr: "Piyano", en: "Piano", de: "Klavier", fr: "Piano", es: "Piano", it: "Pianoforte", pt: "Piano", pl: "Fortepian", ru: "Фортепиано", ja: "ピアノ", zh: "钢琴", ko: "피아노" },
     "C major": { tr: "Do majör", en: "C major", de: "C-Dur", fr: "Do majeur", es: "Do mayor", it: "Do maggiore", pt: "Dó maior", pl: "C-dur", ru: "до мажор", ja: "ハ長調", zh: "C大调", ko: "다장조" },
     "Prelude": { tr: "Prelüd", en: "Prelude", de: "Präludium", fr: "Prélude", es: "Preludio", it: "Preludio", pt: "Prelúdio", pl: "Preludium", ru: "Прелюдия", ja: "前奏曲", zh: "前奏曲", ko: "전주곡" },
+    "C minor": { tr: "Do minör", en: "C minor", de: "c-Moll", fr: "Do mineur", es: "Do menor", it: "Do minore", pt: "Dó menor", pl: "c-moll", ru: "до минор", ja: "ハ短調", zh: "C小调", ko: "다단조" },
+      "Fugue": { tr: "Füg", en: "Fugue", de: "Fuge", fr: "Fugue", es: "Fuga", it: "Fuga", pt: "Fuga", pl: "Fuga", ru: "Фуга", ja: "フーガ", zh: "赋格", ko: "푸가" },
+      "Arrangement": { tr: "Düzenleme", en: "Arrangement", de: "Bearbeitung", fr: "Arrangement", es: "Arreglo", it: "Arrangiamento", pt: "Arranjo", pl: "Aranżacja", ru: "Аранжировка", ja: "編曲", zh: "改编", ko: "편곡" },
     "Melankolik": { en: "Melancholic", de: "Melancholisch", fr: "Mélancolique", es: "Melancólico", it: "Malinconico", pt: "Melancólico", pl: "Melancholijny", ru: "Меланхоличное", ja: "メランコリック", zh: "忧郁", ko: "우울한" },
   };
   const lang = () => Dil.lang;   // seçili dil ortak menüden (js/dil.js)
@@ -428,6 +431,8 @@
     const plats = PLATFORMS.filter(([k]) => B[k]).map(([k, n]) =>
       `<a class="rq-chip" href="${esc(B[k])}" target="_blank" rel="noopener">${PLATFORM_ICON[k]}<span>${n}</span></a>`).join("");
     const vids = (w.videolar || (w.video ? [w.video] : [])).map((v) => thumb(v, w.baslik)).join("");
+    // indirme dosyası olmayan eser (ör. telifli bir eserin düzenlemesi): dosya bölümü hiç gösterilmez
+    const hasFiles = ["flac", "wav", "mp3", "nota", "midi"].some((k) => f[k]);
     const d = desc(w);
     return `
       <div class="rq-more"><div class="rq-more-in"><div class="rq-detail">
@@ -438,7 +443,7 @@
           ${plats ? `<div class="rq-block"><h4>${esc(L.listen)}</h4><div class="rq-chips">${plats}</div></div>` : ""}
         </div>
         <div class="rq-col">
-          <div class="rq-block"><h4>${esc(L.files)}</h4><ul class="rq-files">${files}</ul></div>
+          ${hasFiles ? `<div class="rq-block"><h4>${esc(L.files)}</h4><ul class="rq-files">${files}</ul></div>` : ""}
         </div>
         ${vids ? `<div class="rq-block rq-wide"><h4>${esc(L.videos)}</h4><div class="rq-videos">${vids}</div></div>` : ""}
       </div></div></div>`;
@@ -451,9 +456,9 @@
     return `
       <article class="rq-work${open ? " open" : ""}" data-id="${esc(w.id)}" data-i="${i}" data-name="${esc(w.baslik)}" style="--d:${(0.07 * n).toFixed(2)}s">
         <div class="rq-row">
-          <button class="rq-cover js-play">
+          <button class="rq-cover ${stream(w) ? "js-play" : "js-more"}">
             ${f.kapak ? `<img src="${esc(f.kapak)}" alt="" loading="lazy">` : `<span class="ph">${esc(w.opus || "♪")}</span>`}
-            <span class="ic">${ICON.play}</span>
+            ${stream(w) ? `<span class="ic">${ICON.play}</span>` : ""}
           </button>
           <button class="rq-name js-more" tabindex="-1">
             <span class="rq-title">${esc(w.baslik)}</span>

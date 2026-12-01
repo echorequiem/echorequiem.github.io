@@ -69,6 +69,47 @@ window.SANATCILAR = [
       "imslp": "https://imslp.org/wiki/Category:Bach,_Johann_Sebastian"
     },
     "eserSayisi": 2
+  },
+  {
+    "id": "paul-de-senneville",
+    "ad": "Paul de Senneville",
+    "sira": 3,
+    "rol": {
+      "tr": "Besteci",
+      "en": "Composer",
+      "de": "Komponist",
+      "fr": "Compositeur",
+      "es": "Compositor",
+      "it": "Compositore",
+      "pt": "Compositor",
+      "pl": "Kompozytor",
+      "ru": "Композитор",
+      "ja": "作曲家",
+      "zh": "作曲家",
+      "ko": "작곡가"
+    },
+    "aciklama": {
+      "tr": "Fransız besteci ve yapımcı; Mariage d'Amour'un bestecisi. Eserleri telif kapsamında olduğu için burada yalnızca Echo Requiem'in piyano düzenlemelerinin videoları yer alır.",
+      "en": "French composer and producer, the composer of Mariage d'Amour. His works are under copyright, so this page only features videos of Echo Requiem's piano arrangements.",
+      "de": "Französischer Komponist und Produzent, Komponist von Mariage d'Amour. Seine Werke sind urheberrechtlich geschützt; hier gibt es daher nur Videos der Klavierbearbeitungen von Echo Requiem.",
+      "fr": "Compositeur et producteur français, auteur de Mariage d'Amour. Ses œuvres étant protégées par le droit d'auteur, cette page présente uniquement les vidéos des arrangements pour piano d'Echo Requiem.",
+      "es": "Compositor y productor francés, autor de Mariage d'Amour. Sus obras están protegidas por derechos de autor, por lo que aquí solo hay vídeos de los arreglos para piano de Echo Requiem.",
+      "it": "Compositore e produttore francese, autore di Mariage d'Amour. Le sue opere sono protette dal diritto d'autore: qui si trovano solo i video degli arrangiamenti per pianoforte di Echo Requiem.",
+      "pt": "Compositor e produtor francês, autor de Mariage d'Amour. As suas obras estão protegidas por direitos autorais, por isso aqui há apenas vídeos dos arranjos para piano de Echo Requiem.",
+      "pl": "Francuski kompozytor i producent, twórca Mariage d'Amour. Jego utwory są chronione prawem autorskim, dlatego są tu tylko nagrania wideo aranżacji fortepianowych Echo Requiem.",
+      "ru": "Французский композитор и продюсер, автор Mariage d'Amour. Его произведения защищены авторским правом, поэтому здесь есть только видео фортепианных аранжировок Echo Requiem.",
+      "ja": "フランスの作曲家・プロデューサーで、『Mariage d'Amour』の作曲者。作品は著作権で保護されているため、ここでは Echo Requiem によるピアノ編曲の動画のみを紹介しています。",
+      "zh": "法国作曲家、制作人，《Mariage d'Amour》的作曲者。其作品受版权保护，因此这里只收录 Echo Requiem 钢琴改编版的视频。",
+      "ko": "프랑스의 작곡가이자 프로듀서로 《Mariage d'Amour》의 작곡가입니다. 작품이 저작권으로 보호되므로 이곳에는 Echo Requiem의 피아노 편곡 영상만 있습니다."
+    },
+    "resim": "eserler/paul-de-senneville/resim.jpg",
+    "baglantilar": {
+      "spotify": "",
+      "appleMusic": "",
+      "youtube": "",
+      "imslp": ""
+    },
+    "eserSayisi": 1
   }
 ];
 window.WORKS = [
@@ -273,6 +314,43 @@ window.WORKS = [
       "spotify": "",
       "appleMusic": "",
       "imslp": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann_Sebastian)"
+    }
+  },
+  {
+    "id": "mariage-damour-c-minor",
+    "sanatci": "paul-de-senneville",
+    "baslik": "Mariage d'Amour (C minor)",
+    "opus": "",
+    "yil": 2026,
+    "calgi": "Piano",
+    "ton": "C minor",
+    "tur": "Arrangement",
+    "sure": "04:29",
+    "lisans": "",
+    "aciklama": {
+      "tr": "The Twelve Keys serisinin ilk videosu: Paul de Senneville'in Mariage d'Amour'u, Echo Requiem'in piyano düzenlemesiyle Do minörde. Eser telifli olduğu için nota ve ses dosyaları paylaşılmaz; düzenlemeyi videodan izleyebilirsin.",
+      "en": "The first video of The Twelve Keys series: Paul de Senneville's Mariage d'Amour in C minor, in Echo Requiem's piano arrangement. The composition is under copyright, so no score or audio downloads are offered; watch the arrangement in the video.",
+      "de": "Das erste Video der Reihe The Twelve Keys: Mariage d'Amour von Paul de Senneville in c-Moll, in der Klavierbearbeitung von Echo Requiem. Das Werk ist urheberrechtlich geschützt, daher gibt es keine Noten- oder Audiodownloads.",
+      "fr": "Première vidéo de la série The Twelve Keys : Mariage d'Amour de Paul de Senneville en do mineur, dans l'arrangement pour piano d'Echo Requiem. L'œuvre étant protégée, aucune partition ni fichier audio n'est proposé au téléchargement.",
+      "es": "El primer vídeo de la serie The Twelve Keys: Mariage d'Amour de Paul de Senneville en do menor, en el arreglo para piano de Echo Requiem. La obra está protegida por derechos de autor, por lo que no se ofrecen partituras ni audio para descargar.",
+      "it": "Il primo video della serie The Twelve Keys: Mariage d'Amour di Paul de Senneville in do minore, nell'arrangiamento per pianoforte di Echo Requiem. L'opera è protetta dal diritto d'autore, quindi spartito e audio non sono scaricabili.",
+      "pt": "O primeiro vídeo da série The Twelve Keys: Mariage d'Amour de Paul de Senneville em dó menor, no arranjo para piano de Echo Requiem. A obra está protegida por direitos autorais, por isso não há partitura nem áudio para baixar.",
+      "pl": "Pierwsze wideo z serii The Twelve Keys: Mariage d'Amour Paula de Senneville'a w c-moll, w aranżacji fortepianowej Echo Requiem. Utwór jest chroniony prawem autorskim, dlatego nuty i nagrania nie są do pobrania.",
+      "ru": "Первое видео серии The Twelve Keys: Mariage d'Amour Поля де Сенневиля в до миноре в фортепианной аранжировке Echo Requiem. Произведение защищено авторским правом, поэтому ноты и аудио для скачивания не предоставляются.",
+      "ja": "シリーズ「The Twelve Keys」の第1弾：ポール・ド・センヌヴィル『Mariage d'Amour』を Echo Requiem のピアノ編曲でハ短調で。作品は著作権で保護されているため、楽譜や音源のダウンロードはありません。",
+      "zh": "The Twelve Keys 系列的第一个视频：Paul de Senneville 的《Mariage d'Amour》，Echo Requiem 钢琴改编，C小调。作品受版权保护，因此不提供乐谱和音频下载。",
+      "ko": "The Twelve Keys 시리즈의 첫 영상: 폴 드 센느빌의 《Mariage d'Amour》를 Echo Requiem의 피아노 편곡으로 다단조에서. 작품이 저작권으로 보호되므로 악보와 음원 다운로드는 제공되지 않습니다."
+    },
+    "dosya": {
+      "kapak": "eserler/paul-de-senneville/mariage-damour-c-minor/kapak.jpg"
+    },
+    "boyut": {},
+    "videolar": [],
+    "baglantilar": {
+      "youtube": "",
+      "spotify": "",
+      "appleMusic": "",
+      "imslp": ""
     }
   }
 ];

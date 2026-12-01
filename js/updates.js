@@ -13,6 +13,26 @@
    ========================================================== */
 window.UPDATES = [
   {
+    id: "eser:mariage-damour-c-minor",
+    date: "2026-12-01",
+    app: "requiem",
+    link: "requiem/paul-de-senneville",
+    text: {
+      tr: "Yeni seri: The Twelve Keys. Paul de Senneville'in Mariage d'Amour'u, 12 farklı tonda piyano düzenlemesi; ilki Do minör.",
+      en: "New series: The Twelve Keys. Paul de Senneville's Mariage d'Amour as a piano arrangement in twelve keys; the first is C minor.",
+      de: "Neue Reihe: The Twelve Keys. Mariage d'Amour von Paul de Senneville als Klavierbearbeitung in zwölf Tonarten; den Anfang macht c-Moll.",
+      fr: "Nouvelle série : The Twelve Keys. Mariage d'Amour de Paul de Senneville arrangé pour piano dans douze tonalités ; la première est do mineur.",
+      es: "Nueva serie: The Twelve Keys. Mariage d'Amour de Paul de Senneville en un arreglo para piano en doce tonalidades; la primera es do menor.",
+      it: "Nuova serie: The Twelve Keys. Mariage d'Amour di Paul de Senneville in un arrangiamento per pianoforte in dodici tonalità; la prima è do minore.",
+      pt: "Nova série: The Twelve Keys. Mariage d'Amour de Paul de Senneville num arranjo para piano em doze tonalidades; a primeira é dó menor.",
+      pl: "Nowa seria: The Twelve Keys. Mariage d'Amour Paula de Senneville'a w aranżacji fortepianowej w dwunastu tonacjach; pierwsza to c-moll.",
+      ru: "Новая серия: The Twelve Keys. Mariage d'Amour Поля де Сенневиля в фортепианной аранжировке в двенадцати тональностях; первая — до минор.",
+      ja: "新シリーズ「The Twelve Keys」：ポール・ド・センヌヴィル『Mariage d'Amour』を12の調でピアノ編曲。第1弾はハ短調。",
+      zh: "新系列 The Twelve Keys：Paul de Senneville 的《Mariage d'Amour》钢琴改编，共十二个调；第一个是C小调。",
+      ko: "새 시리즈 The Twelve Keys: 폴 드 센느빌의 《Mariage d'Amour》를 12개 조성의 피아노 편곡으로. 첫 번째는 다단조입니다.",
+    },
+  },
+  {
     id: "eser:bwv846-fugue",
     date: "2026-11-24",
     app: "requiem",
