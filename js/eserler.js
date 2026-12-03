@@ -68,7 +68,7 @@ window.SANATCILAR = [
       "youtube": "",
       "imslp": "https://imslp.org/wiki/Category:Bach,_Johann_Sebastian"
     },
-    "eserSayisi": 2
+    "eserSayisi": 3
   },
   {
     "id": "paul-de-senneville",
@@ -314,6 +314,52 @@ window.WORKS = [
       "spotify": "",
       "appleMusic": "",
       "imslp": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_major,_BWV_846_(Bach,_Johann_Sebastian)"
+    }
+  },
+  {
+    "id": "bwv847-prelude",
+    "sanatci": "bach",
+    "baslik": "Prelude in C minor",
+    "opus": "BWV 847",
+    "yil": 1722,
+    "calgi": "Piano",
+    "ton": "C minor",
+    "tur": "Prelude",
+    "sure": "01:33",
+    "lisans": "CC BY-SA 4.0",
+    "aciklama": {
+      "tr": "Das Wohltemperierte Klavier I. kitabının ikinci prelüdü: durmadan akan on altılıklar Presto, Adagio ve Allegro bölümleriyle sona varır. Echo Requiem Edition: Echo Requiem tarafından düzenlendi ve notaya alındı.",
+      "en": "The second prelude of The Well-Tempered Clavier, Book I: a stream of sixteenth notes that ends in a Presto, an Adagio and an Allegro. Echo Requiem Edition: edited and engraved by Echo Requiem.",
+      "de": "Das zweite Präludium des Wohltemperierten Klaviers, Teil I: ein Strom von Sechzehnteln, der in Presto, Adagio und Allegro mündet. Echo Requiem Edition: herausgegeben und gesetzt von Echo Requiem.",
+      "fr": "Le deuxième prélude du Clavier bien tempéré, livre I : un flot de doubles croches qui s'achève par un Presto, un Adagio et un Allegro. Echo Requiem Edition : édition et gravure par Echo Requiem.",
+      "es": "El segundo preludio de El clave bien temperado, libro I: una corriente de semicorcheas que termina en un Presto, un Adagio y un Allegro. Echo Requiem Edition: edición y grabado de Echo Requiem.",
+      "it": "Il secondo preludio del Clavicembalo ben temperato, libro I: un flusso di semicrome che si chiude con Presto, Adagio e Allegro. Echo Requiem Edition: curata e incisa da Echo Requiem.",
+      "pt": "O segundo prelúdio de O Cravo Bem Temperado, livro I: um fluxo de semicolcheias que termina em Presto, Adagio e Allegro. Echo Requiem Edition: edição e gravação de Echo Requiem.",
+      "pl": "Drugie preludium z Das Wohltemperierte Klavier, tom I: nieustanny strumień szesnastek, zakończony Presto, Adagio i Allegro. Echo Requiem Edition: opracowanie i skład nutowy Echo Requiem.",
+      "ru": "Вторая прелюдия «Хорошо темперированного клавира», том I: непрерывный поток шестнадцатых, завершающийся Presto, Adagio и Allegro. Echo Requiem Edition: редакция и нотный набор Echo Requiem.",
+      "ja": "『平均律クラヴィーア曲集』第1巻の2番目のプレリュード。16分音符の流れが、プレスト、アダージョ、アレグロへと至ります。Echo Requiem Edition：Echo Requiem による校訂・浄書。",
+      "zh": "《平均律钢琴曲集》第一卷的第二首前奏曲：连绵不断的十六分音符，最后进入急板、柔板和快板。Echo Requiem Edition：由 Echo Requiem 校订并制谱。",
+      "ko": "《평균율 클라비어곡집》 제1권의 두 번째 프렐류드: 쉼 없이 흐르는 16분음표가 프레스토, 아다지오, 알레그로로 마무리됩니다. Echo Requiem Edition: Echo Requiem 교정·사보."
+    },
+    "dosya": {
+      "mp3": "eserler/bach/bwv847-prelude/ses.mp3",
+      "flac": "eserler/bach/bwv847-prelude/ses.flac",
+      "wav": "eserler/bach/bwv847-prelude/ses.wav",
+      "nota": "eserler/bach/bwv847-prelude/nota.pdf",
+      "kapak": "eserler/bach/bwv847-prelude/kapak.jpg"
+    },
+    "boyut": {
+      "mp3": 2225049,
+      "flac": 12108262,
+      "wav": 32684846,
+      "nota": 409005
+    },
+    "videolar": [],
+    "baglantilar": {
+      "youtube": "",
+      "spotify": "",
+      "appleMusic": "",
+      "imslp": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_minor,_BWV_847_(Bach,_Johann_Sebastian)"
     }
   },
   {

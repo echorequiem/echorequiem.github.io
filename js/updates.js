@@ -13,6 +13,26 @@
    ========================================================== */
 window.UPDATES = [
   {
+    id: "eser:bwv847-prelude",
+    date: "2026-12-03",
+    app: "requiem",
+    link: "requiem/bach",
+    text: {
+      tr: "Yeni eser: Bach, Do minör Prelüd, BWV 847. Nota, ses dosyaları ve videosu ücretsiz.",
+      en: "New work: Bach, Prelude in C minor, BWV 847. Score, audio files and video, free of charge.",
+      de: "Neues Werk: Bach, Präludium c-Moll, BWV 847. Noten, Audiodateien und Video, kostenlos.",
+      fr: "Nouvelle œuvre : Bach, Prélude en do mineur, BWV 847. Partition, fichiers audio et vidéo, gratuitement.",
+      es: "Nueva obra: Bach, Preludio en do menor, BWV 847. Partitura, archivos de audio y vídeo, gratis.",
+      it: "Nuovo brano: Bach, Preludio in do minore, BWV 847. Spartito, file audio e video, gratis.",
+      pt: "Nova obra: Bach, Prelúdio em dó menor, BWV 847. Partitura, arquivos de áudio e vídeo, grátis.",
+      pl: "Nowy utwór: Bach, Preludium c-moll, BWV 847. Nuty, pliki audio i wideo, za darmo.",
+      ru: "Новое произведение: Бах, Прелюдия до минор, BWV 847. Ноты, аудиофайлы и видео бесплатно.",
+      ja: "新しい作品：バッハ プレリュード ハ短調 BWV 847。楽譜、音源、動画を無料で公開。",
+      zh: "新作品：巴赫《C小调前奏曲》BWV 847。乐谱、音频和视频均可免费获取。",
+      ko: "새 작품: 바흐 프렐류드 다단조 BWV 847. 악보, 음원, 영상을 무료로 제공합니다.",
+    },
+  },
+  {
     id: "eser:mariage-damour-c-minor",
     date: "2026-12-01",
     app: "requiem",
