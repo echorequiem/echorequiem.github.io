@@ -54,19 +54,26 @@ window.Sfx = (() => {
   }
 
   // ilk kullanıcı etkileşiminde sesi uyandır
-  const unlock = () => { if (init() && ctx.state === "suspended") ctx.resume(); };
+  let unlocked = false, idleT = 0;
+  // Boştayken motor uyutulur: açık bir ses motoru (yankısıyla birlikte) hiç ses
+  // çalmasa bile işlemciyi sürekli meşgul eder; telefonda bu kasma ve pil demekti.
+  const arm = () => { clearTimeout(idleT); idleT = setTimeout(() => { if (ctx && ctx.state === "running") ctx.suspend(); }, 4000); };
+  const unlock = () => { unlocked = true; if (init() && ctx.state === "suspended" && !document.hidden) { ctx.resume(); arm(); } };
   ["pointerdown", "keydown", "touchstart"].forEach((ev) => addEventListener(ev, unlock, { passive: true }));
   // Ses motorunu kurmak (new AudioContext) Windows'ta tarayıcıyı ~150-250 ms dondurur.
   // İlk tıklamada kurulunca bu donma tam panel açılırken oluyordu; bu yüzden motor
   // sayfa daha yüklenirken (sahne belirmeden önce) sessiz/askıda kurulur, ilk
   // tıklamada yalnızca uyandırılır (resume: beklemesiz).
   if (enabled) setTimeout(init, 0);
-  document.addEventListener("visibilitychange", () => {
-    if (!ctx) return;
-    document.hidden ? ctx.suspend() : ctx.resume();
-  });
+  // Sekme gizlenince motor uyur; geri gelince yalnızca bir ses çalınacağı an uyanır.
+  document.addEventListener("visibilitychange", () => { if (ctx && document.hidden) ctx.suspend(); });
 
-  const ready = () => enabled && ctx && ctx.state === "running";
+  const ready = () => {
+    if (!enabled || !ctx || !unlocked || document.hidden) return false;
+    if (ctx.state === "suspended") ctx.resume();
+    arm();
+    return ctx.state !== "closed";
+  };
   const r = (a, b) => a + Math.random() * (b - a);
   const any = (arr) => arr[Math.floor(Math.random() * arr.length)];
 
@@ -163,7 +170,7 @@ window.Sfx = (() => {
       enabled = on;
       try { localStorage.setItem("echo-sound", on ? "on" : "off"); } catch (e) {}
       if (!init()) return;
-      if (ctx.state === "suspended") ctx.resume();
+      if (ctx.state === "suspended") { ctx.resume(); arm(); }
       master.gain.setTargetAtTime(on ? 0.9 : 0, ctx.currentTime, 0.15);
       if (on) setTimeout(() => this.chime(), 60);
     },

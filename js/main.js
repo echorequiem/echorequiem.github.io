@@ -128,7 +128,9 @@
     const k = RIPPLE[kind] || RIPPLE.tap;
     const stretch = R(0.86, 1.1);               // hafif elips
     const rot = R(0, 180);
-    for (let i = 0; i < k.rings; i++) {
+    // telefonda daha az halka: her halka ekran boyu bir katman demek
+    const rings = LITE ? Math.min(k.rings, 2) : k.rings;
+    for (let i = 0; i < rings; i++) {
       const r = document.createElement("span");
       r.className = "ripple";
       const m = k.size * (1 - i * 0.24) * R(0.88, 1.08);
@@ -149,7 +151,13 @@
 
   /* ---------- Ölçüler + su tuvali ---------- */
   const isMobile = () => innerWidth <= 860;
+  // hafif kip: telefon ve dokunmatik cihazlar (süs animasyonları kısılır)
+  const coarse = matchMedia("(pointer: coarse)");
+  let LITE = isMobile() || coarse.matches;
+  let lastW = 0, lastH = 0;
   function measure() {
+    LITE = isMobile() || coarse.matches;
+    lastW = innerWidth; lastH = innerHeight;
     const top = 84, bottom = 60;
     const h = innerHeight - top - bottom;
     const m = isMobile();
@@ -221,6 +229,21 @@
     });
   });
   topbar.querySelector("nav").addEventListener("pointerleave", () => topbar.classList.remove("hovering"));
+
+  // telefon menüsü: bağlantılar, tema ve ses alttan açılan bir sayfada
+  const mMenu = $("mMenu");
+  const setMenu = (on) => {
+    if (on === document.body.classList.contains("menu-open")) return;
+    document.body.classList.toggle("menu-open", on);
+    mMenu.setAttribute("aria-expanded", String(on));
+  };
+  mMenu.addEventListener("click", (e) => { e.stopPropagation(); setMenu(!document.body.classList.contains("menu-open")); Sfx.drop(); });
+  $("mScrim").addEventListener("click", () => setMenu(false));
+  topbar.querySelectorAll("nav a").forEach((a) => a.addEventListener("click", () => setMenu(false)));
+  addEventListener("hashchange", () => setMenu(false));
+  addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && document.body.classList.contains("menu-open")) { setMenu(false); e.stopPropagation(); }
+  }, true);
 
   // daktilo
   async function typeInto(el, text, speed, cancelled = () => false, tick = true) {
@@ -406,7 +429,9 @@
 
   /* ---------- Ortam hareketleri: zerreler, yapraklar, damlalar ---------- */
   (function ambienceSetup() {
-    if (reduceMotion) return;
+    // telefonda zerre, yaprak ve kendiliğinden düşen damlalar yok: sürekli çalışan
+    // bu küçük animasyonlar zayıf ekran kartlarında asıl kasmayı yapıyordu
+    if (reduceMotion || LITE) return;
     const box = $("ambience");
     const few = isMobile();
     for (let k = 0; k < (few ? 4 : 7); k++) {
@@ -454,7 +479,12 @@
   }
 
   let resizeT;
-  addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(measure, 160); });
+  addEventListener("resize", () => {
+    // telefonda klavye ya da adres çubuğu açılıp kapanınca yalnızca yükseklik biraz
+    // değişir: halkaları baştan hesaplamaya gerek yok (her seferinde takılma yapıyordu)
+    if (LITE && innerWidth === lastW && Math.abs(innerHeight - lastH) < 200) return;
+    clearTimeout(resizeT); resizeT = setTimeout(measure, 160);
+  });
 
   /* ---------- Panel ---------- */
   function cacheLead() {
@@ -541,7 +571,7 @@
 
   // ara ara merkezden yayılan sakin bir dalga
   setInterval(() => {
-    if (!away() && !document.hidden && !reduceMotion) ripple(L.px || L.cx, L.py || L.cy, true);
+    if (!away() && !document.hidden && !reduceMotion && !LITE) ripple(L.px || L.cx, L.py || L.cy, true);
   }, 7000);
 
   /* ==========================================================
@@ -830,7 +860,8 @@
     // Sakinken (fare bir aileye değmiyor, panel kapalı) yörünge çok yavaş döner:
     // saniyede ~30 kare gözle ayırt edilmez, işlemci/ekran kartı yükü yarıya iner.
     // Etkileşim başlayınca hemen tam hıza döner.
-    if (!first && hoverIndex < 0 && activeIndex < 0 && now - last < 30) return;
+    // Telefonda her zaman saniyede ~30 kare: yavaş süzülen logolarda fark edilmez.
+    if (!first && (LITE || (hoverIndex < 0 && activeIndex < 0)) && now - last < 30) return;
 
     const dt = Math.min(now - last, 40);
     last = now;

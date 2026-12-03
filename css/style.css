@@ -214,7 +214,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 :root[data-theme="dark"]  .themes [data-set-theme="dark"] { box-shadow: 0 0 0 2px var(--text); }
 
 /* ---------- Yatay kayan görünümler ---------- */
-.views { position: fixed; inset: 0; z-index: 1; overflow: hidden; }
+.views { position: fixed; inset: 0; z-index: 1; overflow: hidden; overflow: clip; }   /* clip: odak ya da kaydırma isteği kabı kaydıramasın */
 .view {
   position: absolute; inset: 0;
   transition: transform var(--slide) var(--ease), opacity .8s var(--ease), visibility 0s linear 0s;
@@ -1210,7 +1210,7 @@ body.has-player .updates { padding-bottom: 190px; }
 
 /* uygulama sayfası: sağdan kayarak gelir */
 .ap-page {
-  position: absolute; inset: 0; z-index: 6; overflow: hidden;
+  position: absolute; inset: 0; z-index: 6; overflow: hidden; overflow: clip;
   background: var(--plain);
   transform: translate3d(100%, 0, 0); visibility: hidden;
   transition: transform .9s var(--ease), visibility 0s linear .9s;
@@ -1413,3 +1413,139 @@ body.show-detail .view-detail.rich .ap-tile { animation: msgIn .8s var(--ease) b
 .rq-artist-links { margin-top: 14px; }
 .rq-artist-desc { margin-top: 24px; max-width: 780px; color: var(--muted); }
 .rq-page .rq { margin-top: 34px; }
+
+/* ==========================================================
+   TELEFON (≤ 860 px): kendine özgü düzen
+   Üstte tek satır: solda geri (ana ekranda marka), sağda dil ve
+   menü; hepsi 44 px, aynı hizada. Bağlantılar, tema ve ses alttan
+   açılan menüde. Çentikli ekranlar için güvenli alan payı.
+   ========================================================== */
+:root { --safe-t: env(safe-area-inset-top, 0px); --safe-b: env(safe-area-inset-bottom, 0px); }
+.m-menu, .m-scrim { display: none; }
+
+@media (max-width: 860px) {
+  :root { --mtop: calc(var(--safe-t) + 66px); --pill: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip), 0 6px 16px var(--shadow); }
+
+  /* üst satır */
+  .topbar {
+    top: calc(var(--safe-t) + 10px); left: 12px; right: 12px; width: auto; height: 44px;
+    transform: none; padding: 0; border-radius: 0; background: none; box-shadow: none;
+    pointer-events: none;
+  }
+  .topbar.glass { background: none; box-shadow: none; }
+  .topbar > .br, .topbar > .hl { display: none; }
+  .topbar .brand {
+    pointer-events: auto; display: flex; align-items: center; height: 44px; padding: 0 18px;
+    border-radius: 999px; font-size: 14px; letter-spacing: .01em;
+    background: linear-gradient(155deg, var(--glass-hi) 0%, transparent 45%), var(--glass-solid);
+    box-shadow: var(--pill);
+    transition: opacity .5s var(--ease), visibility 0s linear 0s;
+  }
+  body.show-detail .topbar .brand, body.show-updates .topbar .brand {
+    opacity: 0; visibility: hidden; transition: opacity .3s var(--ease), visibility 0s linear .3s;
+  }
+  .m-menu {
+    display: grid; place-items: center; pointer-events: auto;
+    position: absolute; top: 0; right: 0; width: 44px; height: 44px; border-radius: 50%;
+    box-shadow: var(--pill); color: var(--text);
+  }
+  .m-menu svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+  .m-menu path { transform-origin: 12px 12px; transition: opacity .3s var(--ease), transform .45s var(--ease); }
+  .m-x { opacity: 0; transform: rotate(-45deg) scale(.6); }
+  body.menu-open .m-open { opacity: 0; transform: rotate(45deg) scale(.6); }
+  body.menu-open .m-x { opacity: 1; transform: none; }
+
+  .rq-lang { top: calc(var(--safe-t) + 10px); right: 64px; }
+  .rq-lang-btn { height: 44px; padding: 0 14px; gap: 7px; box-shadow: var(--pill); }
+  .rq-lang-btn svg:last-child { display: none; }
+
+  .view-detail.rich .back, .upd-back, .view-detail .detail-wrap > .back {
+    position: absolute; top: calc(var(--safe-t) + 10px); left: 12px; z-index: 5;
+    height: 44px; max-width: calc(100% - 150px); padding: 0 18px 0 13px; margin: 0;
+    font-size: 14px; box-shadow: var(--pill);
+  }
+  .back .br, .upd-back .br { display: none; }
+  .ap-back-tx, .rq-back-tx { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  /* içerik üst satırın hemen altından başlar */
+  .detail-wrap, .view-detail.rich .detail-wrap { padding-top: var(--mtop); }
+  .view-detail.rich .detail-inner { padding: 12px 14px 60px; }
+  .ap-scroll { top: var(--mtop); padding: 12px 14px 60px; }
+  .updates { padding: calc(var(--mtop) + 10px) 14px calc(var(--safe-b) + 90px); }
+  .upd-head h2 { font-size: 32px; }
+
+  /* alttan açılan menü */
+  .m-scrim {
+    display: block; position: fixed; inset: 0; z-index: 39;
+    background: rgba(0, 0, 0, .5); opacity: 0; visibility: hidden;
+    transition: opacity .45s var(--ease), visibility 0s linear .45s;
+  }
+  body.menu-open .m-scrim { opacity: 1; visibility: visible; transition: opacity .45s var(--ease), visibility 0s; }
+  body.menu-open .topbar { z-index: 40; }
+  .topbar nav {
+    pointer-events: auto;
+    position: fixed; left: 10px; right: 10px; bottom: calc(var(--safe-b) + 10px);
+    display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    padding: 26px 12px 12px; border-radius: 28px;
+    font-size: 17px; color: var(--text); white-space: normal;
+    background: linear-gradient(155deg, var(--glass-hi) 0%, transparent 45%), var(--glass-solid);
+    box-shadow: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip), 0 -8px 30px rgba(0, 0, 0, .35);
+    transform: translate3d(0, calc(100% + 30px), 0); visibility: hidden;
+    transition: transform .5s var(--ease), visibility 0s linear .5s;
+  }
+  body.menu-open .topbar nav { transform: none; visibility: visible; transition: transform .5s var(--ease), visibility 0s; }
+  .topbar nav::before {
+    content: ""; position: absolute; top: 10px; left: 50%; width: 38px; height: 4px; margin-left: -19px;
+    border-radius: 4px; background: var(--chip-2);
+  }
+  .topbar nav a, .topbar nav a:first-child, .topbar nav a[href="#/requiem"], .topbar nav a[href="#/guncellemeler"] { display: flex !important; }
+  .topbar nav a {
+    flex: 1 1 100%; align-items: center; min-height: 54px; padding: 0 18px;
+    border-radius: 18px; font-weight: 500; opacity: 1 !important; color: var(--text);
+  }
+  .topbar nav a:active { background: var(--chip); }
+  .themes { flex: 1; justify-content: center; gap: 16px; margin-top: 6px; padding: 8px; }
+  .themes button { width: 36px; height: 36px; }
+  .sound { flex: none; width: 52px; height: 52px; margin-top: 6px; }
+  .sound svg { width: 20px; height: 20px; }
+
+  /* ana ekran */
+  .hint { left: 0; right: 0; justify-content: center; bottom: calc(var(--safe-b) + 22px); }
+  .panel { bottom: calc(var(--safe-b) + 12px); }
+  .player { bottom: calc(var(--safe-b) + 10px); }
+
+  /* sanatçı / uygulama başlığı: ortalı ve dengeli */
+  .ap-head { flex-direction: column; align-items: center; text-align: center; gap: 14px; }
+  .ap-head-tx { display: flex; flex-direction: column; align-items: center; }
+  .ap-head h1 { font-size: 30px; }
+  .ap-meta { justify-content: center; }
+  .rq-artist-desc { text-align: center; margin-left: auto; margin-right: auto; font-size: 15px; }
+  .view-detail.rich .hero { justify-content: center; }
+  .view-detail.rich .hero h1 { font-size: 30px; }
+
+  /* eser satırı: ad kesilmesin, iki satıra insin */
+  .rq-row { gap: 10px; padding: 10px 10px 10px 10px; }
+  .rq-title { font-size: 16px; line-height: 1.25; white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .rq-name { gap: 4px; padding: 2px 0; }
+  .rq-sub { font-size: 12.5px; gap: 8px; }
+  .rq-dl, .rq-more-btn { width: 40px; height: 40px; }
+}
+
+/* ---------- telefon ve dokunmatik ekranlar: hafif kip ----------
+   Kalıcı katman (will-change) yok: her biri ekran boyunda ayrı bir
+   resim demekti, telefonun yüksek piksel yoğunluğunda ekran kartı
+   belleğini dolduruyordu. Gölgeler kısa, geçişler daha çabuk. */
+@media (max-width: 860px), (pointer: coarse) {
+  :root { --slide: .8s; }
+  .surface, .view-home, .view-updates, .deep-bg, .accent, .detail-inner, .leaf { will-change: auto; }
+  .ambience { display: none; }
+  .glass { box-shadow: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip), 0 6px 18px var(--shadow); }
+  .rq-work, .ap-tile, .upd-card { box-shadow: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip), 0 4px 12px var(--shadow); }
+  .rq-cover, .ap-shots img { box-shadow: none; }
+  .ap-icon.big { box-shadow: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip); }
+}
+/* dokunmatikte "üstüne gelme" parmak kalkınca takılı kalmasın */
+@media (hover: none) {
+  .ap-tile:hover, .upd-card.has-link:hover, .rq-cover:hover img, .rq-yt:hover img, .ap-shot:hover { transform: none; }
+  [data-bracket]:hover > .br::before, [data-bracket]:hover > .br::after { transform: none; }
+}
