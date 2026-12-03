@@ -1538,7 +1538,15 @@ body.show-detail .view-detail.rich .ap-tile { animation: msgIn .8s var(--ease) b
 @media (max-width: 860px), (pointer: coarse) {
   :root { --slide: .8s; }
   .surface, .view-home, .view-updates, .deep-bg, .accent, .detail-inner, .leaf { will-change: auto; }
-  .ambience { display: none; }
+  .ambience, .accent { display: none; }
+  /* panel tek parça halinde kayar: içindeki öğeler ayrı katman olarak sırayla gelmez */
+  .panel.anim > * { animation: none; will-change: auto; }
+  .panel { scrollbar-width: none; transition: transform .55s var(--ease), opacity .4s var(--ease), visibility 0s linear .55s; }
+  .panel.open { transition: transform .55s var(--ease), opacity .4s var(--ease), visibility 0s linear 0s; }
+  /* eser ayrıntıları: yükseklik her karede yeniden hesaplanmaz, hemen açılıp yumuşakça belirir */
+  body.show-detail .view-detail.rich .ap-tile { animation: none; }
+  .rq-more { transition: none; }
+  .rq-more-in { transition: opacity .35s var(--ease); }
   .glass { box-shadow: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip), 0 6px 18px var(--shadow); }
   .rq-work, .ap-tile, .upd-card { box-shadow: inset 0 1px 0 var(--glass-line), inset 0 0 0 1px var(--chip), 0 4px 12px var(--shadow); }
   .rq-cover, .ap-shots img { box-shadow: none; }

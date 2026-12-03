@@ -70,7 +70,7 @@
     b.addEventListener("pointerleave", () => { if (hoverIndex === i) hoverIndex = -1; });
     b.addEventListener("click", (e) => {
       e.stopPropagation();
-      ripple(nodes[i].x, nodes[i].y);
+      if (!LITE) ripple(nodes[i].x, nodes[i].y);   // telefonda panel açılırken halka yok: iki dev katman demekti
       Sfx.drop(panOf(nodes[i].x));
       activeIndex === i ? closePanel() : openPanel(i);
     });
@@ -540,7 +540,9 @@
     hint.classList.add("hide");
     cacheLead();
     Sfx.open();
-    typeTitle($("pName"), APPS[i].name, 34);
+    // telefonda daktilo yok: her harf paneli baştan yerleştiriyor ve ses çalıyordu
+    if (LITE) { typeTok++; $("pName").classList.remove("typing"); $("pName").textContent = APPS[i].name; }
+    else typeTitle($("pName"), APPS[i].name, 34);
   }
   function closePanel() {
     if (activeIndex >= 0) { nodes[activeIndex].el.classList.remove("active"); Sfx.close(); }
