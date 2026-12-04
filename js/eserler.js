@@ -354,9 +354,11 @@ window.WORKS = [
       "wav": 32684846,
       "nota": 409005
     },
-    "videolar": [],
+    "videolar": [
+      "kUgeUa5mtNk"
+    ],
     "baglantilar": {
-      "youtube": "",
+      "youtube": "https://youtu.be/kUgeUa5mtNk",
       "spotify": "",
       "appleMusic": "",
       "imslp": "https://imslp.org/wiki/Prelude_and_Fugue_in_C_minor,_BWV_847_(Bach,_Johann_Sebastian)"
