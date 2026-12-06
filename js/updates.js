@@ -13,6 +13,26 @@
    ========================================================== */
 window.UPDATES = [
   {
+    id: "eser:mariage-damour-d-minor",
+    date: "2026-12-06",
+    app: "requiem",
+    link: "requiem/paul-de-senneville",
+    text: {
+      tr: "The Twelve Keys'in üçüncü videosu: Mariage d'Amour, Re minörde.",
+      en: "The Twelve Keys, third video: Mariage d'Amour in D minor.",
+      de: "The Twelve Keys, drittes Video: Mariage d'Amour in d-Moll.",
+      fr: "The Twelve Keys, troisième vidéo : Mariage d'Amour en ré mineur.",
+      es: "The Twelve Keys, tercer vídeo: Mariage d'Amour en re menor.",
+      it: "The Twelve Keys, terzo video: Mariage d'Amour in re minore.",
+      pt: "The Twelve Keys, terceiro vídeo: Mariage d'Amour em ré menor.",
+      pl: "The Twelve Keys, trzecie wideo: Mariage d'Amour w d-moll.",
+      ru: "The Twelve Keys, третье видео: Mariage d'Amour в ре миноре.",
+      ja: "The Twelve Keys 第3弾：Mariage d'Amour、ニ短調。",
+      zh: "The Twelve Keys 第三个视频：《Mariage d'Amour》，D小调。",
+      ko: "The Twelve Keys 세 번째 영상: 《Mariage d'Amour》, 라 단조.",
+    },
+  },
+  {
     id: "eser:mariage-damour-csharp-minor",
     date: "2026-12-03",
     app: "requiem",
