@@ -393,9 +393,11 @@ window.WORKS = [
       "kapak": "eserler/paul-de-senneville/mariage-damour-c-minor/kapak.jpg"
     },
     "boyut": {},
-    "videolar": [],
+    "videolar": [
+      "RGaAFDI4XX4"
+    ],
     "baglantilar": {
-      "youtube": "",
+      "youtube": "https://youtu.be/RGaAFDI4XX4",
       "spotify": "",
       "appleMusic": "",
       "imslp": ""
@@ -430,9 +432,11 @@ window.WORKS = [
       "kapak": "eserler/paul-de-senneville/mariage-damour-csharp-minor/kapak.jpg"
     },
     "boyut": {},
-    "videolar": [],
+    "videolar": [
+      "yLvwla2PAw0"
+    ],
     "baglantilar": {
-      "youtube": "",
+      "youtube": "https://youtu.be/yLvwla2PAw0",
       "spotify": "",
       "appleMusic": "",
       "imslp": ""
