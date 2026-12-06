@@ -175,13 +175,13 @@ window.UYGULAMALAR = {
           "ko": "렌더 전 완성 영상 미리보기, 프로젝트 저장, HD 악보 띠 이미지, 10개 인터페이스 언어"
         }
       ],
-      "simge": "uygulamalar/studio/eqo-partitura/simge.png",
+      "simge": "uygulamalar/studio/eqo-partitura/simge.webp",
       "ekranlar": [
-        "uygulamalar/studio/eqo-partitura/ekran1.png",
-        "uygulamalar/studio/eqo-partitura/ekran2.png",
-        "uygulamalar/studio/eqo-partitura/ekran3.png",
-        "uygulamalar/studio/eqo-partitura/ekran4.png",
-        "uygulamalar/studio/eqo-partitura/ekran5.png"
+        "uygulamalar/studio/eqo-partitura/ekran1.webp",
+        "uygulamalar/studio/eqo-partitura/ekran2.webp",
+        "uygulamalar/studio/eqo-partitura/ekran3.webp",
+        "uygulamalar/studio/eqo-partitura/ekran4.webp",
+        "uygulamalar/studio/eqo-partitura/ekran5.webp"
       ],
       "indirmeler": [
         {

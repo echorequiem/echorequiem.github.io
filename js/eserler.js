@@ -20,7 +20,7 @@ window.SANATCILAR = [
       "ko": "작곡가"
     },
     "aciklama": "",
-    "resim": "eserler/echo-requiem/resim.png",
+    "resim": "eserler/echo-requiem/resim.webp",
     "baglantilar": {
       "spotify": "https://open.spotify.com/artist/1RKHAJuPPU7GUhiq7euR1i",
       "appleMusic": "",

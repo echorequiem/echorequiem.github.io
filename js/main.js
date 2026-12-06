@@ -958,7 +958,7 @@
   // kapakların ve logoların o anda çözülmesi kaymanın ortasında takılma yapıyordu.
   const idle = window.requestIdleCallback || ((f) => setTimeout(f, 200));
   setTimeout(() => idle(() => {
-    const urls = [...new Set([...APPS.map((a) => a.logo), "assets/sis.png",
+    const urls = [...new Set([...APPS.map((a) => a.logo), "assets/sis.webp",
       ...(window.WORKS || []).map((w) => w.dosya && w.dosya.kapak).filter(Boolean),
       ...Object.values(window.UYGULAMALAR || {}).flat().map((a) => a.simge).filter(Boolean)])];
     urls.forEach((u, k) => setTimeout(() => { const im = new Image(); im.src = u; warm.push(im); im.decode && im.decode().catch(() => {}); }, k * 120));

@@ -14,7 +14,7 @@
 html { background: var(--bg); }
 body {
   min-height: 100vh; color: var(--text); font: 16px/1.65 "Montserrat", "Noto Sans", "Segoe UI", Arial, sans-serif;
-  background: url("../assets/sis.png") 0 0 / 1000px 1000px, var(--bg);
+  background: url("../assets/sis.webp") 0 0 / 1000px 1000px, var(--bg);
   background-blend-mode: soft-light;
   -webkit-font-smoothing: antialiased;
 }

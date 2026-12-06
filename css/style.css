@@ -823,7 +823,7 @@ body.show-detail .ambience { visibility: hidden; }
 .view-detail.rich { overflow: hidden; overflow: clip; background: var(--plain); transition: transform var(--slide) var(--ease), opacity .8s var(--ease), visibility 0s linear 0s, background-color .8s var(--ease); }
 .view-detail.rich::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background-image: url("../assets/sis.png");   /* 512 px, büyütülünce yumuşak sis; bir kez çözülür, hiç hesaplanmaz */
+  background-image: url("../assets/sis.webp");   /* 512 px, büyütülünce yumuşak sis; bir kez çözülür, hiç hesaplanmaz */
   background-size: 1000px 1000px;
   opacity: var(--fog);
 }/* hafif kenar gölgesi: ortası biraz daha açık */
@@ -1219,7 +1219,7 @@ body.has-player .updates { padding-bottom: 190px; }
 .ap-page.instant { transition: none !important; }
 .ap-page::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background-image: url("../assets/sis.png"); background-size: 1000px 1000px; opacity: var(--fog);
+  background-image: url("../assets/sis.webp"); background-size: 1000px 1000px; opacity: var(--fog);
 }
 .ap-scroll {
   position: absolute; left: 0; right: 0; top: 92px; bottom: 0; overflow-y: auto; overflow-x: hidden;
