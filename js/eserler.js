@@ -467,9 +467,11 @@ window.WORKS = [
       "kapak": "eserler/paul-de-senneville/mariage-damour-d-minor/kapak.jpg"
     },
     "boyut": {},
-    "videolar": [],
+    "videolar": [
+      "Az02rvX9Qog"
+    ],
     "baglantilar": {
-      "youtube": "",
+      "youtube": "https://youtu.be/Az02rvX9Qog",
       "spotify": "",
       "appleMusic": "",
       "imslp": ""
