@@ -1,0 +1,503 @@
+{
+  "ad": "Eqo Legato",
+  "sira": 2,
+  "kisa": {
+    "tr": "Düşen notalarla piyano videosu",
+    "en": "Falling-notes piano video",
+    "de": "Klaviervideo mit fallenden Noten",
+    "fr": "Vidéo de piano à notes tombantes",
+    "es": "Vídeo de piano con notas que caen",
+    "it": "Video di pianoforte con note che cadono",
+    "pt": "Vídeo de piano com notas caindo",
+    "pl": "Wideo fortepianowe ze spadającymi nutami",
+    "ru": "Фортепианное видео с падающими нотами",
+    "ja": "落ちてくる音符のピアノ動画",
+    "zh": "下落音符钢琴视频",
+    "ko": "떨어지는 음표 피아노 영상",
+    "nl": "Pianovideo met vallende noten",
+    "cs": "Klavírní video s padajícími notami",
+    "ro": "Video de pian cu note care cad",
+    "hu": "Zongoravideó hulló hangjegyekkel",
+    "sv": "Pianovideo med fallande toner",
+    "el": "Βίντεο πιάνου με νότες που πέφτουν",
+    "uk": "Фортепіанне відео з нотами, що падають",
+    "id": "Video piano dengan not berjatuhan",
+    "da": "Klavervideo med faldende toner",
+    "nb": "Pianovideo med fallende noter",
+    "fi": "Pianovideo putoavin nuotein",
+    "vi": "Video piano với nốt nhạc rơi",
+    "ms": "Video piano dengan not yang jatuh",
+    "ar": "فيديو بيانو بنوتات متساقطة",
+    "fa": "ویدیوی پیانو با نت‌های فروریزان",
+    "he": "סרטון פסנתר עם תווים נופלים",
+    "hi": "गिरते सुरों वाला पियानो वीडियो",
+    "th": "วิดีโอเปียโนแบบโน้ตตกลงมา",
+    "zh-TW": "音符落下的鋼琴影片",
+    "sk": "Klavírne video s padajúcimi notami",
+    "hr": "Klavirski video s notama koje padaju",
+    "sl": "Klavirski video s padajočimi notami",
+    "bg": "Пиано видео с падащи ноти",
+    "lt": "Fortepijono vaizdo įrašas su krintančiomis natomis",
+    "lv": "Klavieru video ar krītošām notīm"
+  },
+  "aciklama": {
+    "tr": "MIDI ve MusicXML dosyalarını, notaların piyano tuşlarına düşüp parladığı bir videoya dönüştürür; 4K ve 120 FPS'e kadar. 2B ya da 3B görünüm, tema, parçacık efektleri ve başlık kartı seç; arka plan görselini ve kaydını ekle. Video kare kare üretildiği için mütevazı bilgisayarlarda da çalışır. Her şey bilgisayarında kalır.",
+    "en": "Turns MIDI and MusicXML files into a video in which the notes fall onto the piano keys and glow, up to 4K at 120 FPS. Choose a 2D or 3D view, a theme, particle effects and a title card, and add a background image and your recording. The video is made frame by frame, so it also runs on modest computers. Everything stays on your computer.",
+    "de": "Verwandelt MIDI- und MusicXML-Dateien in ein Video, in dem die Noten auf die Klaviertasten fallen und leuchten, bis 4K bei 120 FPS. Wähle 2D- oder 3D-Ansicht, ein Thema, Partikeleffekte und eine Titelkarte und füge ein Hintergrundbild und deine Aufnahme hinzu. Das Video entsteht Bild für Bild und läuft daher auch auf einfachen Computern. Alles bleibt auf deinem Computer.",
+    "fr": "Transforme les fichiers MIDI et MusicXML en une vidéo où les notes tombent sur les touches du piano et s'illuminent, jusqu'en 4K à 120 FPS. Choisis une vue 2D ou 3D, un thème, des effets de particules et un carton de titre, puis ajoute une image de fond et ton enregistrement. La vidéo est créée image par image : elle tourne aussi sur des ordinateurs modestes. Tout reste sur ton ordinateur.",
+    "es": "Convierte archivos MIDI y MusicXML en un vídeo en el que las notas caen sobre las teclas del piano y brillan, hasta 4K a 120 FPS. Elige vista 2D o 3D, un tema, efectos de partículas y un cartel de título, y añade una imagen de fondo y tu grabación. El vídeo se crea fotograma a fotograma, así que también funciona en ordenadores modestos. Todo se queda en tu ordenador.",
+    "it": "Trasforma file MIDI e MusicXML in un video in cui le note cadono sui tasti del pianoforte e si illuminano, fino al 4K a 120 FPS. Scegli la vista 2D o 3D, un tema, effetti particellari e un cartello del titolo, poi aggiungi un'immagine di sfondo e la tua registrazione. Il video viene creato fotogramma per fotogramma, quindi funziona anche su computer modesti. Tutto resta sul tuo computer.",
+    "pt": "Transforma arquivos MIDI e MusicXML em um vídeo em que as notas caem sobre as teclas do piano e brilham, até 4K a 120 FPS. Escolha visão 2D ou 3D, um tema, efeitos de partículas e um cartão de título, e adicione uma imagem de fundo e sua gravação. O vídeo é feito quadro a quadro, então também roda em computadores modestos. Tudo fica no seu computador.",
+    "pl": "Zamienia pliki MIDI i MusicXML w film, w którym nuty spadają na klawisze fortepianu i świecą, do 4K przy 120 FPS. Wybierz widok 2D lub 3D, motyw, efekty cząsteczkowe i planszę tytułową, dodaj obraz tła i swoje nagranie. Film powstaje klatka po klatce, więc działa też na skromniejszych komputerach. Wszystko zostaje na twoim komputerze.",
+    "ru": "Превращает файлы MIDI и MusicXML в видео, где ноты падают на клавиши фортепиано и светятся, вплоть до 4K при 120 FPS. Выберите 2D- или 3D-вид, тему, эффекты частиц и титульную карточку, добавьте фоновое изображение и свою запись. Видео создаётся покадрово, поэтому работает и на скромных компьютерах. Всё остаётся на вашем компьютере.",
+    "ja": "MIDI と MusicXML のファイルを、音符がピアノの鍵盤に降ってきて光る動画に変換します（最大 4K・120 FPS）。2D / 3D 表示、テーマ、パーティクル効果、タイトルカードを選び、背景画像と自分の録音を加えられます。動画は 1 フレームずつ作られるため、控えめな性能のコンピューターでも動きます。すべてがあなたのコンピューターの中で完結します。",
+    "zh": "将 MIDI 和 MusicXML 文件转换为音符落到钢琴键上并发光的视频，最高 4K、120 FPS。可选择 2D 或 3D 视图、主题、粒子效果和标题卡，并添加背景图片和你的录音。视频逐帧生成，因此配置一般的电脑也能运行。一切都留在你的电脑上。",
+    "ko": "MIDI와 MusicXML 파일을 음표가 피아노 건반 위로 떨어지며 빛나는 영상으로 바꿉니다(최대 4K, 120 FPS). 2D 또는 3D 보기, 테마, 파티클 효과, 타이틀 카드를 고르고 배경 이미지와 내 녹음을 더할 수 있습니다. 영상은 프레임 단위로 만들어지므로 사양이 낮은 컴퓨터에서도 실행됩니다. 모든 것이 내 컴퓨터에 남습니다.",
+    "nl": "Maakt van MIDI- en MusicXML-bestanden een video waarin de noten op de pianotoetsen vallen en oplichten, tot 4K bij 120 FPS. Kies een 2D- of 3D-weergave, een thema, deeltjeseffecten en een titelkaart, en voeg een achtergrondafbeelding en je opname toe. De video wordt beeld voor beeld gemaakt, dus hij werkt ook op eenvoudige computers. Alles blijft op je computer.",
+    "cs": "Mění soubory MIDI a MusicXML na video, v němž noty padají na klávesy klavíru a září, až 4K při 120 FPS. Zvolte 2D nebo 3D pohled, motiv, částicové efekty a titulní kartu a přidejte obrázek na pozadí a svou nahrávku. Video vzniká snímek po snímku, takže běží i na skromnějších počítačích. Vše zůstává ve vašem počítači.",
+    "ro": "Transformă fișierele MIDI și MusicXML într-un video în care notele cad pe clapele pianului și strălucesc, până la 4K la 120 FPS. Alege vizualizarea 2D sau 3D, o temă, efecte de particule și un card de titlu, apoi adaugă o imagine de fundal și înregistrarea ta. Videoclipul se creează cadru cu cadru, așa că rulează și pe calculatoare modeste. Totul rămâne pe calculatorul tău.",
+    "hu": "A MIDI- és MusicXML-fájlokat olyan videóvá alakítja, amelyben a hangjegyek a zongorabillentyűkre hullanak és felragyognak, akár 4K-ban, 120 FPS-sel. Válassz 2D vagy 3D nézetet, témát, részecskeeffektusokat és címkártyát, majd add hozzá a háttérképet és a felvételedet. A videó képkockánként készül, így szerényebb gépeken is fut. Minden a számítógépeden marad.",
+    "sv": "Gör MIDI- och MusicXML-filer till en video där tonerna faller ner på pianotangenterna och lyser, upp till 4K i 120 FPS. Välj 2D- eller 3D-vy, ett tema, partikeleffekter och ett titelkort, och lägg till en bakgrundsbild och din inspelning. Videon skapas bildruta för bildruta, så den fungerar även på enklare datorer. Allt stannar på din dator.",
+    "el": "Μετατρέπει αρχεία MIDI και MusicXML σε βίντεο όπου οι νότες πέφτουν στα πλήκτρα του πιάνου και λάμπουν, έως 4K στα 120 FPS. Διάλεξε προβολή 2D ή 3D, θέμα, εφέ σωματιδίων και κάρτα τίτλου, και πρόσθεσε εικόνα φόντου και την ηχογράφησή σου. Το βίντεο δημιουργείται καρέ-καρέ, οπότε τρέχει και σε απλούς υπολογιστές. Όλα μένουν στον υπολογιστή σου.",
+    "uk": "Перетворює файли MIDI і MusicXML на відео, де ноти падають на клавіші фортепіано й світяться, до 4K при 120 FPS. Оберіть 2D- чи 3D-вигляд, тему, ефекти частинок і титульну картку, додайте фонове зображення та свій запис. Відео створюється кадр за кадром, тож працює й на скромних комп'ютерах. Усе залишається на вашому комп'ютері.",
+    "id": "Mengubah berkas MIDI dan MusicXML menjadi video tempat not-not berjatuhan ke tuts piano dan berpendar, hingga 4K pada 120 FPS. Pilih tampilan 2D atau 3D, tema, efek partikel, dan kartu judul, lalu tambahkan gambar latar dan rekamanmu. Video dibuat bingkai demi bingkai, jadi tetap berjalan di komputer sederhana. Semuanya tetap di komputermu.",
+    "da": "Laver MIDI- og MusicXML-filer om til en video, hvor tonerne falder ned på klaverets tangenter og lyser, op til 4K ved 120 FPS. Vælg 2D- eller 3D-visning, et tema, partikeleffekter og et titelkort, og tilføj et baggrundsbillede og din optagelse. Videoen laves billede for billede, så den kører også på beskedne computere. Alt bliver på din computer.",
+    "nb": "Gjør MIDI- og MusicXML-filer om til en video der notene faller ned på pianotangentene og lyser, opptil 4K i 120 FPS. Velg 2D- eller 3D-visning, et tema, partikkeleffekter og et tittelkort, og legg til et bakgrunnsbilde og opptaket ditt. Videoen lages bilde for bilde, så den kjører også på enkle datamaskiner. Alt blir værende på datamaskinen din.",
+    "fi": "Muuttaa MIDI- ja MusicXML-tiedostot videoksi, jossa nuotit putoavat pianon koskettimille ja hehkuvat, jopa 4K-tarkkuudella 120 FPS:llä. Valitse 2D- tai 3D-näkymä, teema, partikkelitehosteet ja otsikkokortti, ja lisää taustakuva ja oma äänitteesi. Video tehdään kuva kuvalta, joten se toimii myös vaatimattomilla tietokoneilla. Kaikki pysyy omalla tietokoneellasi.",
+    "vi": "Biến tệp MIDI và MusicXML thành video trong đó các nốt nhạc rơi xuống phím đàn piano và phát sáng, tới 4K ở 120 FPS. Chọn chế độ xem 2D hoặc 3D, chủ đề, hiệu ứng hạt và thẻ tiêu đề, rồi thêm ảnh nền và bản thu của bạn. Video được tạo từng khung hình nên vẫn chạy được trên máy tính cấu hình khiêm tốn. Mọi thứ đều ở lại trên máy tính của bạn.",
+    "ms": "Menukar fail MIDI dan MusicXML kepada video di mana not jatuh ke atas kekunci piano dan bercahaya, sehingga 4K pada 120 FPS. Pilih paparan 2D atau 3D, tema, kesan zarah dan kad tajuk, kemudian tambah imej latar dan rakaman anda. Video dihasilkan bingkai demi bingkai, jadi ia juga berjalan pada komputer sederhana. Semuanya kekal dalam komputer anda.",
+    "ar": "يحوّل ملفات MIDI وMusicXML إلى فيديو تتساقط فيه النوتات على مفاتيح البيانو وتتوهّج، حتى 4K بمعدل 120 FPS. اختر عرضًا ثنائي الأبعاد أو ثلاثي الأبعاد، وسمة، وتأثيرات جسيمات، وبطاقة عنوان، وأضف صورة خلفية وتسجيلك. يُنشأ الفيديو إطارًا بإطار، لذا يعمل أيضًا على الحواسيب المتواضعة. يبقى كل شيء على حاسوبك.",
+    "fa": "فایل‌های MIDI و MusicXML را به ویدیویی تبدیل می‌کند که در آن نت‌ها روی کلیدهای پیانو فرو می‌ریزند و می‌درخشند، تا 4K با 120 FPS. نمای دوبعدی یا سه‌بعدی، پوسته، جلوه‌های ذره‌ای و کارت عنوان را برگزینید و تصویر پس‌زمینه و ضبط خود را بیفزایید. ویدیو فریم‌به‌فریم ساخته می‌شود، پس روی رایانه‌های معمولی هم اجرا می‌شود. همه‌چیز روی رایانه شما می‌ماند.",
+    "he": "הופכת קובצי MIDI ו-MusicXML לסרטון שבו התווים נופלים על קלידי הפסנתר וזוהרים, עד 4K ב-120 FPS. בחרו תצוגת 2D או 3D, ערכת נושא, אפקטים של חלקיקים וכרטיס כותרת, והוסיפו תמונת רקע ואת ההקלטה שלכם. הסרטון נוצר פריים אחר פריים, ולכן הוא פועל גם במחשבים צנועים. הכול נשאר במחשב שלכם.",
+    "hi": "MIDI और MusicXML फ़ाइलों को ऐसे वीडियो में बदलता है जिसमें सुर पियानो की कुंजियों पर गिरते और चमकते हैं, 120 FPS पर 4K तक। 2D या 3D व्यू, थीम, पार्टिकल इफ़ेक्ट और टाइटल कार्ड चुनें, और बैकग्राउंड इमेज व अपनी रिकॉर्डिंग जोड़ें। वीडियो फ़्रेम-दर-फ़्रेम बनता है, इसलिए साधारण कंप्यूटर पर भी चलता है। सब कुछ आपके कंप्यूटर पर ही रहता है।",
+    "th": "เปลี่ยนไฟล์ MIDI และ MusicXML เป็นวิดีโอที่โน้ตตกลงบนคีย์เปียโนและเรืองแสง สูงสุด 4K ที่ 120 FPS เลือกมุมมอง 2D หรือ 3D ธีม เอฟเฟกต์อนุภาค และการ์ดชื่อเพลง แล้วเพิ่มภาพพื้นหลังและเสียงบันทึกของคุณ วิดีโอสร้างทีละเฟรม จึงใช้งานได้แม้บนคอมพิวเตอร์สเปกธรรมดา ทุกอย่างอยู่บนคอมพิวเตอร์ของคุณ",
+    "zh-TW": "將 MIDI 和 MusicXML 檔案轉成音符落到鋼琴琴鍵上並發光的影片，最高 4K、120 FPS。可選擇 2D 或 3D 視角、主題、粒子特效和標題卡，並加入背景圖片與你的錄音。影片逐格產生，因此配備普通的電腦也能執行。一切都留在你的電腦上。",
+    "sk": "Mení súbory MIDI a MusicXML na video, v ktorom noty padajú na klávesy klavíra a žiaria, až 4K pri 120 FPS. Vyberte 2D alebo 3D pohľad, motív, časticové efekty a titulnú kartu a pridajte obrázok na pozadí a svoju nahrávku. Video vzniká snímku po snímke, takže beží aj na skromnejších počítačoch. Všetko zostáva vo vašom počítači.",
+    "hr": "Pretvara MIDI i MusicXML datoteke u video u kojem note padaju na tipke klavira i svijetle, do 4K pri 120 FPS. Odaberite 2D ili 3D prikaz, temu, efekte čestica i naslovnu karticu te dodajte pozadinsku sliku i svoju snimku. Video nastaje sličicu po sličicu, pa radi i na skromnijim računalima. Sve ostaje na vašem računalu.",
+    "sl": "Pretvori datoteke MIDI in MusicXML v video, v katerem note padajo na tipke klavirja in žarijo, do 4K pri 120 FPS. Izberite 2D- ali 3D-pogled, temo, učinke delcev in naslovno kartico ter dodajte sliko ozadja in svoj posnetek. Video nastaja sličico za sličico, zato deluje tudi na skromnejših računalnikih. Vse ostane na vašem računalniku.",
+    "bg": "Превръща файлове MIDI и MusicXML във видео, в което нотите падат върху клавишите на пианото и светят, до 4K при 120 FPS. Изберете 2D или 3D изглед, тема, ефекти с частици и заглавна карта и добавете фоново изображение и своя запис. Видеото се създава кадър по кадър, затова работи и на скромни компютри. Всичко остава на вашия компютър.",
+    "lt": "Paverčia MIDI ir MusicXML failus vaizdo įrašu, kuriame natos krenta ant fortepijono klavišų ir švyti, iki 4K esant 120 FPS. Pasirinkite 2D ar 3D vaizdą, temą, dalelių efektus ir pavadinimo kortelę, pridėkite fono paveikslėlį ir savo įrašą. Vaizdo įrašas kuriamas kadras po kadro, todėl veikia ir kuklesniuose kompiuteriuose. Viskas lieka jūsų kompiuteryje.",
+    "lv": "Pārvērš MIDI un MusicXML failus video, kurā notis krīt uz klavieru taustiņiem un mirdz, līdz 4K ar 120 FPS. Izvēlieties 2D vai 3D skatu, motīvu, daļiņu efektus un nosaukuma karti, pievienojiet fona attēlu un savu ierakstu. Video tiek veidots kadru pa kadram, tāpēc darbojas arī pieticīgākos datoros. Viss paliek jūsu datorā."
+  },
+  "durum": "Yayında",
+  "surum": "1.0.0",
+  "tarih": "2026-12-07",
+  "platformlar": [
+    "Windows 10 / 11",
+    "Linux",
+    "x64 (64-bit)"
+  ],
+  "gereksinimler": {
+    "tr": "Windows 10 veya 11, 64-bit (x64) ya da güncel bir Linux dağıtımı (x86_64, AppImage) · FFmpeg pakete dahildir, başka bir şey kurmanız gerekmez · Kurulum programı, kurulumsuz ZIP ya da AppImage. Linux'ta dosyaya önce çalıştırma izni verin (chmod +x).",
+    "en": "Windows 10 or 11, 64-bit (x64), or a current Linux distribution (x86_64, AppImage) · FFmpeg is included, nothing else to install · Installer, portable ZIP or AppImage. On Linux, make the file executable first (chmod +x).",
+    "de": "Windows 10 oder 11, 64-Bit (x64), oder eine aktuelle Linux-Distribution (x86_64, AppImage) · FFmpeg ist enthalten, sonst muss nichts installiert werden · Installationsprogramm, portables ZIP oder AppImage. Unter Linux die Datei zuerst ausführbar machen (chmod +x).",
+    "fr": "Windows 10 ou 11, 64 bits (x64), ou une distribution Linux récente (x86_64, AppImage) · FFmpeg est inclus, rien d'autre à installer · Programme d'installation, ZIP portable ou AppImage. Sous Linux, rendez d'abord le fichier exécutable (chmod +x).",
+    "es": "Windows 10 u 11, 64 bits (x64), o una distribución Linux actual (x86_64, AppImage) · FFmpeg incluido, no hay que instalar nada más · Instalador, ZIP portable o AppImage. En Linux, primero haz el archivo ejecutable (chmod +x).",
+    "it": "Windows 10 o 11, 64 bit (x64), oppure una distribuzione Linux recente (x86_64, AppImage) · FFmpeg incluso, nient'altro da installare · Programma di installazione, ZIP portatile o AppImage. Su Linux, rendi prima eseguibile il file (chmod +x).",
+    "pt": "Windows 10 ou 11, 64 bits (x64), ou uma distribuição Linux atual (x86_64, AppImage) · FFmpeg incluído, nada mais para instalar · Instalador, ZIP portátil ou AppImage. No Linux, torne o arquivo executável primeiro (chmod +x).",
+    "pl": "Windows 10 lub 11, 64-bit (x64), albo aktualna dystrybucja Linuksa (x86_64, AppImage) · FFmpeg w zestawie, nic więcej nie trzeba instalować · Instalator, przenośny ZIP lub AppImage. W Linuksie najpierw nadaj plikowi prawo wykonywania (chmod +x).",
+    "ru": "Windows 10 или 11, 64-бит (x64), или современный дистрибутив Linux (x86_64, AppImage) · FFmpeg входит в комплект, больше ничего устанавливать не нужно · Установщик, портативный ZIP или AppImage. В Linux сначала сделайте файл исполняемым (chmod +x).",
+    "ja": "Windows 10 / 11、64 ビット（x64）、または最新の Linux ディストリビューション（x86_64、AppImage）· FFmpeg 同梱のため、ほかに何もインストールする必要はありません · インストーラー、ポータブル ZIP、AppImage。Linux ではまずファイルに実行権限を付けてください（chmod +x）。",
+    "zh": "Windows 10 或 11，64 位（x64），或较新的 Linux 发行版（x86_64，AppImage）· 已内置 FFmpeg，无需另外安装 · 安装程序、免安装 ZIP 或 AppImage。在 Linux 上请先为文件添加执行权限（chmod +x）。",
+    "ko": "Windows 10 또는 11, 64비트(x64), 또는 최신 Linux 배포판(x86_64, AppImage) · FFmpeg 포함, 따로 설치할 것이 없습니다 · 설치 프로그램, 포터블 ZIP 또는 AppImage. Linux에서는 먼저 파일에 실행 권한을 주세요(chmod +x).",
+    "nl": "Windows 10 of 11, 64-bit (x64), of een recente Linux-distributie (x86_64, AppImage) · FFmpeg is inbegrepen, verder hoef je niets te installeren · Installatieprogramma, draagbare ZIP of AppImage. Maak het bestand op Linux eerst uitvoerbaar (chmod +x).",
+    "cs": "Windows 10 nebo 11, 64bitové (x64), nebo aktuální distribuce Linuxu (x86_64, AppImage) · FFmpeg je součástí, nic dalšího není třeba instalovat · Instalátor, přenosný ZIP nebo AppImage. V Linuxu nejprve souboru povolte spouštění (chmod +x).",
+    "ro": "Windows 10 sau 11, 64 de biți (x64), sau o distribuție Linux actuală (x86_64, AppImage) · FFmpeg este inclus, nu mai trebuie instalat nimic · Program de instalare, ZIP portabil sau AppImage. Pe Linux, fă mai întâi fișierul executabil (chmod +x).",
+    "hu": "Windows 10 vagy 11, 64 bites (x64), vagy egy friss Linux-disztribúció (x86_64, AppImage) · Az FFmpeg benne van, mást nem kell telepíteni · Telepítő, hordozható ZIP vagy AppImage. Linuxon előbb tedd futtathatóvá a fájlt (chmod +x).",
+    "sv": "Windows 10 eller 11, 64-bitars (x64), eller en aktuell Linuxdistribution (x86_64, AppImage) · FFmpeg ingår, inget annat behöver installeras · Installationsprogram, portabel ZIP eller AppImage. På Linux gör du först filen körbar (chmod +x).",
+    "el": "Windows 10 ή 11, 64-bit (x64), ή μια πρόσφατη διανομή Linux (x86_64, AppImage) · Το FFmpeg περιλαμβάνεται, δεν χρειάζεται να εγκαταστήσεις τίποτε άλλο · Πρόγραμμα εγκατάστασης, φορητό ZIP ή AppImage. Στο Linux, κάνε πρώτα το αρχείο εκτελέσιμο (chmod +x).",
+    "uk": "Windows 10 або 11, 64-біт (x64), або сучасний дистрибутив Linux (x86_64, AppImage) · FFmpeg входить до комплекту, більше нічого встановлювати не треба · Інсталятор, портативний ZIP або AppImage. У Linux спочатку зробіть файл виконуваним (chmod +x).",
+    "id": "Windows 10 atau 11, 64-bit (x64), atau distribusi Linux terkini (x86_64, AppImage) · FFmpeg sudah termasuk, tidak perlu memasang apa pun lagi · Penginstal, ZIP portabel, atau AppImage. Di Linux, jadikan berkas dapat dieksekusi terlebih dahulu (chmod +x).",
+    "da": "Windows 10 eller 11, 64-bit (x64), eller en aktuel Linux-distribution (x86_64, AppImage) · FFmpeg er inkluderet, der skal ikke installeres andet · Installationsprogram, portabel ZIP eller AppImage. På Linux skal filen først gøres eksekverbar (chmod +x).",
+    "nb": "Windows 10 eller 11, 64-bit (x64), eller en oppdatert Linux-distribusjon (x86_64, AppImage) · FFmpeg følger med, ingenting annet må installeres · Installasjonsprogram, bærbar ZIP eller AppImage. På Linux må filen først gjøres kjørbar (chmod +x).",
+    "fi": "Windows 10 tai 11, 64-bittinen (x64), tai ajantasainen Linux-jakelu (x86_64, AppImage) · FFmpeg on mukana, muuta ei tarvitse asentaa · Asennusohjelma, siirrettävä ZIP tai AppImage. Linuxissa tee tiedostosta ensin suoritettava (chmod +x).",
+    "vi": "Windows 10 hoặc 11, 64-bit (x64), hoặc một bản phân phối Linux hiện hành (x86_64, AppImage) · Đã kèm FFmpeg, không cần cài thêm gì · Trình cài đặt, ZIP di động hoặc AppImage. Trên Linux, hãy cấp quyền thực thi cho tệp trước (chmod +x).",
+    "ms": "Windows 10 atau 11, 64-bit (x64), atau pengedaran Linux semasa (x86_64, AppImage) · FFmpeg disertakan, tiada apa-apa lagi perlu dipasang · Pemasang, ZIP mudah alih atau AppImage. Di Linux, jadikan fail boleh dilaksanakan dahulu (chmod +x).",
+    "ar": "Windows 10 أو 11 بنظام 64 بت ‎(x64)‎، أو توزيعة Linux حديثة ‎(x86_64، AppImage)‎ · FFmpeg مضمَّن، ولا حاجة لتثبيت أي شيء آخر · مثبّت، أو ZIP محمول، أو AppImage. على Linux اجعل الملف قابلًا للتنفيذ أولًا ‎(chmod +x)‎.",
+    "fa": "ویندوز 10 یا 11، ۶۴ بیتی ‎(x64)‎، یا یک توزیع به‌روز لینوکس ‎(x86_64، AppImage)‎ · FFmpeg همراه برنامه است و نیازی به نصب چیز دیگری نیست · نصب‌کننده، ZIP قابل‌حمل یا AppImage. در لینوکس ابتدا فایل را اجرایی کنید ‎(chmod +x)‎.",
+    "he": "Windows 10 או 11, 64 סיביות ‎(x64)‎, או הפצת Linux עדכנית ‎(x86_64, AppImage)‎ · FFmpeg כלול, אין צורך להתקין שום דבר נוסף · תוכנת התקנה, ZIP נייד או AppImage. ב-Linux יש להפוך תחילה את הקובץ לבר הרצה ‎(chmod +x)‎.",
+    "hi": "Windows 10 या 11, 64-बिट (x64), या कोई वर्तमान Linux वितरण (x86_64, AppImage) · FFmpeg शामिल है, और कुछ इंस्टॉल करने की ज़रूरत नहीं · इंस्टॉलर, पोर्टेबल ZIP या AppImage। Linux पर पहले फ़ाइल को निष्पादन योग्य बनाएँ (chmod +x)।",
+    "th": "Windows 10 หรือ 11 แบบ 64 บิต (x64) หรือ Linux รุ่นปัจจุบัน (x86_64, AppImage) · มี FFmpeg ในตัว ไม่ต้องติดตั้งอะไรเพิ่ม · ตัวติดตั้ง, ZIP แบบพกพา หรือ AppImage บน Linux ให้ตั้งไฟล์เป็นแบบเรียกใช้ได้ก่อน (chmod +x)",
+    "zh-TW": "Windows 10 或 11，64 位元（x64），或較新的 Linux 發行版（x86_64，AppImage）· 已內建 FFmpeg，無需另外安裝 · 安裝程式、免安裝 ZIP 或 AppImage。在 Linux 上請先為檔案加上執行權限（chmod +x）。",
+    "sk": "Windows 10 alebo 11, 64-bitové (x64), alebo aktuálna distribúcia Linuxu (x86_64, AppImage) · FFmpeg je súčasťou, nič iné netreba inštalovať · Inštalátor, prenosný ZIP alebo AppImage. V Linuxe najprv súboru povoľte spúšťanie (chmod +x).",
+    "hr": "Windows 10 ili 11, 64-bitni (x64), ili aktualna distribucija Linuxa (x86_64, AppImage) · FFmpeg je uključen, ništa drugo nije potrebno instalirati · Instalacijski program, prijenosni ZIP ili AppImage. Na Linuxu datoteku najprije učinite izvršnom (chmod +x).",
+    "sl": "Windows 10 ali 11, 64-bitni (x64), ali aktualna distribucija Linuxa (x86_64, AppImage) · FFmpeg je priložen, ničesar drugega ni treba namestiti · Namestitveni program, prenosni ZIP ali AppImage. V Linuxu datoteko najprej naredite izvršljivo (chmod +x).",
+    "bg": "Windows 10 или 11, 64-битов (x64), или актуална Linux дистрибуция (x86_64, AppImage) · FFmpeg е включен, не е нужно да инсталирате нищо друго · Инсталатор, преносим ZIP или AppImage. В Linux първо направете файла изпълним (chmod +x).",
+    "lt": "Windows 10 arba 11, 64 bitų (x64), arba naujausias Linux platinimas (x86_64, AppImage) · FFmpeg pridedamas, daugiau nieko diegti nereikia · Diegimo programa, nešiojamasis ZIP arba AppImage. Linux sistemoje pirmiausia padarykite failą vykdomąjį (chmod +x).",
+    "lv": "Windows 10 vai 11, 64 bitu (x64), vai aktuāla Linux distribūcija (x86_64, AppImage) · FFmpeg ir iekļauts, nekas cits nav jāinstalē · Instalētājs, pārnēsājams ZIP vai AppImage. Linux vidē vispirms padariet failu izpildāmu (chmod +x)."
+  },
+  "lisans": "MIT",
+  "kaynak": "https://github.com/echorequiem/eqo-legato",
+  "ozellikler": [
+    {
+      "tr": "MIDI (.mid), MusicXML (.musicxml, .xml) ve sıkıştırılmış MusicXML (.mxl) açar",
+      "en": "Opens MIDI (.mid), MusicXML (.musicxml, .xml) and compressed MusicXML (.mxl)",
+      "de": "Öffnet MIDI (.mid), MusicXML (.musicxml, .xml) und komprimiertes MusicXML (.mxl)",
+      "fr": "Ouvre les fichiers MIDI (.mid), MusicXML (.musicxml, .xml) et MusicXML compressé (.mxl)",
+      "es": "Abre MIDI (.mid), MusicXML (.musicxml, .xml) y MusicXML comprimido (.mxl)",
+      "it": "Apre MIDI (.mid), MusicXML (.musicxml, .xml) e MusicXML compresso (.mxl)",
+      "pt": "Abre MIDI (.mid), MusicXML (.musicxml, .xml) e MusicXML compactado (.mxl)",
+      "pl": "Otwiera MIDI (.mid), MusicXML (.musicxml, .xml) i skompresowany MusicXML (.mxl)",
+      "ru": "Открывает MIDI (.mid), MusicXML (.musicxml, .xml) и сжатый MusicXML (.mxl)",
+      "ja": "MIDI（.mid）、MusicXML（.musicxml、.xml）、圧縮 MusicXML（.mxl）を開けます",
+      "zh": "可打开 MIDI（.mid）、MusicXML（.musicxml、.xml）和压缩 MusicXML（.mxl）",
+      "ko": "MIDI(.mid), MusicXML(.musicxml, .xml), 압축 MusicXML(.mxl)을 엽니다",
+      "nl": "Opent MIDI (.mid), MusicXML (.musicxml, .xml) en gecomprimeerde MusicXML (.mxl)",
+      "cs": "Otevírá MIDI (.mid), MusicXML (.musicxml, .xml) a komprimovaný MusicXML (.mxl)",
+      "ro": "Deschide MIDI (.mid), MusicXML (.musicxml, .xml) și MusicXML comprimat (.mxl)",
+      "hu": "Megnyitja a MIDI (.mid), MusicXML (.musicxml, .xml) és tömörített MusicXML (.mxl) fájlokat",
+      "sv": "Öppnar MIDI (.mid), MusicXML (.musicxml, .xml) och komprimerad MusicXML (.mxl)",
+      "el": "Ανοίγει MIDI (.mid), MusicXML (.musicxml, .xml) και συμπιεσμένο MusicXML (.mxl)",
+      "uk": "Відкриває MIDI (.mid), MusicXML (.musicxml, .xml) і стиснений MusicXML (.mxl)",
+      "id": "Membuka MIDI (.mid), MusicXML (.musicxml, .xml), dan MusicXML terkompresi (.mxl)",
+      "da": "Åbner MIDI (.mid), MusicXML (.musicxml, .xml) og komprimeret MusicXML (.mxl)",
+      "nb": "Åpner MIDI (.mid), MusicXML (.musicxml, .xml) og komprimert MusicXML (.mxl)",
+      "fi": "Avaa MIDI- (.mid), MusicXML- (.musicxml, .xml) ja pakatut MusicXML-tiedostot (.mxl)",
+      "vi": "Mở MIDI (.mid), MusicXML (.musicxml, .xml) và MusicXML nén (.mxl)",
+      "ms": "Membuka MIDI (.mid), MusicXML (.musicxml, .xml) dan MusicXML termampat (.mxl)",
+      "ar": "يفتح ملفات MIDI ‎(‎.mid)‎ وMusicXML ‎(‎.musicxml، ‎.xml)‎ وMusicXML المضغوط ‎(‎.mxl)‎",
+      "fa": "فایل‌های MIDI ‎(‎.mid)‎، MusicXML ‎(‎.musicxml، ‎.xml)‎ و MusicXML فشرده ‎(‎.mxl)‎ را باز می‌کند",
+      "he": "פותחת MIDI ‎(‎.mid)‎, MusicXML ‎(‎.musicxml, ‎.xml)‎ ו-MusicXML דחוס ‎(‎.mxl)‎",
+      "hi": "MIDI (.mid), MusicXML (.musicxml, .xml) और कम्प्रेस्ड MusicXML (.mxl) खोलता है",
+      "th": "เปิดไฟล์ MIDI (.mid), MusicXML (.musicxml, .xml) และ MusicXML แบบบีบอัด (.mxl)",
+      "zh-TW": "可開啟 MIDI（.mid）、MusicXML（.musicxml、.xml）和壓縮的 MusicXML（.mxl）",
+      "sk": "Otvára MIDI (.mid), MusicXML (.musicxml, .xml) a komprimovaný MusicXML (.mxl)",
+      "hr": "Otvara MIDI (.mid), MusicXML (.musicxml, .xml) i komprimirani MusicXML (.mxl)",
+      "sl": "Odpre MIDI (.mid), MusicXML (.musicxml, .xml) in stisnjeni MusicXML (.mxl)",
+      "bg": "Отваря MIDI (.mid), MusicXML (.musicxml, .xml) и компресиран MusicXML (.mxl)",
+      "lt": "Atidaro MIDI (.mid), MusicXML (.musicxml, .xml) ir suglaudintus MusicXML (.mxl) failus",
+      "lv": "Atver MIDI (.mid), MusicXML (.musicxml, .xml) un saspiestus MusicXML (.mxl) failus"
+    },
+    {
+      "tr": "720p'den 4K'ya, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV ve WebM",
+      "en": "720p to 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV and WebM",
+      "de": "720p bis 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV und WebM",
+      "fr": "De 720p à 4K, 24–120 FPS ; MP4 (H.264 / H.265), MOV, MKV et WebM",
+      "es": "De 720p a 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV y WebM",
+      "it": "Da 720p a 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV e WebM",
+      "pt": "De 720p a 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV e WebM",
+      "pl": "Od 720p do 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV i WebM",
+      "ru": "От 720p до 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV и WebM",
+      "ja": "720p〜4K、24〜120 FPS。MP4（H.264 / H.265）、MOV、MKV、WebM",
+      "zh": "720p 至 4K，24–120 FPS；MP4（H.264 / H.265）、MOV、MKV 和 WebM",
+      "ko": "720p에서 4K까지, 24–120 FPS. MP4(H.264 / H.265), MOV, MKV, WebM",
+      "nl": "720p tot 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV en WebM",
+      "cs": "720p až 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV a WebM",
+      "ro": "De la 720p la 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV și WebM",
+      "hu": "720p-től 4K-ig, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV és WebM",
+      "sv": "720p till 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV och WebM",
+      "el": "Από 720p έως 4K, 24–120 FPS· MP4 (H.264 / H.265), MOV, MKV και WebM",
+      "uk": "Від 720p до 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV і WebM",
+      "id": "720p hingga 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV, dan WebM",
+      "da": "720p til 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV og WebM",
+      "nb": "720p til 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV og WebM",
+      "fi": "720p–4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV ja WebM",
+      "vi": "Từ 720p đến 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV và WebM",
+      "ms": "720p hingga 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV dan WebM",
+      "ar": "من 720p إلى 4K، و24–120 FPS؛ MP4 ‎(H.264 / H.265)‎ وMOV وMKV وWebM",
+      "fa": "از 720p تا 4K، 24–120 FPS؛ MP4 ‎(H.264 / H.265)‎، MOV، MKV و WebM",
+      "he": "מ-720p עד 4K, 24–120 FPS; MP4 ‎(H.264 / H.265)‎, MOV, MKV ו-WebM",
+      "hi": "720p से 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV और WebM",
+      "th": "720p ถึง 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV และ WebM",
+      "zh-TW": "720p 至 4K，24–120 FPS；MP4（H.264 / H.265）、MOV、MKV 和 WebM",
+      "sk": "720p až 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV a WebM",
+      "hr": "Od 720p do 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV i WebM",
+      "sl": "Od 720p do 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV in WebM",
+      "bg": "От 720p до 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV и WebM",
+      "lt": "Nuo 720p iki 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV ir WebM",
+      "lv": "No 720p līdz 4K, 24–120 FPS; MP4 (H.264 / H.265), MOV, MKV un WebM"
+    },
+    {
+      "tr": "10 video biçimi: 16:9, 9:16, 1:1, 4:3, 4:5 ve her birinin yarım boyu",
+      "en": "10 video formats: 16:9, 9:16, 1:1, 4:3, 4:5 and the half-height size of each",
+      "de": "10 Videoformate: 16:9, 9:16, 1:1, 4:3, 4:5 und jeweils die halbe Höhe",
+      "fr": "10 formats vidéo : 16:9, 9:16, 1:1, 4:3, 4:5 et la demi-hauteur de chacun",
+      "es": "10 formatos de vídeo: 16:9, 9:16, 1:1, 4:3, 4:5 y la media altura de cada uno",
+      "it": "10 formati video: 16:9, 9:16, 1:1, 4:3, 4:5 e la mezza altezza di ciascuno",
+      "pt": "10 formatos de vídeo: 16:9, 9:16, 1:1, 4:3, 4:5 e a meia altura de cada um",
+      "pl": "10 formatów wideo: 16:9, 9:16, 1:1, 4:3, 4:5 i każdy z nich w połowie wysokości",
+      "ru": "10 видеоформатов: 16:9, 9:16, 1:1, 4:3, 4:5 и каждый в половинной высоте",
+      "ja": "10 種類の動画形式：16:9、9:16、1:1、4:3、4:5 と、それぞれの半分の高さ",
+      "zh": "10 种视频格式：16:9、9:16、1:1、4:3、4:5 以及各自的半高尺寸",
+      "ko": "10가지 영상 형식: 16:9, 9:16, 1:1, 4:3, 4:5와 각각의 절반 높이",
+      "nl": "10 videoformaten: 16:9, 9:16, 1:1, 4:3, 4:5 en van elk de halve hoogte",
+      "cs": "10 formátů videa: 16:9, 9:16, 1:1, 4:3, 4:5 a každý z nich v poloviční výšce",
+      "ro": "10 formate video: 16:9, 9:16, 1:1, 4:3, 4:5 și jumătatea de înălțime a fiecăruia",
+      "hu": "10 videóformátum: 16:9, 9:16, 1:1, 4:3, 4:5 és mindegyik fél magasságú változata",
+      "sv": "10 videoformat: 16:9, 9:16, 1:1, 4:3, 4:5 och halva höjden av varje",
+      "el": "10 μορφές βίντεο: 16:9, 9:16, 1:1, 4:3, 4:5 και το μισό ύψος της καθεμιάς",
+      "uk": "10 форматів відео: 16:9, 9:16, 1:1, 4:3, 4:5 і кожен з них у половинній висоті",
+      "id": "10 format video: 16:9, 9:16, 1:1, 4:3, 4:5, dan versi setengah tinggi dari masing-masing",
+      "da": "10 videoformater: 16:9, 9:16, 1:1, 4:3, 4:5 og den halve højde af hvert",
+      "nb": "10 videoformater: 16:9, 9:16, 1:1, 4:3, 4:5 og halv høyde av hvert",
+      "fi": "10 videomuotoa: 16:9, 9:16, 1:1, 4:3, 4:5 ja jokaisesta puolikorkuinen versio",
+      "vi": "10 định dạng video: 16:9, 9:16, 1:1, 4:3, 4:5 và bản nửa chiều cao của từng định dạng",
+      "ms": "10 format video: 16:9, 9:16, 1:1, 4:3, 4:5 dan versi separuh tinggi bagi setiap satu",
+      "ar": "10 تنسيقات فيديو: 16:9 و9:16 و1:1 و4:3 و4:5، ونصف الارتفاع لكل منها",
+      "fa": "۱۰ قالب ویدیو: 16:9، 9:16، 1:1، 4:3، 4:5 و نیم‌ارتفاع هر کدام",
+      "he": "10 פורמטים של וידאו: 16:9, 9:16, 1:1, 4:3, 4:5 וחצי הגובה של כל אחד מהם",
+      "hi": "10 वीडियो फ़ॉर्मैट: 16:9, 9:16, 1:1, 4:3, 4:5 और हर एक का आधी ऊँचाई वाला आकार",
+      "th": "วิดีโอ 10 รูปแบบ: 16:9, 9:16, 1:1, 4:3, 4:5 และแบบครึ่งความสูงของแต่ละรูปแบบ",
+      "zh-TW": "10 種影片格式：16:9、9:16、1:1、4:3、4:5，以及各自的半高尺寸",
+      "sk": "10 formátov videa: 16:9, 9:16, 1:1, 4:3, 4:5 a každý z nich v polovičnej výške",
+      "hr": "10 formata videa: 16:9, 9:16, 1:1, 4:3, 4:5 i svaki od njih u pola visine",
+      "sl": "10 formatov videa: 16:9, 9:16, 1:1, 4:3, 4:5 in vsak od njih v polovični višini",
+      "bg": "10 видеоформата: 16:9, 9:16, 1:1, 4:3, 4:5 и всеки от тях в половин височина",
+      "lt": "10 vaizdo formatų: 16:9, 9:16, 1:1, 4:3, 4:5 ir kiekvieno jų pusės aukščio variantas",
+      "lv": "10 video formāti: 16:9, 9:16, 1:1, 4:3, 4:5 un katra no tiem pusaugstuma variants"
+    },
+    {
+      "tr": "Işıma, 2B / 3B görünüm, 5 hazır tema, 6 parçacık efekti ve 7 başlık kartı şablonu",
+      "en": "Glow, 2D / 3D view, 5 ready-made themes, 6 particle effects and 7 title-card templates",
+      "de": "Leuchten, 2D- / 3D-Ansicht, 5 fertige Themen, 6 Partikeleffekte und 7 Titelkarten-Vorlagen",
+      "fr": "Lueur, vue 2D / 3D, 5 thèmes prêts à l'emploi, 6 effets de particules et 7 modèles de carton de titre",
+      "es": "Brillo, vista 2D / 3D, 5 temas listos, 6 efectos de partículas y 7 plantillas de cartel de título",
+      "it": "Bagliore, vista 2D / 3D, 5 temi pronti, 6 effetti particellari e 7 modelli di cartello del titolo",
+      "pt": "Brilho, visão 2D / 3D, 5 temas prontos, 6 efeitos de partículas e 7 modelos de cartão de título",
+      "pl": "Poświata, widok 2D / 3D, 5 gotowych motywów, 6 efektów cząsteczkowych i 7 szablonów planszy tytułowej",
+      "ru": "Свечение, 2D- / 3D-вид, 5 готовых тем, 6 эффектов частиц и 7 шаблонов титульной карточки",
+      "ja": "グロー、2D / 3D 表示、5 種類のテーマ、6 種類のパーティクル効果、7 種類のタイトルカード",
+      "zh": "发光、2D / 3D 视图、5 套现成主题、6 种粒子效果和 7 种标题卡模板",
+      "ko": "글로우, 2D / 3D 보기, 기본 테마 5개, 파티클 효과 6개, 타이틀 카드 템플릿 7개",
+      "nl": "Gloed, 2D- / 3D-weergave, 5 kant-en-klare thema's, 6 deeltjeseffecten en 7 titelkaartsjablonen",
+      "cs": "Záře, 2D / 3D pohled, 5 hotových motivů, 6 částicových efektů a 7 šablon titulní karty",
+      "ro": "Strălucire, vizualizare 2D / 3D, 5 teme gata făcute, 6 efecte de particule și 7 șabloane de card de titlu",
+      "hu": "Ragyogás, 2D / 3D nézet, 5 kész téma, 6 részecskeeffektus és 7 címkártya-sablon",
+      "sv": "Glöd, 2D- / 3D-vy, 5 färdiga teman, 6 partikeleffekter och 7 mallar för titelkort",
+      "el": "Λάμψη, προβολή 2D / 3D, 5 έτοιμα θέματα, 6 εφέ σωματιδίων και 7 πρότυπα κάρτας τίτλου",
+      "uk": "Світіння, 2D- / 3D-вигляд, 5 готових тем, 6 ефектів частинок і 7 шаблонів титульної картки",
+      "id": "Pendar, tampilan 2D / 3D, 5 tema siap pakai, 6 efek partikel, dan 7 templat kartu judul",
+      "da": "Glød, 2D- / 3D-visning, 5 færdige temaer, 6 partikeleffekter og 7 skabeloner til titelkort",
+      "nb": "Glød, 2D- / 3D-visning, 5 ferdige temaer, 6 partikkeleffekter og 7 maler for tittelkort",
+      "fi": "Hehku, 2D- / 3D-näkymä, 5 valmista teemaa, 6 partikkelitehostetta ja 7 otsikkokorttimallia",
+      "vi": "Phát sáng, chế độ xem 2D / 3D, 5 chủ đề có sẵn, 6 hiệu ứng hạt và 7 mẫu thẻ tiêu đề",
+      "ms": "Cahaya, paparan 2D / 3D, 5 tema sedia ada, 6 kesan zarah dan 7 templat kad tajuk",
+      "ar": "توهّج، وعرض ثنائي / ثلاثي الأبعاد، و5 سمات جاهزة، و6 تأثيرات جسيمات، و7 قوالب لبطاقة العنوان",
+      "fa": "درخشش، نمای دوبعدی / سه‌بعدی، ۵ پوسته آماده، ۶ جلوه ذره‌ای و ۷ الگوی کارت عنوان",
+      "he": "זוהר, תצוגת 2D / 3D, 5 ערכות נושא מוכנות, 6 אפקטים של חלקיקים ו-7 תבניות לכרטיס כותרת",
+      "hi": "चमक, 2D / 3D व्यू, 5 तैयार थीम, 6 पार्टिकल इफ़ेक्ट और 7 टाइटल-कार्ड टेम्पलेट",
+      "th": "แสงเรือง มุมมอง 2D / 3D ธีมสำเร็จรูป 5 แบบ เอฟเฟกต์อนุภาค 6 แบบ และเทมเพลตการ์ดชื่อเพลง 7 แบบ",
+      "zh-TW": "光暈、2D / 3D 視角、5 種現成主題、6 種粒子特效和 7 種標題卡範本",
+      "sk": "Žiara, 2D / 3D pohľad, 5 hotových motívov, 6 časticových efektov a 7 šablón titulnej karty",
+      "hr": "Sjaj, 2D / 3D prikaz, 5 gotovih tema, 6 efekata čestica i 7 predložaka naslovne kartice",
+      "sl": "Žarenje, 2D- / 3D-pogled, 5 pripravljenih tem, 6 učinkov delcev in 7 predlog naslovne kartice",
+      "bg": "Сияние, 2D / 3D изглед, 5 готови теми, 6 ефекта с частици и 7 шаблона за заглавна карта",
+      "lt": "Švytėjimas, 2D / 3D vaizdas, 5 paruoštos temos, 6 dalelių efektai ir 7 pavadinimo kortelės šablonai",
+      "lv": "Mirdzums, 2D / 3D skats, 5 gatavi motīvi, 6 daļiņu efekti un 7 nosaukuma kartes veidnes"
+    },
+    {
+      "tr": "Arka plan görseli, müzik dosyası ve .legato proje dosyaları; toplu üretim için komut satırı aracı",
+      "en": "Background image, music track and .legato project files; a command-line tool for batch rendering",
+      "de": "Hintergrundbild, Musikspur und .legato-Projektdateien; ein Kommandozeilenwerkzeug für Stapel-Renderings",
+      "fr": "Image de fond, piste musicale et fichiers de projet .legato ; un outil en ligne de commande pour le rendu par lots",
+      "es": "Imagen de fondo, pista de música y archivos de proyecto .legato; una herramienta de línea de comandos para renderizar por lotes",
+      "it": "Immagine di sfondo, traccia musicale e file di progetto .legato; uno strumento da riga di comando per il rendering in serie",
+      "pt": "Imagem de fundo, faixa de música e arquivos de projeto .legato; uma ferramenta de linha de comando para renderizar em lote",
+      "pl": "Obraz tła, ścieżka muzyczna i pliki projektu .legato; narzędzie wiersza poleceń do renderowania wsadowego",
+      "ru": "Фоновое изображение, музыкальная дорожка и файлы проектов .legato; инструмент командной строки для пакетного рендера",
+      "ja": "背景画像、音楽トラック、.legato プロジェクトファイル。一括書き出し用のコマンドラインツール",
+      "zh": "背景图片、音乐音轨和 .legato 项目文件；用于批量渲染的命令行工具",
+      "ko": "배경 이미지, 음악 트랙, .legato 프로젝트 파일. 일괄 렌더링용 명령줄 도구",
+      "nl": "Achtergrondafbeelding, muziekspoor en .legato-projectbestanden; een opdrachtregeltool om in batches te renderen",
+      "cs": "Obrázek na pozadí, hudební stopa a projektové soubory .legato; nástroj příkazového řádku pro dávkové vykreslování",
+      "ro": "Imagine de fundal, pistă muzicală și fișiere de proiect .legato; un instrument în linie de comandă pentru randare în serie",
+      "hu": "Háttérkép, zenei sáv és .legato projektfájlok; parancssori eszköz kötegelt rendereléshez",
+      "sv": "Bakgrundsbild, musikspår och .legato-projektfiler; ett kommandoradsverktyg för rendering i omgångar",
+      "el": "Εικόνα φόντου, μουσικό κομμάτι και αρχεία έργου .legato· εργαλείο γραμμής εντολών για μαζική απόδοση",
+      "uk": "Фонове зображення, музична доріжка й файли проєктів .legato; інструмент командного рядка для пакетного рендерингу",
+      "id": "Gambar latar, trek musik, dan berkas proyek .legato; alat baris perintah untuk render massal",
+      "da": "Baggrundsbillede, musikspor og .legato-projektfiler; et kommandolinjeværktøj til rendering i serier",
+      "nb": "Bakgrunnsbilde, musikkspor og .legato-prosjektfiler; et kommandolinjeverktøy for gjengivelse i serier",
+      "fi": "Taustakuva, musiikkiraita ja .legato-projektitiedostot; komentorivityökalu sarjarenderöintiin",
+      "vi": "Ảnh nền, bản nhạc và tệp dự án .legato; công cụ dòng lệnh để kết xuất hàng loạt",
+      "ms": "Imej latar, trek muzik dan fail projek .legato; alat baris perintah untuk pemaparan berkelompok",
+      "ar": "صورة خلفية، ومقطع موسيقي، وملفات مشاريع ‎.legato؛ وأداة سطر أوامر للتصيير الدفعي",
+      "fa": "تصویر پس‌زمینه، قطعه موسیقی و فایل‌های پروژه ‎.legato؛ ابزار خط فرمان برای رندر گروهی",
+      "he": "תמונת רקע, רצועת מוזיקה וקובצי פרויקט ‎.legato; כלי שורת פקודה לרינדור באצווה",
+      "hi": "बैकग्राउंड इमेज, म्यूज़िक ट्रैक और .legato प्रोजेक्ट फ़ाइलें; बैच रेंडरिंग के लिए कमांड-लाइन टूल",
+      "th": "ภาพพื้นหลัง แทร็กเพลง และไฟล์โปรเจกต์ .legato; เครื่องมือบรรทัดคำสั่งสำหรับเรนเดอร์ครั้งละหลายไฟล์",
+      "zh-TW": "背景圖片、音樂音軌和 .legato 專案檔；用於批次算圖的命令列工具",
+      "sk": "Obrázok na pozadí, hudobná stopa a projektové súbory .legato; nástroj príkazového riadka na dávkové vykresľovanie",
+      "hr": "Pozadinska slika, glazbena staza i projektne datoteke .legato; alat naredbenog retka za skupno renderiranje",
+      "sl": "Slika ozadja, glasbena sled in projektne datoteke .legato; orodje ukazne vrstice za paketno upodabljanje",
+      "bg": "Фоново изображение, музикална писта и проектни файлове .legato; инструмент от командния ред за пакетно рендериране",
+      "lt": "Fono paveikslėlis, muzikos takelis ir .legato projektų failai; komandinės eilutės įrankis paketiniam atvaizdavimui",
+      "lv": "Fona attēls, mūzikas celiņš un .legato projektu faili; komandrindas rīks pakešu renderēšanai"
+    },
+    {
+      "tr": "31 dilde arayüz; zayıf bilgisayarlarda da çalışır, yalnızca daha uzun sürer",
+      "en": "Interface in 31 languages; also runs on weak computers, it just takes longer",
+      "de": "Oberfläche in 31 Sprachen; läuft auch auf schwachen Computern, es dauert nur länger",
+      "fr": "Interface en 31 langues ; fonctionne aussi sur des ordinateurs peu puissants, c'est seulement plus long",
+      "es": "Interfaz en 31 idiomas; también funciona en ordenadores poco potentes, solo tarda más",
+      "it": "Interfaccia in 31 lingue; funziona anche su computer poco potenti, solo ci mette di più",
+      "pt": "Interface em 31 idiomas; também roda em computadores fracos, só demora mais",
+      "pl": "Interfejs w 31 językach; działa też na słabych komputerach, tylko dłużej",
+      "ru": "Интерфейс на 31 языке; работает и на слабых компьютерах, просто дольше",
+      "ja": "31 言語のインターフェース。非力なコンピューターでも動作し、時間が長くかかるだけです",
+      "zh": "界面支持 31 种语言；低配电脑也能运行，只是耗时更长",
+      "ko": "31개 언어 인터페이스. 성능이 낮은 컴퓨터에서도 실행되며 시간만 더 걸립니다",
+      "nl": "Interface in 31 talen; werkt ook op zwakke computers, het duurt alleen langer",
+      "cs": "Rozhraní v 31 jazycích; běží i na slabých počítačích, jen to trvá déle",
+      "ro": "Interfață în 31 de limbi; rulează și pe calculatoare slabe, doar că durează mai mult",
+      "hu": "31 nyelvű felület; gyenge gépeken is fut, csak tovább tart",
+      "sv": "Gränssnitt på 31 språk; fungerar även på svaga datorer, det tar bara längre tid",
+      "el": "Διεπαφή σε 31 γλώσσες· τρέχει και σε αδύναμους υπολογιστές, απλώς αργεί περισσότερο",
+      "uk": "Інтерфейс 31 мовою; працює й на слабких комп'ютерах, просто довше",
+      "id": "Antarmuka dalam 31 bahasa; tetap berjalan di komputer lemah, hanya lebih lama",
+      "da": "Brugerflade på 31 sprog; kører også på svage computere, det tager bare længere tid",
+      "nb": "Grensesnitt på 31 språk; kjører også på svake datamaskiner, det tar bare lengre tid",
+      "fi": "Käyttöliittymä 31 kielellä; toimii myös heikoilla tietokoneilla, kestää vain pidempään",
+      "vi": "Giao diện 31 ngôn ngữ; vẫn chạy trên máy tính yếu, chỉ mất nhiều thời gian hơn",
+      "ms": "Antara muka dalam 31 bahasa; turut berjalan pada komputer lemah, cuma mengambil masa lebih lama",
+      "ar": "واجهة بـ 31 لغة؛ يعمل أيضًا على الحواسيب الضعيفة، لكنه يستغرق وقتًا أطول",
+      "fa": "رابط کاربری به ۳۱ زبان؛ روی رایانه‌های ضعیف هم اجرا می‌شود، فقط بیشتر طول می‌کشد",
+      "he": "ממשק ב-31 שפות; פועלת גם במחשבים חלשים, רק לוקח יותר זמן",
+      "hi": "31 भाषाओं में इंटरफ़ेस; कमज़ोर कंप्यूटर पर भी चलता है, बस ज़्यादा समय लगता है",
+      "th": "อินเทอร์เฟซ 31 ภาษา; ทำงานได้แม้บนคอมพิวเตอร์สเปกต่ำ เพียงแต่ใช้เวลานานขึ้น",
+      "zh-TW": "介面支援 31 種語言；效能較弱的電腦也能執行，只是需要更久",
+      "sk": "Rozhranie v 31 jazykoch; beží aj na slabých počítačoch, len to trvá dlhšie",
+      "hr": "Sučelje na 31 jeziku; radi i na slabim računalima, samo traje dulje",
+      "sl": "Vmesnik v 31 jezikih; deluje tudi na šibkih računalnikih, le dlje traja",
+      "bg": "Интерфейс на 31 езика; работи и на слаби компютри, просто отнема повече време",
+      "lt": "Sąsaja 31 kalba; veikia ir silpnuose kompiuteriuose, tik užtrunka ilgiau",
+      "lv": "Saskarne 31 valodā; darbojas arī vājos datoros, tikai ilgāk"
+    }
+  ],
+  "indirmeler": [
+    {
+      "ad": "Windows 10 / 11 · x64 · Setup",
+      "baglanti": "https://github.com/echorequiem/eqo-legato/releases/download/v1.0.0/Eqo-Legato-1.0.0-Setup.exe",
+      "boyut": 38813663
+    },
+    {
+      "ad": "Windows 10 / 11 · x64 · Portable (ZIP)",
+      "baglanti": "https://github.com/echorequiem/eqo-legato/releases/download/v1.0.0/Eqo-Legato-1.0.0-Windows-Portable.zip",
+      "boyut": 52282432
+    },
+    {
+      "ad": "Linux · x86_64 · AppImage",
+      "baglanti": "https://github.com/echorequiem/eqo-legato/releases/download/v1.0.0/Eqo-Legato-1.0.0-x86_64.AppImage",
+      "boyut": 38402552
+    }
+  ],
+  "surumNotlari": [
+    {
+      "surum": "1.0.0",
+      "tarih": "2026-12-07",
+      "notlar": {
+        "tr": [
+          "İlk kararlı sürüm."
+        ],
+        "en": [
+          "First stable release."
+        ],
+        "de": [
+          "Erste stabile Version."
+        ],
+        "fr": [
+          "Première version stable."
+        ],
+        "es": [
+          "Primera versión estable."
+        ],
+        "it": [
+          "Prima versione stabile."
+        ],
+        "pt": [
+          "Primeira versão estável."
+        ],
+        "pl": [
+          "Pierwsza stabilna wersja."
+        ],
+        "ru": [
+          "Первая стабильная версия."
+        ],
+        "ja": [
+          "最初の安定版。"
+        ],
+        "zh": [
+          "首个稳定版本。"
+        ],
+        "ko": [
+          "첫 안정 버전."
+        ],
+        "nl": [
+          "Eerste stabiele versie."
+        ],
+        "cs": [
+          "První stabilní verze."
+        ],
+        "ro": [
+          "Prima versiune stabilă."
+        ],
+        "hu": [
+          "Első stabil kiadás."
+        ],
+        "sv": [
+          "Första stabila versionen."
+        ],
+        "el": [
+          "Πρώτη σταθερή έκδοση."
+        ],
+        "uk": [
+          "Перша стабільна версія."
+        ],
+        "id": [
+          "Rilis stabil pertama."
+        ],
+        "da": [
+          "Første stabile version."
+        ],
+        "nb": [
+          "Første stabile versjon."
+        ],
+        "fi": [
+          "Ensimmäinen vakaa versio."
+        ],
+        "vi": [
+          "Bản ổn định đầu tiên."
+        ],
+        "ms": [
+          "Keluaran stabil pertama."
+        ],
+        "ar": [
+          "أول إصدار مستقر."
+        ],
+        "fa": [
+          "نخستین نسخه پایدار."
+        ],
+        "he": [
+          "גרסה יציבה ראשונה."
+        ],
+        "hi": [
+          "पहला स्थिर संस्करण।"
+        ],
+        "th": [
+          "รุ่นเสถียรรุ่นแรก"
+        ],
+        "zh-TW": [
+          "首個穩定版本。"
+        ],
+        "sk": [
+          "Prvá stabilná verzia."
+        ],
+        "hr": [
+          "Prvo stabilno izdanje."
+        ],
+        "sl": [
+          "Prva stabilna izdaja."
+        ],
+        "bg": [
+          "Първа стабилна версия."
+        ],
+        "lt": [
+          "Pirmoji stabili versija."
+        ],
+        "lv": [
+          "Pirmā stabilā versija."
+        ]
+      }
+    }
+  ]
+}

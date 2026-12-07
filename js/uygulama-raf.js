@@ -26,9 +26,34 @@
     ja: ["まだアプリはありません。", "ダウンロード", "バージョン", "公開日", "プラットフォーム", "サイズ", "動作環境", "ライセンス", "ソースコード", "リリースノート", "機能", "スクリーンショット", "ダウンロードできるバージョンはまだありません。", "概要"],
     zh: ["暂无应用。", "下载", "版本", "发布日期", "平台", "大小", "系统要求", "许可", "源代码", "更新说明", "功能", "截图", "暂无可下载的版本。", "简介"],
     ko: ["아직 앱이 없습니다.", "다운로드", "버전", "출시일", "플랫폼", "크기", "요구 사양", "라이선스", "소스 코드", "릴리스 노트", "기능", "스크린샷", "아직 다운로드할 수 있는 버전이 없습니다.", "소개"],
+    nl: ["Nog geen apps.", "Downloaden", "Versie", "Uitgebracht", "Platform", "Grootte", "Systeemvereisten", "Licentie", "Broncode", "Release-opmerkingen", "Functies", "Schermafbeeldingen", "Nog geen downloadbare versie.", "Over"],
+    cs: ["Zatím žádné aplikace.", "Stáhnout", "Verze", "Vydáno", "Platforma", "Velikost", "Požadavky", "Licence", "Zdrojový kód", "Poznámky k vydání", "Funkce", "Snímky obrazovky", "Zatím žádná verze ke stažení.", "O projektu"],
+    ro: ["Încă nu există aplicații.", "Descarcă", "Versiune", "Lansat", "Platformă", "Dimensiune", "Cerințe", "Licență", "Cod sursă", "Note de versiune", "Funcții", "Capturi de ecran", "Încă nu există o versiune descărcabilă.", "Despre"],
+    hu: ["Még nincsenek alkalmazások.", "Letöltés", "Verzió", "Megjelent", "Platform", "Méret", "Követelmények", "Licenc", "Forráskód", "Kiadási megjegyzések", "Funkciók", "Képernyőképek", "Még nincs letölthető kiadás.", "Névjegy"],
+    sv: ["Inga appar ännu.", "Ladda ner", "Version", "Släppt", "Plattform", "Storlek", "Systemkrav", "Licens", "Källkod", "Versionsinformation", "Funktioner", "Skärmbilder", "Ingen nedladdningsbar version ännu.", "Om"],
+    el: ["Δεν υπάρχουν ακόμη εφαρμογές.", "Λήψη", "Έκδοση", "Κυκλοφορία", "Πλατφόρμα", "Μέγεθος", "Απαιτήσεις", "Άδεια", "Πηγαίος κώδικας", "Σημειώσεις έκδοσης", "Δυνατότητες", "Στιγμιότυπα οθόνης", "Δεν υπάρχει ακόμη έκδοση για λήψη.", "Σχετικά"],
+    uk: ["Застосунків поки немає.", "Завантажити", "Версія", "Випущено", "Платформа", "Розмір", "Системні вимоги", "Ліцензія", "Вихідний код", "Примітки до випуску", "Можливості", "Знімки екрана", "Версії для завантаження поки немає.", "Про проєкт"],
+    id: ["Belum ada aplikasi.", "Unduh", "Versi", "Dirilis", "Platform", "Ukuran", "Persyaratan", "Lisensi", "Kode sumber", "Catatan rilis", "Fitur", "Tangkapan layar", "Belum ada rilis yang bisa diunduh.", "Tentang"],
+    da: ["Ingen apps endnu.", "Download", "Version", "Udgivet", "Platform", "Størrelse", "Systemkrav", "Licens", "Kildekode", "Udgivelsesnoter", "Funktioner", "Skærmbilleder", "Ingen version til download endnu.", "Om"],
+    nb: ["Ingen apper ennå.", "Last ned", "Versjon", "Utgitt", "Plattform", "Størrelse", "Systemkrav", "Lisens", "Kildekode", "Versjonsmerknader", "Funksjoner", "Skjermbilder", "Ingen nedlastbar versjon ennå.", "Om"],
+    fi: ["Ei vielä sovelluksia.", "Lataa", "Versio", "Julkaistu", "Alusta", "Koko", "Järjestelmävaatimukset", "Lisenssi", "Lähdekoodi", "Julkaisutiedot", "Ominaisuudet", "Kuvakaappaukset", "Ladattavaa versiota ei vielä ole.", "Tietoja"],
+    vi: ["Chưa có ứng dụng nào.", "Tải xuống", "Phiên bản", "Phát hành", "Nền tảng", "Dung lượng", "Yêu cầu hệ thống", "Giấy phép", "Mã nguồn", "Ghi chú phát hành", "Tính năng", "Ảnh chụp màn hình", "Chưa có bản phát hành để tải xuống.", "Giới thiệu"],
+    ms: ["Belum ada aplikasi.", "Muat turun", "Versi", "Dikeluarkan", "Platform", "Saiz", "Keperluan", "Lesen", "Kod sumber", "Nota keluaran", "Ciri", "Tangkapan skrin", "Belum ada keluaran untuk dimuat turun.", "Perihal"],
+    ar: ["لا توجد تطبيقات بعد.", "تنزيل", "الإصدار", "تاريخ الإصدار", "المنصة", "الحجم", "المتطلبات", "الترخيص", "الشيفرة المصدرية", "ملاحظات الإصدار", "الميزات", "لقطات الشاشة", "لا يوجد إصدار قابل للتنزيل بعد.", "حول"],
+    fa: ["هنوز برنامه‌ای نیست.", "دانلود", "نسخه", "تاریخ انتشار", "سکو", "حجم", "پیش‌نیازها", "مجوز", "کد منبع", "یادداشت‌های انتشار", "ویژگی‌ها", "نماگرفت‌ها", "هنوز نسخه قابل دانلودی نیست.", "درباره"],
+    he: ["אין עדיין אפליקציות.", "הורדה", "גרסה", "פורסם", "פלטפורמה", "גודל", "דרישות", "רישיון", "קוד מקור", "הערות גרסה", "תכונות", "צילומי מסך", "אין עדיין גרסה להורדה.", "אודות"],
+    hi: ["अभी कोई ऐप नहीं है।", "डाउनलोड करें", "संस्करण", "जारी", "प्लेटफ़ॉर्म", "आकार", "आवश्यकताएँ", "लाइसेंस", "सोर्स कोड", "रिलीज़ नोट्स", "सुविधाएँ", "स्क्रीनशॉट", "अभी कोई डाउनलोड योग्य रिलीज़ नहीं है।", "परिचय"],
+    th: ["ยังไม่มีแอป", "ดาวน์โหลด", "เวอร์ชัน", "เปิดตัว", "แพลตฟอร์ม", "ขนาด", "ความต้องการของระบบ", "สัญญาอนุญาต", "ซอร์สโค้ด", "บันทึกประจำรุ่น", "ฟีเจอร์", "ภาพหน้าจอ", "ยังไม่มีรุ่นให้ดาวน์โหลด", "เกี่ยวกับ"],
+    "zh-TW": ["目前還沒有應用程式。", "下載", "版本", "發布日期", "平台", "大小", "系統需求", "授權", "原始碼", "版本說明", "功能", "螢幕截圖", "目前還沒有可下載的版本。", "關於"],
+    sk: ["Zatiaľ žiadne aplikácie.", "Stiahnuť", "Verzia", "Vydané", "Platforma", "Veľkosť", "Požiadavky", "Licencia", "Zdrojový kód", "Poznámky k vydaniu", "Funkcie", "Snímky obrazovky", "Zatiaľ žiadna verzia na stiahnutie.", "O projekte"],
+    hr: ["Još nema aplikacija.", "Preuzmi", "Verzija", "Objavljeno", "Platforma", "Veličina", "Zahtjevi", "Licenca", "Izvorni kôd", "Bilješke o izdanju", "Značajke", "Snimke zaslona", "Još nema izdanja za preuzimanje.", "O projektu"],
+    sl: ["Aplikacij še ni.", "Prenesi", "Različica", "Izdano", "Platforma", "Velikost", "Zahteve", "Licenca", "Izvorna koda", "Opombe ob izdaji", "Funkcije", "Posnetki zaslona", "Različice za prenos še ni.", "O projektu"],
+    bg: ["Все още няма приложения.", "Изтегляне", "Версия", "Издадено", "Платформа", "Размер", "Изисквания", "Лиценз", "Програмен код", "Бележки по изданието", "Функции", "Екранни снимки", "Все още няма версия за изтегляне.", "За проекта"],
+    lt: ["Programėlių dar nėra.", "Atsisiųsti", "Versija", "Išleista", "Platforma", "Dydis", "Reikalavimai", "Licencija", "Išeitinis kodas", "Laidos pastabos", "Funkcijos", "Ekrano nuotraukos", "Atsisiunčiamos versijos dar nėra.", "Apie"],
+    lv: ["Lietotņu vēl nav.", "Lejupielādēt", "Versija", "Izlaists", "Platforma", "Izmērs", "Prasības", "Licence", "Pirmkods", "Laidiena piezīmes", "Funkcijas", "Ekrānuzņēmumi", "Lejupielādējamas versijas vēl nav.", "Par"],
   };
   const T = Object.fromEntries(Object.entries(RAW).map(([l, a]) => [l, Object.fromEntries(KEYS.map((k, i) => [k, a[i]]))]));
-  const t = () => T[Dil.lang] || T.tr;
+  const t = () => T[Dil.lang] || T.en;
   // durum (Yayında/Yakında/Beta) seçili dile js/dil.js içinde çevrilir
   const status = (s) => Dil.status(s);
   const APPS_N = {
@@ -36,6 +61,31 @@
     fr: (n) => `${n} application${n > 1 ? "s" : ""}`, es: (n) => `${n} ${n > 1 ? "aplicaciones" : "aplicación"}`, it: (n) => `${n} app`,
     pt: (n) => `${n} aplicativo${n > 1 ? "s" : ""}`, pl: (n) => `Aplikacje: ${n}`, ru: (n) => `Приложений: ${n}`,
     ja: (n) => `${n} 個のアプリ`, zh: (n) => `${n} 个应用`, ko: (n) => `앱 ${n}개`,
+    nl: (n) => (n === 1 ? `${n} app` : `${n} apps`),
+    cs: (n) => `Aplikace: ${n}`,
+    ro: (n) => (n === 1 ? `${n} aplicație` : `${n} aplicații`),
+    hu: (n) => `${n} alkalmazás`,
+    sv: (n) => (n === 1 ? `${n} app` : `${n} appar`),
+    el: (n) => (n === 1 ? `${n} εφαρμογή` : `${n} εφαρμογές`),
+    uk: (n) => `Застосунків: ${n}`,
+    id: (n) => `${n} aplikasi`,
+    da: (n) => (n === 1 ? `${n} app` : `${n} apps`),
+    nb: (n) => (n === 1 ? `${n} app` : `${n} apper`),
+    fi: (n) => (n === 1 ? `${n} sovellus` : `${n} sovellusta`),
+    vi: (n) => `${n} ứng dụng`,
+    ms: (n) => `${n} aplikasi`,
+    ar: (n) => `التطبيقات: ${n}`,
+    fa: (n) => `${n} برنامه`,
+    he: (n) => `אפליקציות: ${n}`,
+    hi: (n) => `${n} ऐप`,
+    th: (n) => `${n} แอป`,
+    "zh-TW": (n) => `${n} 個應用程式`,
+    sk: (n) => `Aplikácie: ${n}`,
+    hr: (n) => `Aplikacije: ${n}`,
+    sl: (n) => `Aplikacije: ${n}`,
+    bg: (n) => (n === 1 ? `${n} приложение` : `${n} приложения`),
+    lt: (n) => `Programėlių: ${n}`,
+    lv: (n) => `Lietotnes: ${n}`,
   };
   const stClass = (s) => (s === "Yayında" ? "live" : s === "Beta" ? "beta" : "soon");
 
@@ -57,7 +107,32 @@
       svg: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FCC624"/><ellipse cx="20" cy="23.5" rx="7.6" ry="9" fill="#1D1D1F"/><circle cx="20" cy="13" r="5.4" fill="#1D1D1F"/><ellipse cx="20" cy="25" rx="4.9" ry="6.6" fill="#fff"/><circle cx="18.1" cy="12.2" r="1.35" fill="#fff"/><circle cx="21.9" cy="12.2" r="1.35" fill="#fff"/><circle cx="18.3" cy="12.4" r=".6" fill="#1D1D1F"/><circle cx="21.7" cy="12.4" r=".6" fill="#1D1D1F"/><ellipse cx="20" cy="15.4" rx="2.3" ry="1.1" fill="#F08A00"/><ellipse cx="15.4" cy="32.4" rx="3.3" ry="1.5" fill="#F08A00"/><ellipse cx="24.6" cy="32.4" rx="3.3" ry="1.5" fill="#F08A00"/></svg>' },
   ];
   const NA = { tr: "Mevcut değil", en: "Not available", de: "Nicht verfügbar", fr: "Non disponible", es: "No disponible", it: "Non disponibile",
-    pt: "Indisponível", pl: "Niedostępne", ru: "Недоступно", ja: "利用不可", zh: "暂不可用", ko: "이용 불가" };
+    pt: "Indisponível", pl: "Niedostępne", ru: "Недоступно", ja: "利用不可", zh: "暂不可用", ko: "이용 불가",
+  nl: "Niet beschikbaar",
+  cs: "Není k dispozici",
+  ro: "Indisponibil",
+  hu: "Nem elérhető",
+  sv: "Inte tillgänglig",
+  el: "Μη διαθέσιμο",
+  uk: "Недоступно",
+  id: "Tidak tersedia",
+  da: "Ikke tilgængelig",
+  nb: "Ikke tilgjengelig",
+  fi: "Ei saatavilla",
+  vi: "Không khả dụng",
+  ms: "Tidak tersedia",
+  ar: "غير متاح",
+  fa: "در دسترس نیست",
+  he: "לא זמין",
+  hi: "उपलब्ध नहीं",
+  th: "ไม่พร้อมใช้งาน",
+  "zh-TW": "無法提供",
+  sk: "Nedostupné",
+  hr: "Nije dostupno",
+  sl: "Ni na voljo",
+  bg: "Не е налично",
+  lt: "Neprieinama",
+  lv: "Nav pieejams", };
   const osOf = (d) => (d.os ? OS.find((o) => o.id === d.os) : OS.find((o) => o.re.test(`${P(d.ad) || ""} ${d.baglanti || ""}`)));
 
   let root = null, family = null, page = null, openId = "";
@@ -119,8 +194,8 @@
         ${o ? `<i class="ap-os">${o.svg}</i>` : ""}<span><b>${esc(o ? o.ad : L.download)}</b><small>${esc([P(d.ad), mb(d.boyut)].filter(Boolean).join(" · "))}</small></span>${ICON.down}
       </a>`;
     const dls = OS.map((o) => {
-      const d = a.indirmeler.find((x) => osOf(x) === o);
-      return d ? btn(d, o) : `
+      const ds = a.indirmeler.filter((x) => osOf(x) === o);   // aynı sistemin her paketi (ör. kurulum + taşınabilir)
+      return ds.length ? ds.map((d) => btn(d, o)).join("") : `
       <div class="ap-dl off os-${o.id}" aria-disabled="true">
         <i class="ap-os">${o.svg}</i><span><b>${esc(o.ad)}</b><small>${esc(NA[Dil.lang] || NA.en)}</small></span>
       </div>`;
@@ -168,9 +243,9 @@
      parmakla kaydırma) resimler arasında gezer; Esc, ✕ ya da boşluğa
      tıklamak kapatır. Site içinde kalınır, yeni sekme açılmaz. */
   const LB = {
-    close: { tr: "Kapat", en: "Close", de: "Schließen", fr: "Fermer", es: "Cerrar", it: "Chiudi", pt: "Fechar", pl: "Zamknij", ru: "Закрыть", ja: "閉じる", zh: "关闭", ko: "닫기" },
-    prev: { tr: "Önceki", en: "Previous", de: "Zurück", fr: "Précédente", es: "Anterior", it: "Precedente", pt: "Anterior", pl: "Poprzedni", ru: "Назад", ja: "前へ", zh: "上一张", ko: "이전" },
-    next: { tr: "Sonraki", en: "Next", de: "Weiter", fr: "Suivante", es: "Siguiente", it: "Successiva", pt: "Próxima", pl: "Następny", ru: "Далее", ja: "次へ", zh: "下一张", ko: "다음" },
+    close: { tr: "Kapat", en: "Close", de: "Schließen", fr: "Fermer", es: "Cerrar", it: "Chiudi", pt: "Fechar", pl: "Zamknij", ru: "Закрыть", ja: "閉じる", zh: "关闭", ko: "닫기", nl: "Sluiten", cs: "Zavřít", ro: "Închide", hu: "Bezárás", sv: "Stäng", el: "Κλείσιμο", uk: "Закрити", id: "Tutup", da: "Luk", nb: "Lukk", fi: "Sulje", vi: "Đóng", ms: "Tutup", ar: "إغلاق", fa: "بستن", he: "סגירה", hi: "बंद करें", th: "ปิด", "zh-TW": "關閉", sk: "Zavrieť", hr: "Zatvori", sl: "Zapri", bg: "Затваряне", lt: "Uždaryti", lv: "Aizvērt" },
+    prev: { tr: "Önceki", en: "Previous", de: "Zurück", fr: "Précédente", es: "Anterior", it: "Precedente", pt: "Anterior", pl: "Poprzedni", ru: "Назад", ja: "前へ", zh: "上一张", ko: "이전", nl: "Vorige", cs: "Předchozí", ro: "Anterior", hu: "Előző", sv: "Föregående", el: "Προηγούμενο", uk: "Попередня", id: "Sebelumnya", da: "Forrige", nb: "Forrige", fi: "Edellinen", vi: "Trước", ms: "Sebelumnya", ar: "السابق", fa: "قبلی", he: "הקודם", hi: "पिछला", th: "ก่อนหน้า", "zh-TW": "上一張", sk: "Predchádzajúce", hr: "Prethodno", sl: "Prejšnja", bg: "Предишна", lt: "Ankstesnis", lv: "Iepriekšējais" },
+    next: { tr: "Sonraki", en: "Next", de: "Weiter", fr: "Suivante", es: "Siguiente", it: "Successiva", pt: "Próxima", pl: "Następny", ru: "Далее", ja: "次へ", zh: "下一张", ko: "다음", nl: "Volgende", cs: "Další", ro: "Următor", hu: "Következő", sv: "Nästa", el: "Επόμενο", uk: "Наступна", id: "Berikutnya", da: "Næste", nb: "Neste", fi: "Seuraava", vi: "Tiếp", ms: "Seterusnya", ar: "التالي", fa: "بعدی", he: "הבא", hi: "अगला", th: "ถัดไป", "zh-TW": "下一張", sk: "Ďalšie", hr: "Sljedeće", sl: "Naslednja", bg: "Следваща", lt: "Kitas", lv: "Nākamais" },
   };
   let shots = [], at = 0, lb = null, lbFocus = null;
   function lightbox() {
