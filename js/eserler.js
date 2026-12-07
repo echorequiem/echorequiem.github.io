@@ -259,9 +259,9 @@ window.WORKS = [
       "kapak": "eserler/echo-requiem/op1-slave/kapak.jpg"
     },
     "boyut": {
-      "mp3": 4846546,
-      "flac": 12364018,
-      "wav": 32006234,
+      "mp3": 7075705,
+      "flac": 10520229,
+      "wav": 30165210,
       "nota": 372186,
       "midi": 9838
     },
@@ -296,9 +296,9 @@ window.WORKS = [
       "kapak": "eserler/echo-requiem/op2-waltz-of-broken-clocks/kapak.jpg"
     },
     "boyut": {
-      "mp3": 20003048,
-      "flac": 24067147,
-      "wav": 80736326,
+      "mp3": 8633313,
+      "flac": 24811291,
+      "wav": 66404268,
       "nota": 292962,
       "midi": 11795
     },
@@ -321,17 +321,21 @@ window.WORKS = [
     "calgi": "Piano",
     "ton": "E flat minor",
     "tur": "",
-    "sure": "",
+    "sure": "02:32",
     "lisans": "CC BY-NC-ND 4.0",
     "aciklama": "",
     "dosya": {
+      "mp3": "eserler/echo-requiem/op3-out-of-time/ses.mp3",
+      "flac": "eserler/echo-requiem/op3-out-of-time/ses.flac",
       "wav": "eserler/echo-requiem/op3-out-of-time/ses.wav",
       "nota": "eserler/echo-requiem/op3-out-of-time/nota.pdf",
       "midi": "eserler/echo-requiem/op3-out-of-time/midi.mid",
       "kapak": "eserler/echo-requiem/op3-out-of-time/kapak.jpg"
     },
     "boyut": {
-      "wav": 43894194,
+      "mp3": 6329896,
+      "flac": 21565791,
+      "wav": 44118774,
       "nota": 328036,
       "midi": 12176
     },
