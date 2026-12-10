@@ -234,7 +234,7 @@ window.SANATCILAR = [
       "youtube": "",
       "imslp": ""
     },
-    "eserSayisi": 4
+    "eserSayisi": 5
   }
 ];
 window.WORKS = [
@@ -819,6 +819,70 @@ window.WORKS = [
     ],
     "baglantilar": {
       "youtube": "https://youtu.be/T6ByxXp5vkM",
+      "spotify": "",
+      "appleMusic": "",
+      "imslp": ""
+    }
+  },
+  {
+    "id": "mariage-damour-e-minor",
+    "sanatci": "paul-de-senneville",
+    "baslik": "Mariage d'Amour (E minor)",
+    "opus": "",
+    "yil": 2026,
+    "calgi": "Piano",
+    "ton": "E minor",
+    "tur": "Arrangement",
+    "sure": "04:46",
+    "lisans": "",
+    "aciklama": {
+      "tr": "The Twelve Keys serisinin beşinci videosu: Paul de Senneville'in Mariage d'Amour'u, Echo Requiem'in piyano düzenlemesiyle Mi minörde. Eser telifli olduğu için nota ve ses dosyaları paylaşılmaz; düzenlemeyi videodan izleyebilirsin.",
+      "en": "The fifth video of The Twelve Keys series: Paul de Senneville's Mariage d'Amour in E minor, in Echo Requiem's piano arrangement. The composition is under copyright, so no score or audio downloads are offered; watch the arrangement in the video.",
+      "de": "Das fünfte Video der Reihe The Twelve Keys: Mariage d'Amour von Paul de Senneville in e-Moll, in der Klavierbearbeitung von Echo Requiem. Das Werk ist urheberrechtlich geschützt, daher gibt es keine Noten- oder Audiodownloads.",
+      "fr": "Cinquième vidéo de la série The Twelve Keys : Mariage d'Amour de Paul de Senneville en mi mineur, dans l'arrangement pour piano d'Echo Requiem. L'œuvre étant protégée, aucune partition ni fichier audio n'est proposé au téléchargement.",
+      "es": "El quinto vídeo de la serie The Twelve Keys: Mariage d'Amour de Paul de Senneville en mi menor, en el arreglo para piano de Echo Requiem. La obra está protegida por derechos de autor, por lo que no se ofrecen partituras ni audio para descargar.",
+      "it": "Il quinto video della serie The Twelve Keys: Mariage d'Amour di Paul de Senneville in mi minore, nell'arrangiamento per pianoforte di Echo Requiem. L'opera è protetta dal diritto d'autore, quindi spartito e audio non sono scaricabili.",
+      "pt": "O quinto vídeo da série The Twelve Keys: Mariage d'Amour de Paul de Senneville em mi menor, no arranjo para piano de Echo Requiem. A obra está protegida por direitos autorais, por isso não há partitura nem áudio para baixar.",
+      "pl": "Piąte wideo z serii The Twelve Keys: Mariage d'Amour Paula de Senneville'a w e-moll, w aranżacji fortepianowej Echo Requiem. Utwór jest chroniony prawem autorskim, dlatego nuty i nagrania nie są do pobrania.",
+      "ru": "Пятое видео серии The Twelve Keys: Mariage d'Amour Поля де Сенневиля в ми миноре в фортепианной аранжировке Echo Requiem. Произведение защищено авторским правом, поэтому ноты и аудио для скачивания не предоставляются.",
+      "ja": "シリーズ「The Twelve Keys」の第5弾：ポール・ド・センヌヴィル『Mariage d'Amour』を Echo Requiem のピアノ編曲でホ短調で。作品は著作権で保護されているため、楽譜や音源のダウンロードはありません。",
+      "zh": "The Twelve Keys 系列的第五个视频：Paul de Senneville 的《Mariage d'Amour》，Echo Requiem 钢琴改编，E小调。作品受版权保护，因此不提供乐谱和音频下载。",
+      "ko": "The Twelve Keys 시리즈의 다섯 번째 영상: 폴 드 센느빌의 《Mariage d'Amour》를 Echo Requiem의 피아노 편곡으로 마단조에서. 작품이 저작권으로 보호되므로 악보와 음원 다운로드는 제공되지 않습니다.",
+      "nl": "De vijfde video van de serie The Twelve Keys: Mariage d'Amour van Paul de Senneville in e-mineur, in het pianoarrangement van Echo Requiem. Het werk is auteursrechtelijk beschermd, dus er zijn geen partituren of audio om te downloaden; bekijk het arrangement in de video.",
+      "cs": "Páté video série The Twelve Keys: Mariage d'Amour Paula de Senneville v e moll, v klavírní úpravě Echo Requiem. Skladba je chráněna autorským právem, proto noty ani zvuk nelze stáhnout; úpravu si poslechněte ve videu.",
+      "ro": "Al cincilea video din seria The Twelve Keys: Mariage d'Amour de Paul de Senneville în mi minor, în aranjamentul pentru pian al lui Echo Requiem. Compoziția este protejată de drepturi de autor, așa că nu se oferă partitură sau audio de descărcat; urmărește aranjamentul în video.",
+      "hu": "A The Twelve Keys sorozat ötödik videója: Paul de Senneville Mariage d'Amour című darabja e-mollban, Echo Requiem zongoraátiratában. A mű szerzői jogvédelem alatt áll, ezért kotta és hangfájl nem tölthető le; az átiratot a videóban nézheted meg.",
+      "sv": "Den femte videon i serien The Twelve Keys: Paul de Sennevilles Mariage d'Amour i e-moll, i Echo Requiems pianoarrangemang. Verket är upphovsrättsskyddat, så inga noter eller ljudfiler finns att ladda ner; se arrangemanget i videon.",
+      "el": "Το πέμπτο βίντεο της σειράς The Twelve Keys: το Mariage d'Amour του Paul de Senneville σε μι ελάσσονα, στη διασκευή για πιάνο του Echo Requiem. Η σύνθεση προστατεύεται από πνευματικά δικαιώματα, γι' αυτό δεν διατίθενται παρτιτούρα ή ήχος για λήψη· δες τη διασκευή στο βίντεο.",
+      "uk": "П'яте відео серії The Twelve Keys: Mariage d'Amour Поля де Сенневіля в мі мінорі у фортепіанному аранжуванні Echo Requiem. Твір захищений авторським правом, тому ноти й аудіо не завантажуються; дивіться аранжування у відео.",
+      "id": "Video kelima seri The Twelve Keys: Mariage d'Amour karya Paul de Senneville dalam E minor, dalam aransemen piano Echo Requiem. Komposisi ini dilindungi hak cipta, jadi partitur dan audio tidak dapat diunduh; tonton aransemennya di video.",
+      "da": "Den femte video i serien The Twelve Keys: Paul de Sennevilles Mariage d'Amour i e-mol, i Echo Requiems klaverarrangement. Værket er ophavsretligt beskyttet, så der er ingen noder eller lyd at downloade; se arrangementet i videoen.",
+      "nb": "Den femte videoen i serien The Twelve Keys: Paul de Sennevilles Mariage d'Amour i e-moll, i Echo Requiems pianoarrangement. Verket er opphavsrettslig beskyttet, så det finnes ingen noter eller lyd å laste ned; se arrangementet i videoen.",
+      "fi": "The Twelve Keys -sarjan viides video: Paul de Sennevillen Mariage d'Amour e-mollissa Echo Requiemin pianosovituksena. Teos on tekijänoikeuden suojaama, joten nuotteja tai ääntä ei voi ladata; katso sovitus videolta.",
+      "vi": "Video thứ năm của loạt The Twelve Keys: Mariage d'Amour của Paul de Senneville ở giọng Mi thứ, theo bản phối piano của Echo Requiem. Tác phẩm được bảo hộ bản quyền nên không có bản nhạc hay âm thanh để tải xuống; hãy xem bản phối trong video.",
+      "ms": "Video kelima siri The Twelve Keys: Mariage d'Amour karya Paul de Senneville dalam E minor, dalam gubahan piano Echo Requiem. Gubahan ini dilindungi hak cipta, jadi tiada skor atau audio untuk dimuat turun; tonton gubahannya dalam video.",
+      "ar": "الفيديو الخامس من سلسلة The Twelve Keys: مقطوعة Mariage d'Amour لبول دو سينفيل من مقام مي الصغير، بتوزيع Echo Requiem للبيانو. المقطوعة محمية بحقوق النشر، لذا لا تتوفر نوتة أو ملفات صوتية للتنزيل؛ شاهد التوزيع في الفيديو.",
+      "fa": "پنجمین ویدیوی مجموعه The Twelve Keys: قطعه Mariage d'Amour اثر پل دو سنویل در می مینور، با تنظیم پیانوی Echo Requiem. این اثر زیر حق نشر است، بنابراین نت یا فایل صوتی برای دانلود ارائه نمی‌شود؛ تنظیم را در ویدیو ببینید.",
+      "he": "הסרטון החמישי בסדרה The Twelve Keys: ‏Mariage d'Amour של פול דה סנוויל במי מינור, בעיבוד לפסנתר של Echo Requiem. היצירה מוגנת בזכויות יוצרים, ולכן אין תווים או שמע להורדה; צפו בעיבוד בסרטון.",
+      "hi": "The Twelve Keys शृंखला का पाँचवाँ वीडियो: पॉल द सेनेविल का Mariage d'Amour, E माइनर में, Echo Requiem के पियानो अरेंजमेंट में। यह रचना कॉपीराइट के अधीन है, इसलिए स्वरलिपि या ऑडियो डाउनलोड के लिए नहीं है; अरेंजमेंट वीडियो में देखें।",
+      "th": "วิดีโอที่ห้าของซีรีส์ The Twelve Keys: Mariage d'Amour ของ Paul de Senneville ในคีย์ E ไมเนอร์ ในการเรียบเรียงสำหรับเปียโนของ Echo Requiem เพลงนี้มีลิขสิทธิ์ จึงไม่มีโน้ตเพลงหรือไฟล์เสียงให้ดาวน์โหลด รับชมการเรียบเรียงได้ในวิดีโอ",
+      "zh-TW": "The Twelve Keys 系列的第五支影片：Paul de Senneville 的《Mariage d'Amour》，E小調，Echo Requiem 鋼琴改編。作品受著作權保護，因此不提供樂譜和音訊下載；請在影片中欣賞這份改編。",
+      "sk": "Piate video série The Twelve Keys: Mariage d'Amour od Paula de Senneville v e mol, v klavírnej úprave Echo Requiem. Skladba je chránená autorským právom, preto noty ani zvuk nie sú na stiahnutie; úpravu si pozrite vo videu.",
+      "hr": "Peti video serije The Twelve Keys: Mariage d'Amour Paula de Sennevillea u e-molu, u klavirskom aranžmanu Echo Requiema. Skladba je zaštićena autorskim pravom, pa note i zvuk nisu dostupni za preuzimanje; aranžman pogledajte u videu.",
+      "sl": "Peti video serije The Twelve Keys: Mariage d'Amour Paula de Sennevilla v e-molu, v klavirski priredbi Echo Requiema. Skladba je zaščitena z avtorskimi pravicami, zato notnega zapisa in zvoka ni mogoče prenesti; priredbo si oglejte v videu.",
+      "bg": "Петото видео от поредицата The Twelve Keys: Mariage d'Amour на Пол дьо Сенвил в ми минор, в аранжимента за пиано на Echo Requiem. Творбата е защитена с авторско право, затова ноти и звук не се предлагат за изтегляне; гледайте аранжимента във видеото.",
+      "lt": "Penktasis serijos The Twelve Keys vaizdo įrašas: Paulio de Senneville'io Mariage d'Amour e-moll tonacijoje, Echo Requiem fortepijono aranžuotė. Kūrinys saugomas autorių teisių, todėl natų ir garso įrašų atsisiųsti negalima; aranžuotę žiūrėkite vaizdo įraše.",
+      "lv": "Sērijas The Twelve Keys piektais video: Pola de Senvila Mariage d'Amour mi minorā, Echo Requiem klavieru aranžējumā. Skaņdarbs ir aizsargāts ar autortiesībām, tāpēc notis un audio nav lejupielādējami; aranžējumu skatiet video."
+    },
+    "dosya": {
+      "kapak": "eserler/paul-de-senneville/mariage-damour-e-minor/kapak.jpg"
+    },
+    "boyut": {},
+    "videolar": [
+      "VYTUY-qCYAU"
+    ],
+    "baglantilar": {
+      "youtube": "https://youtu.be/VYTUY-qCYAU",
       "spotify": "",
       "appleMusic": "",
       "imslp": ""

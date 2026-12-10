@@ -798,8 +798,6 @@ body.show-detail .ambience { visibility: hidden; }
   .pager b { font-size: 15px; }
 }
 @media (max-width: 400px) {
-  .topbar nav a[href^="mailto"] { display: none; }
-  .topbar nav a[href="#/requiem"] { display: none; }   /* dar ekranda: Güncellemeler + tema + ses yeter */
   .topbar { padding-left: 14px; }
 }
 
@@ -1561,4 +1559,46 @@ body.show-detail .view-detail.rich .ap-tile { animation: msgIn .8s var(--ease) b
 @media (hover: none) {
   .ap-tile:hover, .upd-card.has-link:hover, .rq-cover:hover img, .rq-yt:hover img, .ap-shot:hover { transform: none; }
   [data-bracket]:hover > .br::before, [data-bracket]:hover > .br::after { transform: none; }
+}
+
+/* ==========================================================
+   İLETİŞİM PENCERESİ (js/iletisim.js)
+   ========================================================== */
+.ct-modal {
+  position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 16px;
+  background: rgba(0, 8, 10, .55);
+  opacity: 0; visibility: hidden; transition: opacity .45s var(--ease), visibility 0s linear .45s;
+}
+.ct-modal.open { opacity: 1; visibility: visible; transition: opacity .45s var(--ease), visibility 0s; }
+.ct-box {
+  width: min(560px, 100%); max-height: calc(100vh - 32px); overflow-y: auto;
+  padding: 34px 34px 30px; border-radius: 28px; color: var(--text);
+  transform: translate3d(0, 24px, 0) scale(.98); transition: transform .7s var(--ease);
+}
+.ct-modal.open .ct-box { transform: none; }
+.ct-close { position: absolute; top: 16px; inset-inline-end: 16px; }
+.ct-box h2 { margin: 0 0 12px; font-size: 30px; font-weight: 600; letter-spacing: -.01em; }
+.ct-intro { margin: 0 0 22px; font-size: 16px; line-height: 1.6; }
+.ct-label { display: block; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.ct-mail { padding: 18px 20px; border-radius: 20px; background: var(--chip); margin-bottom: 20px; }
+.ct-mail-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ct-addr { font-size: 19px; font-weight: 600; color: var(--text); overflow-wrap: anywhere; direction: ltr; unicode-bidi: isolate; }
+.ct-addr:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ct-copy {
+  margin-inline-start: auto; padding: 7px 14px; border-radius: 999px; font-size: 13px;
+  background: var(--chip-2); color: var(--text); transition: background .4s var(--ease);
+}
+.ct-copy:hover { background: color-mix(in srgb, var(--text) 18%, transparent); }
+.ct-copy.ok { background: color-mix(in srgb, #72FA78 30%, transparent); }
+.ct-reply { display: block; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.ct-note { margin: 0 0 12px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+.ct-links { margin-top: 20px; }
+.ct-link-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.ct-link-row a { padding: 8px 16px; border-radius: 999px; background: var(--chip); font-size: 14px; transition: background .4s var(--ease); }
+.ct-link-row a:hover { background: var(--chip-2); }
+@media (max-width: 600px) {
+  .ct-box { padding: 28px 20px 22px; border-radius: 24px; }
+  .ct-box h2 { font-size: 25px; }
+  .ct-addr { font-size: 14px; }
+  .ct-mail { padding: 16px; }
 }

@@ -10,6 +10,8 @@
                    sayfanın kendisi üretir, ör. eser sayısı)
    Metinler { tr, en, de, … } biçiminde her dil için yazılır; eksik dilde İngilizcesi görünür.
    ========================================================== */
+// henüz ürünü olmayan ailelerin panel açıklaması
+const SOON = { tr: "Yakında...", en: "Coming soon...", de: "Demnächst...", fr: "Bientôt...", es: "Próximamente...", it: "Prossimamente...", pt: "Em breve...", pl: "Wkrótce...", ru: "Скоро...", ja: "近日公開…", zh: "即将推出……", ko: "곧 공개됩니다...", nl: "Binnenkort...", cs: "Již brzy...", ro: "În curând...", hu: "Hamarosan...", sv: "Kommer snart...", el: "Σύντομα...", uk: "Незабаром...", id: "Segera hadir...", da: "Kommer snart...", nb: "Kommer snart...", fi: "Tulossa pian...", vi: "Sắp ra mắt...", ms: "Akan datang...", ar: "قريبًا...", fa: "به‌زودی...", he: "בקרוב...", hi: "जल्द आ रहा है...", th: "เร็ว ๆ นี้...", "zh-TW": "即將推出……", sk: "Už čoskoro...", hr: "Uskoro...", sl: "Kmalu...", bg: "Очаквайте скоро...", lt: "Jau greitai...", lv: "Drīzumā..." };
 window.APPS = [
   {
     id: "requiem",
@@ -111,16 +113,32 @@ window.APPS = [
     status: "Yayında",
     page: "Uygulamalar",   // kendi sayfası var: js/uygulama-raf.js (uygulamalar: js/uygulamalar.js)
   },
+  {
+    id: "game",
+    name: "Echo Game",
+    code: "AİLE 04",
+    color: "#FD3D38",
+    logo: "assets/brand/echo-game.webp",
+    category: { tr: "Oyunlar", en: "Games", de: "Spiele", fr: "Jeux", es: "Juegos", it: "Giochi", pt: "Jogos", pl: "Gry", ru: "Игры", ja: "ゲーム", zh: "游戏", ko: "게임", nl: "Games", cs: "Hry", ro: "Jocuri", hu: "Játékok", sv: "Spel", el: "Παιχνίδια", uk: "Ігри", id: "Gim", da: "Spil", nb: "Spill", fi: "Pelit", vi: "Trò chơi", ms: "Permainan", ar: "ألعاب", fa: "بازی‌ها", he: "משחקים", hi: "गेम", th: "เกม", "zh-TW": "遊戲", sk: "Hry", hr: "Igre", sl: "Igre", bg: "Игри", lt: "Žaidimai", lv: "Spēles" },
+    description: SOON,
+    status: "Yakında",
+  },
+  {
+    id: "soft",
+    name: "Echo Soft",
+    code: "AİLE 06",
+    color: "#FFFFFF",
+    logo: "assets/brand/echo-soft.webp",
+    category: { tr: "İşletim sistemi", en: "Operating system", de: "Betriebssystem", fr: "Système d'exploitation", es: "Sistema operativo", it: "Sistema operativo", pt: "Sistema operacional", pl: "System operacyjny", ru: "Операционная система", ja: "オペレーティングシステム", zh: "操作系统", ko: "운영 체제", nl: "Besturingssysteem", cs: "Operační systém", ro: "Sistem de operare", hu: "Operációs rendszer", sv: "Operativsystem", el: "Λειτουργικό σύστημα", uk: "Операційна система", id: "Sistem operasi", da: "Styresystem", nb: "Operativsystem", fi: "Käyttöjärjestelmä", vi: "Hệ điều hành", ms: "Sistem pengendalian", ar: "نظام تشغيل", fa: "سیستم‌عامل", he: "מערכת הפעלה", hi: "ऑपरेटिंग सिस्टम", th: "ระบบปฏิบัติการ", "zh-TW": "作業系統", sk: "Operačný systém", hr: "Operacijski sustav", sl: "Operacijski sistem", bg: "Операционна система", lt: "Operacinė sistema", lv: "Operētājsistēma" },
+    description: SOON,
+    status: "Yakında",
+  },
 ];
 
 /* Şimdilik ana ekranda olmayan aileler. Birini geri getirmek için
    bloğu yukarıdaki listeye taşı.
   { id: "song", name: "Echo Song", code: "AİLE 03", color: "#72FA78", logo: "assets/brand/echo-song.webp",
     category: "Müzik", tagline: "Müzik dinleme ve paylaşma", description: "...", soon: "...", status: "Yakında" },
-  { id: "game", name: "Echo Game", code: "AİLE 04", color: "#FD3D38", logo: "assets/brand/echo-game.webp",
-    category: "Oyun", tagline: "Oyunlar", description: "...", soon: "...", status: "Yakında" },
   { id: "apps", name: "Echo Apps", code: "AİLE 05", color: "#FE9154", logo: "assets/brand/echo-apps.webp",
     category: "Uygulamalar", tagline: "Günlük uygulamalar", description: "...", soon: "...", status: "Yakında" },
-  { id: "soft", name: "Echo Soft", code: "AİLE 06", color: "#FFFFFF", logo: "assets/brand/echo-soft.webp",
-    category: "İşletim sistemi", tagline: "Gentoo tabanlı işletim sistemi", description: "...", soon: "...", status: "Yakında" },
 */
