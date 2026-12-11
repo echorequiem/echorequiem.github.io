@@ -88,8 +88,8 @@ window.UYGULAMALAR = {
         "lv": "Pārvērš MusicXML partitūras ritošu nošu video, kurā skanošā nots mirdz jūsu izvēlētajā krāsā. Pievienojiet fona attēlu vai video, mūzikas celiņu un sākuma un beigu ekrānus; rezultāts tiek eksportēts kadru pa kadram kā MP4 vai WebM, līdz 4K. Interneta savienojums nav vajadzīgs: viss paliek jūsu datorā."
       },
       "durum": "Yayında",
-      "surum": "1.1.1",
-      "tarih": "2026-12-07",
+      "surum": "1.1.2",
+      "tarih": "2026-12-11",
       "platformlar": [
         "Windows 10 / 11",
         "Linux",
@@ -214,6 +214,45 @@ window.UYGULAMALAR = {
           "bg": "Всяка звучаща нота свети, докато трае; трелите проблясват, лигите текат като вода",
           "lt": "Kiekviena skambanti nata švyti visą savo trukmę; trelės mirguliuoja, legato lankeliai teka kaip vanduo",
           "lv": "Katra skanošā nots mirdz visu savu ilgumu; trilleri mirguļo, legato līknes plūst kā ūdens"
+        },
+        {
+          "tr": "MuseScore paletlerindeki tüm işaretler, her biri kendine özgü parlamayla; tekrarlar, 1. / 2. bitişler ve D.C. / D.S. / Coda MuseScore'un çaldığı sırayla oynatılır",
+          "en": "Every symbol of the MuseScore palettes, each with its own glow; repeats, 1st / 2nd endings and D.C. / D.S. / Coda play in the order MuseScore plays them",
+          "de": "Alle Zeichen der MuseScore-Paletten, jedes mit eigenem Leuchten; Wiederholungen, 1. / 2. Klammern und D.C. / D.S. / Coda in der Reihenfolge von MuseScore",
+          "fr": "Tous les symboles des palettes de MuseScore, chacun avec sa propre lueur ; reprises, 1re / 2e fins et D.C. / D.S. / Coda joués dans l'ordre de MuseScore",
+          "es": "Todos los símbolos de las paletas de MuseScore, cada uno con su propio brillo; repeticiones, 1.ª / 2.ª casillas y D.C. / D.S. / Coda en el orden de MuseScore",
+          "it": "Tutti i simboli delle tavolozze di MuseScore, ognuno con la sua luce; ritornelli, 1ª / 2ª volta e D.C. / D.S. / Coda nell'ordine di MuseScore",
+          "pt": "Todos os símbolos das paletas do MuseScore, cada um com seu próprio brilho; repetições, 1ª / 2ª casas e D.C. / D.S. / Coda na ordem do MuseScore",
+          "pl": "Wszystkie symbole z palet MuseScore, każdy z własnym blaskiem; powtórzenia, 1. / 2. zakończenia oraz D.C. / D.S. / Coda w kolejności MuseScore",
+          "ru": "Все символы палитр MuseScore, у каждого своё свечение; повторы, 1-я / 2-я вольты и D.C. / D.S. / Coda — в порядке MuseScore",
+          "ja": "MuseScore のパレットのすべての記号をそれぞれ独自の光り方で表示。反復、1番 / 2番括弧、D.C. / D.S. / Coda を MuseScore と同じ順序で再生",
+          "zh": "MuseScore 调色板中的所有符号，各有其发光方式；反复、第 1 / 2 结尾以及 D.C. / D.S. / Coda 按 MuseScore 的顺序播放",
+          "ko": "MuseScore 팔레트의 모든 기호를 각자의 빛으로 표시. 도돌이표, 1 / 2번 괄호, D.C. / D.S. / Coda를 MuseScore 순서대로 재생",
+          "nl": "Alle tekens uit de MuseScore-paletten, elk met een eigen gloed; herhalingen, 1e / 2e volta's en D.C. / D.S. / Coda in de volgorde van MuseScore",
+          "cs": "Všechny symboly z palet MuseScore, každý s vlastní září; repetice, 1. / 2. volty a D.C. / D.S. / Coda v pořadí jako v MuseScore",
+          "ro": "Toate simbolurile din paletele MuseScore, fiecare cu strălucirea sa; repetițiile, voltele 1 / 2 și D.C. / D.S. / Coda în ordinea din MuseScore",
+          "hu": "A MuseScore palettáinak minden jele, mindegyik saját fénnyel; ismétlések, 1. / 2. volták és D.C. / D.S. / Coda a MuseScore sorrendjében",
+          "sv": "Alla tecken i MuseScores paletter, vart och ett med sitt eget sken; repriser, 1:a / 2:a volta och D.C. / D.S. / Coda i MuseScores ordning",
+          "el": "Όλα τα σύμβολα των παλετών του MuseScore, το καθένα με τη δική του λάμψη· επαναλήψεις, 1η / 2η καταλήξεις και D.C. / D.S. / Coda με τη σειρά του MuseScore",
+          "uk": "Усі символи палітр MuseScore, кожен зі своїм світінням; повтори, 1-ша / 2-га вольти та D.C. / D.S. / Coda — у порядку MuseScore",
+          "id": "Semua simbol di palet MuseScore, masing-masing dengan cahayanya sendiri; pengulangan, akhiran 1 / 2, dan D.C. / D.S. / Coda sesuai urutan MuseScore",
+          "da": "Alle tegn i MuseScores paletter, hvert med sit eget skær; gentagelser, 1. / 2. volte og D.C. / D.S. / Coda i MuseScores rækkefølge",
+          "nb": "Alle tegnene i MuseScores paletter, hvert med sin egen glød; repetisjoner, 1. / 2. volte og D.C. / D.S. / Coda i MuseScores rekkefølge",
+          "fi": "Kaikki MuseScoren palettien merkit, jokainen omalla hehkullaan; toistot, 1. / 2. maalit sekä D.C. / D.S. / Coda MuseScoren järjestyksessä",
+          "vi": "Mọi ký hiệu trong bảng ký hiệu của MuseScore, mỗi loại một cách phát sáng; dấu nhắc lại, khung kết 1 / 2 và D.C. / D.S. / Coda phát theo thứ tự của MuseScore",
+          "ms": "Semua simbol dalam palet MuseScore, setiap satu dengan cahayanya sendiri; ulangan, pengakhiran 1 / 2 dan D.C. / D.S. / Coda mengikut susunan MuseScore",
+          "ar": "كل رموز لوحات MuseScore، ولكل منها توهجه الخاص؛ والإعادات والنهايتان الأولى / الثانية وD.C. / D.S. / Coda بترتيب MuseScore",
+          "fa": "همه نمادهای پالت‌های MuseScore، هر کدام با درخشش خودش؛ تکرارها، پایان‌بندی ۱ / ۲ و D.C. / D.S. / Coda به ترتیب MuseScore",
+          "he": "כל הסמלים שבלוחות של MuseScore, כל אחד בזוהר משלו; חזרות, סיומות 1 / 2 ו-D.C. / D.S. / Coda בסדר של MuseScore",
+          "hi": "MuseScore पैलेट के सभी चिह्न, हर एक की अपनी चमक; पुनरावृत्तियाँ, पहला / दूसरा अंत और D.C. / D.S. / Coda, MuseScore के क्रम में",
+          "th": "สัญลักษณ์ทุกตัวในพาเลตต์ของ MuseScore แต่ละตัวเรืองแสงในแบบของตัวเอง เครื่องหมายย้อน ตอนจบที่ 1 / 2 และ D.C. / D.S. / Coda เล่นตามลำดับของ MuseScore",
+          "zh-TW": "MuseScore 調色盤中的所有符號，各有其發光方式；反覆、第 1 / 2 結尾以及 D.C. / D.S. / Coda 依 MuseScore 的順序播放",
+          "sk": "Všetky symboly z paliet MuseScore, každý s vlastnou žiarou; repetície, 1. / 2. volty a D.C. / D.S. / Coda v poradí ako v MuseScore",
+          "hr": "Svi simboli iz paleta MuseScorea, svaki sa svojim sjajem; ponavljanja, 1. / 2. volte i D.C. / D.S. / Coda redoslijedom MuseScorea",
+          "sl": "Vsi simboli iz palet MuseScore, vsak s svojim sijem; ponovitve, 1. / 2. volte ter D.C. / D.S. / Coda v vrstnem redu MuseScore",
+          "bg": "Всички символи от палитрите на MuseScore, всеки със свое сияние; повторения, 1-во / 2-ро волта и D.C. / D.S. / Coda в реда на MuseScore",
+          "lt": "Visi MuseScore paletių simboliai, kiekvienas su savo švytėjimu; kartojimai, 1 / 2 voltos ir D.C. / D.S. / Coda MuseScore tvarka",
+          "lv": "Visi MuseScore palešu simboli, katrs ar savu mirdzumu; atkārtojumi, 1. / 2. voltas un D.C. / D.S. / Coda MuseScore secībā"
         },
         {
           "tr": "Piyano klavyesi: çalan notaların tuşları videonun altında parlama renginde basılır",
@@ -450,43 +489,43 @@ window.UYGULAMALAR = {
           "lv": "Ieraksta pārbaude: atrod katru partitūras noti jūsu ierakstā un parāda, kur tie atšķiras; pēc tam notis var sekot ierakstam"
         },
         {
-          "tr": "Render öncesi videonun son halini önizleme, projeleri kaydetme, HD nota şeridi görseli, 31 arayüz dili",
-          "en": "Preview of the finished video before rendering, saved projects, HD score-strip images, 31 interface languages",
-          "de": "Vorschau des fertigen Videos vor dem Rendern, gespeicherte Projekte, HD-Notenstreifen als Bild, 31 Sprachen der Oberfläche",
-          "fr": "Aperçu de la vidéo finale avant le rendu, projets enregistrés, images HD de la bande de partition, interface en 31 langues",
-          "es": "Vista previa del vídeo final antes de renderizar, proyectos guardados, imágenes HD de la tira de partitura, interfaz en 31 idiomas",
-          "it": "Anteprima del video finito prima del rendering, progetti salvati, immagini HD della striscia di spartito, interfaccia in 31 lingue",
-          "pt": "Prévia do vídeo final antes da renderização, projetos salvos, imagens HD da faixa da partitura, interface em 31 idiomas",
-          "pl": "Podgląd gotowego filmu przed renderowaniem, zapisane projekty, obrazy HD paska nut, interfejs w 31 językach",
-          "ru": "Предпросмотр готового видео перед рендером, сохранение проектов, HD-изображения нотной ленты, интерфейс на 31 языке",
-          "ja": "レンダー前に完成動画をプレビュー、プロジェクトの保存、HD の楽譜帯画像、31 の表示言語",
-          "zh": "渲染前预览成片、保存项目、高清乐谱条图片、31 种界面语言",
-          "ko": "렌더링 전 완성 영상 미리보기, 프로젝트 저장, HD 악보 띠 이미지, 31개 인터페이스 언어",
-          "nl": "Voorbeeld van de uiteindelijke video vóór het renderen, opgeslagen projecten, HD-afbeeldingen van de partituurstrook, 31 interfacetalen",
-          "cs": "Náhled hotového videa před vykreslením, ukládání projektů, HD obrázky notového pásu, 31 jazyků rozhraní",
-          "ro": "Previzualizarea videoclipului final înainte de randare, proiecte salvate, imagini HD ale benzii de partitură, 31 de limbi ale interfeței",
-          "hu": "A kész videó előnézete renderelés előtt, mentett projektek, HD kottasáv-képek, 31 nyelvű felület",
-          "sv": "Förhandsvisning av den färdiga videon före rendering, sparade projekt, HD-bilder av notremsan, 31 gränssnittsspråk",
-          "el": "Προεπισκόπηση του τελικού βίντεο πριν από την απόδοση, αποθηκευμένα έργα, εικόνες HD της λωρίδας παρτιτούρας, 31 γλώσσες διεπαφής",
-          "uk": "Попередній перегляд готового відео перед рендерингом, збереження проєктів, HD-зображення нотної стрічки, 31 мова інтерфейсу",
-          "id": "Pratinjau video akhir sebelum render, proyek tersimpan, gambar HD jalur partitur, 31 bahasa antarmuka",
-          "da": "Forhåndsvisning af den færdige video før rendering, gemte projekter, HD-billeder af nodestriben, 31 sprog i brugerfladen",
-          "nb": "Forhåndsvisning av den ferdige videoen før gjengivelse, lagrede prosjekter, HD-bilder av notestripen, 31 språk i grensesnittet",
-          "fi": "Valmiin videon esikatselu ennen renderöintiä, tallennetut projektit, HD-kuvat nuottinauhasta, 31 käyttöliittymän kieltä",
-          "vi": "Xem trước video hoàn chỉnh trước khi kết xuất, lưu dự án, ảnh HD dải bản nhạc, 31 ngôn ngữ giao diện",
-          "ms": "Pratonton video akhir sebelum pemaparan, projek yang disimpan, imej HD jalur skor, 31 bahasa antara muka",
-          "ar": "معاينة الفيديو النهائي قبل التصيير، وحفظ المشاريع، وصور عالية الدقة لشريط النوتة، و31 لغة للواجهة",
-          "fa": "پیش‌نمایش ویدیوی نهایی پیش از رندر، ذخیره پروژه‌ها، تصویرهای HD نوار نت، ۳۱ زبان رابط کاربری",
-          "he": "תצוגה מקדימה של הסרטון הסופי לפני הרינדור, שמירת פרויקטים, תמונות HD של רצועת התווים, 31 שפות ממשק",
-          "hi": "रेंडर से पहले तैयार वीडियो का पूर्वावलोकन, सहेजे गए प्रोजेक्ट, स्वरलिपि-पट्टी की HD इमेज, 31 इंटरफ़ेस भाषाएँ",
-          "th": "ดูตัวอย่างวิดีโอสำเร็จก่อนเรนเดอร์ บันทึกโปรเจกต์ ภาพแถบโน้ตความละเอียด HD อินเทอร์เฟซ 31 ภาษา",
-          "zh-TW": "算圖前預覽成品影片、儲存專案、高畫質樂譜條圖片、31 種介面語言",
-          "sk": "Náhľad hotového videa pred vykreslením, ukladanie projektov, HD obrázky notového pásu, 31 jazykov rozhrania",
-          "hr": "Pregled gotovog videa prije renderiranja, spremljeni projekti, HD slike notne trake, 31 jezik sučelja",
-          "sl": "Predogled končnega videa pred upodabljanjem, shranjeni projekti, HD-slike notnega traku, 31 jezikov vmesnika",
-          "bg": "Преглед на готовото видео преди рендериране, запазени проекти, HD изображения на нотната лента, 31 езика на интерфейса",
-          "lt": "Galutinio vaizdo įrašo peržiūra prieš atvaizdavimą, išsaugoti projektai, HD natų juostos vaizdai, 31 sąsajos kalba",
-          "lv": "Gatavā video priekšskatījums pirms renderēšanas, saglabāti projekti, nošu joslas HD attēli, 31 saskarnes valoda"
+          "tr": "Render öncesi videonun son halini önizleme, projeleri kaydetme, HD nota şeridi görseli, 37 arayüz dili",
+          "en": "Preview of the finished video before rendering, saved projects, HD score-strip images, 37 interface languages",
+          "de": "Vorschau des fertigen Videos vor dem Rendern, gespeicherte Projekte, HD-Notenstreifen als Bild, 37 Sprachen der Oberfläche",
+          "fr": "Aperçu de la vidéo finale avant le rendu, projets enregistrés, images HD de la bande de partition, interface en 37 langues",
+          "es": "Vista previa del vídeo final antes de renderizar, proyectos guardados, imágenes HD de la tira de partitura, interfaz en 37 idiomas",
+          "it": "Anteprima del video finito prima del rendering, progetti salvati, immagini HD della striscia di spartito, interfaccia in 37 lingue",
+          "pt": "Prévia do vídeo final antes da renderização, projetos salvos, imagens HD da faixa da partitura, interface em 37 idiomas",
+          "pl": "Podgląd gotowego filmu przed renderowaniem, zapisane projekty, obrazy HD paska nut, interfejs w 37 językach",
+          "ru": "Предпросмотр готового видео перед рендером, сохранение проектов, HD-изображения нотной ленты, интерфейс на 37 языках",
+          "ja": "レンダー前に完成動画をプレビュー、プロジェクトの保存、HD の楽譜帯画像、37 の表示言語",
+          "zh": "渲染前预览成片、保存项目、高清乐谱条图片、37 种界面语言",
+          "ko": "렌더링 전 완성 영상 미리보기, 프로젝트 저장, HD 악보 띠 이미지, 37개 인터페이스 언어",
+          "nl": "Voorbeeld van de uiteindelijke video vóór het renderen, opgeslagen projecten, HD-afbeeldingen van de partituurstrook, 37 interfacetalen",
+          "cs": "Náhled hotového videa před vykreslením, ukládání projektů, HD obrázky notového pásu, 37 jazyků rozhraní",
+          "ro": "Previzualizarea videoclipului final înainte de randare, proiecte salvate, imagini HD ale benzii de partitură, 37 de limbi ale interfeței",
+          "hu": "A kész videó előnézete renderelés előtt, mentett projektek, HD kottasáv-képek, 37 nyelvű felület",
+          "sv": "Förhandsvisning av den färdiga videon före rendering, sparade projekt, HD-bilder av notremsan, 37 gränssnittsspråk",
+          "el": "Προεπισκόπηση του τελικού βίντεο πριν από την απόδοση, αποθηκευμένα έργα, εικόνες HD της λωρίδας παρτιτούρας, 37 γλώσσες διεπαφής",
+          "uk": "Попередній перегляд готового відео перед рендерингом, збереження проєктів, HD-зображення нотної стрічки, 37 мов інтерфейсу",
+          "id": "Pratinjau video akhir sebelum render, proyek tersimpan, gambar HD jalur partitur, 37 bahasa antarmuka",
+          "da": "Forhåndsvisning af den færdige video før rendering, gemte projekter, HD-billeder af nodestriben, 37 sprog i brugerfladen",
+          "nb": "Forhåndsvisning av den ferdige videoen før gjengivelse, lagrede prosjekter, HD-bilder av notestripen, 37 språk i grensesnittet",
+          "fi": "Valmiin videon esikatselu ennen renderöintiä, tallennetut projektit, HD-kuvat nuottinauhasta, 37 käyttöliittymän kieltä",
+          "vi": "Xem trước video hoàn chỉnh trước khi kết xuất, lưu dự án, ảnh HD dải bản nhạc, 37 ngôn ngữ giao diện",
+          "ms": "Pratonton video akhir sebelum pemaparan, projek yang disimpan, imej HD jalur skor, 37 bahasa antara muka",
+          "ar": "معاينة الفيديو النهائي قبل التصيير، وحفظ المشاريع، وصور عالية الدقة لشريط النوتة، و37 لغة للواجهة",
+          "fa": "پیش‌نمایش ویدیوی نهایی پیش از رندر، ذخیره پروژه‌ها، تصویرهای HD نوار نت، ۳۷ زبان رابط کاربری",
+          "he": "תצוגה מקדימה של הסרטון הסופי לפני הרינדור, שמירת פרויקטים, תמונות HD של רצועת התווים, 37 שפות ממשק",
+          "hi": "रेंडर से पहले तैयार वीडियो का पूर्वावलोकन, सहेजे गए प्रोजेक्ट, स्वरलिपि-पट्टी की HD इमेज, 37 इंटरफ़ेस भाषाएँ",
+          "th": "ดูตัวอย่างวิดีโอสำเร็จก่อนเรนเดอร์ บันทึกโปรเจกต์ ภาพแถบโน้ตความละเอียด HD อินเทอร์เฟซ 37 ภาษา",
+          "zh-TW": "算圖前預覽成品影片、儲存專案、高畫質樂譜條圖片、37 種介面語言",
+          "sk": "Náhľad hotového videa pred vykreslením, ukladanie projektov, HD obrázky notového pásu, 37 jazykov rozhrania",
+          "hr": "Pregled gotovog videa prije renderiranja, spremljeni projekti, HD slike notne trake, 37 jezika sučelja",
+          "sl": "Predogled končnega videa pred upodabljanjem, shranjeni projekti, HD-slike notnega traku, 37 jezikov vmesnika",
+          "bg": "Преглед на готовото видео преди рендериране, запазени проекти, HD изображения на нотната лента, 37 езика на интерфейса",
+          "lt": "Galutinio vaizdo įrašo peržiūra prieš atvaizdavimą, išsaugoti projektai, HD natų juostos vaizdai, 37 sąsajos kalbos",
+          "lv": "Gatavā video priekšskatījums pirms renderēšanas, saglabāti projekti, nošu joslas HD attēli, 37 saskarnes valodas"
         }
       ],
       "simge": "uygulamalar/studio/eqo-partitura/simge.webp",
@@ -501,20 +540,323 @@ window.UYGULAMALAR = {
         {
           "ad": "Windows 10 / 11 · x64 · Setup",
           "baglanti": "https://github.com/echorequiem/eqo-partitura/releases/latest/download/Eqo-Partitura-Setup.exe",
-          "boyut": 126685302
+          "boyut": 126956057
         },
         {
           "ad": "Windows 10 / 11 · x64 · Portable",
           "baglanti": "https://github.com/echorequiem/eqo-partitura/releases/latest/download/Eqo-Partitura.exe",
-          "boyut": 160452603
+          "boyut": 160733995
         },
         {
           "ad": "Linux · x86_64 · AppImage",
           "baglanti": "https://github.com/echorequiem/eqo-partitura/releases/latest/download/Eqo-Partitura-x86_64.AppImage",
-          "boyut": 128326855
+          "boyut": 128605612
         }
       ],
+      "saglama": "https://github.com/echorequiem/eqo-partitura/releases/latest/download/SHA256SUMS.txt",
       "surumNotlari": [
+        {
+          "surum": "1.1.2",
+          "tarih": "2026-12-11",
+          "notlar": {
+            "tr": [
+              "Yeni görünüm: sade paneller, menülü üst çubuk ve tüm eseri gösteren zaman çizelgesi; çalma çizgisi sürüklenebilir",
+              "MuseScore paletlerindeki tüm işaretler çizilir ve her işaret türü kendine özgü biçimde parlar",
+              "Tekrarlar, 1. / 2. bitişler, D.C., D.S., Fine ve Coda MuseScore'un çaldığı sırayla oynatılır",
+              "Yeni kıvılcım efekti; sürgülerin değeri elle yazılabilir",
+              "37 arayüz dili (önceden 31): Slovakça, Hırvatça, Slovence, Bulgarca, Litvanca ve Letonca eklendi",
+              "Düzeltmeler: yoğun pasajlarda önizlemenin takılması, kaybolan rit. / 8va / pedal çizgileri, kırık kirişler ve parantezli tempo işaretleri"
+            ],
+            "en": [
+              "New look: flat panels, a top bar with menus and a timeline of the whole piece; the playhead can be dragged",
+              "Every symbol of the MuseScore palettes is drawn, and each kind of symbol glows in its own way",
+              "Repeats, 1st / 2nd endings, D.C., D.S., Fine and Coda play in the order MuseScore plays them",
+              "New sparks effect; slider values can be typed",
+              "37 interface languages (was 31): Slovak, Croatian, Slovenian, Bulgarian, Lithuanian and Latvian added",
+              "Fixed: preview stutter in dense passages, vanishing rit. / 8va / pedal lines, broken beams and tempo marks in brackets"
+            ],
+            "de": [
+              "Neues Aussehen: schlichte Bereiche, eine obere Leiste mit Menüs und eine Zeitleiste des ganzen Stücks; der Abspielkopf lässt sich ziehen",
+              "Alle Zeichen der MuseScore-Paletten werden gezeichnet, und jede Art von Zeichen leuchtet auf ihre eigene Weise",
+              "Wiederholungen, 1. / 2. Klammern, D.C., D.S., Fine und Coda werden in der Reihenfolge gespielt, in der MuseScore sie spielt",
+              "Neuer Funkeneffekt; Schiebereglerwerte lassen sich eintippen",
+              "37 Oberflächensprachen (vorher 31): Slowakisch, Kroatisch, Slowenisch, Bulgarisch, Litauisch und Lettisch neu",
+              "Behoben: Ruckeln der Vorschau in dichten Passagen, verschwindende rit.- / 8va- / Pedallinien, zerbrochene Balken und Tempoangaben in Klammern"
+            ],
+            "fr": [
+              "Nouvel aspect : panneaux épurés, barre supérieure avec menus et frise chronologique de toute la pièce ; la tête de lecture se fait glisser",
+              "Tous les symboles des palettes de MuseScore sont dessinés, et chaque type de symbole brille à sa manière",
+              "Reprises, 1re / 2e fins, D.C., D.S., Fine et Coda sont joués dans l'ordre où MuseScore les joue",
+              "Nouvel effet d'étincelles ; les valeurs des curseurs peuvent être saisies",
+              "37 langues d'interface (31 auparavant) : slovaque, croate, slovène, bulgare, lituanien et letton ajoutés",
+              "Corrigé : saccades de l'aperçu dans les passages denses, lignes rit. / 8va / pédale qui disparaissaient, ligatures cassées et indications de tempo entre parenthèses"
+            ],
+            "es": [
+              "Nuevo aspecto: paneles sencillos, una barra superior con menús y una línea de tiempo de toda la obra; el cabezal de reproducción se puede arrastrar",
+              "Se dibujan todos los símbolos de las paletas de MuseScore, y cada tipo de símbolo brilla a su manera",
+              "Las repeticiones, 1.ª / 2.ª casillas, D.C., D.S., Fine y Coda se reproducen en el orden en que MuseScore las toca",
+              "Nuevo efecto de chispas; los valores de los deslizadores se pueden escribir",
+              "37 idiomas de interfaz (antes 31): se añaden eslovaco, croata, esloveno, búlgaro, lituano y letón",
+              "Corregido: tirones de la vista previa en pasajes densos, líneas rit. / 8va / pedal que desaparecían, barras rotas e indicaciones de tempo entre paréntesis"
+            ],
+            "it": [
+              "Nuovo aspetto: pannelli semplici, una barra superiore con menu e una timeline dell'intero brano; la testina di riproduzione si può trascinare",
+              "Tutti i simboli delle tavolozze di MuseScore vengono disegnati, e ogni tipo di simbolo si illumina a modo suo",
+              "Ritornelli, 1ª / 2ª volta, D.C., D.S., Fine e Coda vengono suonati nell'ordine in cui li suona MuseScore",
+              "Nuovo effetto scintille; i valori dei cursori si possono digitare",
+              "37 lingue dell'interfaccia (prima 31): aggiunti slovacco, croato, sloveno, bulgaro, lituano e lettone",
+              "Corretti: scatti dell'anteprima nei passaggi densi, linee rit. / 8va / pedale che sparivano, travature spezzate e indicazioni di tempo tra parentesi"
+            ],
+            "pt": [
+              "Novo visual: painéis simples, uma barra superior com menus e uma linha do tempo da peça inteira; o cursor de reprodução pode ser arrastado",
+              "Todos os símbolos das paletas do MuseScore são desenhados, e cada tipo de símbolo brilha do seu jeito",
+              "Repetições, 1ª / 2ª casas, D.C., D.S., Fine e Coda são tocados na ordem em que o MuseScore os toca",
+              "Novo efeito de faíscas; os valores dos controles deslizantes podem ser digitados",
+              "37 idiomas de interface (antes 31): eslovaco, croata, esloveno, búlgaro, lituano e letão adicionados",
+              "Corrigido: travadas da pré-visualização em passagens densas, linhas rit. / 8va / pedal que sumiam, barras de ligação quebradas e indicações de tempo entre parênteses"
+            ],
+            "pl": [
+              "Nowy wygląd: proste panele, górny pasek z menu i oś czasu całego utworu; głowicę odtwarzania można przeciągać",
+              "Rysowane są wszystkie symbole z palet MuseScore, a każdy rodzaj symbolu świeci na swój sposób",
+              "Powtórzenia, 1. / 2. zakończenia, D.C., D.S., Fine i Coda są odtwarzane w kolejności, w jakiej gra je MuseScore",
+              "Nowy efekt iskier; wartości suwaków można wpisywać",
+              "37 języków interfejsu (wcześniej 31): dodano słowacki, chorwacki, słoweński, bułgarski, litewski i łotewski",
+              "Poprawki: przycinanie podglądu w gęstych fragmentach, znikające linie rit. / 8va / pedału, połamane belki i oznaczenia tempa w nawiasach"
+            ],
+            "ru": [
+              "Новый вид: простые панели, верхняя панель с меню и шкала времени всего произведения; курсор воспроизведения можно перетаскивать",
+              "Рисуются все символы палитр MuseScore, и каждый вид символа светится по-своему",
+              "Повторы, 1-я / 2-я вольты, D.C., D.S., Fine и Coda проигрываются в том порядке, в каком их играет MuseScore",
+              "Новый эффект искр; значения ползунков можно вводить вручную",
+              "37 языков интерфейса (было 31): добавлены словацкий, хорватский, словенский, болгарский, литовский и латышский",
+              "Исправлено: рывки предпросмотра в плотных пассажах, пропадающие линии rit. / 8va / педали, разорванные вязки и темповые обозначения в скобках"
+            ],
+            "ja": [
+              "新しい見た目：シンプルなパネル、メニュー付きの上部バー、曲全体のタイムライン。再生位置はドラッグで移動できます",
+              "MuseScore のパレットにあるすべての記号を描画し、記号の種類ごとに独自の光り方をします",
+              "反復記号、1番 / 2番括弧、D.C.、D.S.、Fine、Coda を MuseScore と同じ順序で再生します",
+              "新しい火花エフェクト。スライダーの値を直接入力できます",
+              "表示言語は 37 に（従来は 31）。スロバキア語・クロアチア語・スロベニア語・ブルガリア語・リトアニア語・ラトビア語を追加",
+              "修正：密度の高いパッセージでのプレビューのカクつき、消えていた rit. / 8va / ペダルの線、途切れた連桁、括弧付きのテンポ記号"
+            ],
+            "zh": [
+              "全新外观：简洁的面板、带菜单的顶栏和整首乐曲的时间轴；播放头可以拖动",
+              "绘制 MuseScore 调色板中的所有符号，每类符号都有自己的发光方式",
+              "反复记号、第 1 / 2 结尾、D.C.、D.S.、Fine 和 Coda 按 MuseScore 的演奏顺序播放",
+              "新增火花效果；滑块数值可以直接输入",
+              "37 种界面语言（原为 31 种）：新增斯洛伐克语、克罗地亚语、斯洛文尼亚语、保加利亚语、立陶宛语和拉脱维亚语",
+              "修复：密集段落中的预览卡顿、消失的 rit. / 8va / 踏板线、断开的符杠以及带括号的速度标记"
+            ],
+            "ko": [
+              "새로운 모습: 단순한 패널, 메뉴가 있는 상단 바, 곡 전체의 타임라인. 재생 헤드를 끌어서 옮길 수 있습니다",
+              "MuseScore 팔레트의 모든 기호를 그리며, 기호 종류마다 고유한 방식으로 빛납니다",
+              "도돌이표, 1 / 2번 괄호, D.C., D.S., Fine, Coda를 MuseScore가 연주하는 순서대로 재생합니다",
+              "새로운 불꽃 효과. 슬라이더 값을 직접 입력할 수 있습니다",
+              "37개 인터페이스 언어(이전 31개): 슬로바키아어, 크로아티아어, 슬로베니아어, 불가리아어, 리투아니아어, 라트비아어 추가",
+              "수정: 밀집된 구간의 미리 보기 끊김, 사라지던 rit. / 8va / 페달 선, 끊어진 빔, 괄호 안의 템포 표시"
+            ],
+            "nl": [
+              "Nieuw uiterlijk: strakke panelen, een bovenbalk met menu's en een tijdlijn van het hele stuk; de afspeelkop kan worden versleept",
+              "Alle tekens uit de MuseScore-paletten worden getekend, en elk soort teken licht op zijn eigen manier op",
+              "Herhalingen, 1e / 2e volta's, D.C., D.S., Fine en Coda worden gespeeld in de volgorde waarin MuseScore ze speelt",
+              "Nieuw vonkeneffect; schuifregelaarwaarden kunnen worden getypt",
+              "37 interfacetalen (was 31): Slowaaks, Kroatisch, Sloveens, Bulgaars, Litouws en Lets toegevoegd",
+              "Opgelost: haperende voorvertoning in drukke passages, verdwijnende rit.- / 8va- / pedaallijnen, gebroken waardestrepen en tempoaanduidingen tussen haakjes"
+            ],
+            "cs": [
+              "Nový vzhled: jednoduché panely, horní lišta s nabídkami a časová osa celé skladby; přehrávací hlavu lze přetáhnout",
+              "Vykreslují se všechny symboly z palet MuseScore a každý druh symbolu svítí po svém",
+              "Repetice, 1. / 2. volty, D.C., D.S., Fine a Coda se přehrávají v pořadí, v jakém je hraje MuseScore",
+              "Nový efekt jisker; hodnoty posuvníků lze zadat ručně",
+              "37 jazyků rozhraní (dříve 31): přibyla slovenština, chorvatština, slovinština, bulharština, litevština a lotyština",
+              "Opraveno: trhání náhledu v hustých pasážích, mizející linky rit. / 8va / pedálu, rozbité trámce a tempová označení v závorkách"
+            ],
+            "ro": [
+              "Aspect nou: panouri simple, o bară de sus cu meniuri și o cronologie a întregii piese; cursorul de redare poate fi tras",
+              "Toate simbolurile din paletele MuseScore sunt desenate, iar fiecare tip de simbol strălucește în felul său",
+              "Repetițiile, voltele 1 / 2, D.C., D.S., Fine și Coda sunt redate în ordinea în care le cântă MuseScore",
+              "Efect nou de scântei; valorile glisoarelor pot fi tastate",
+              "37 de limbi ale interfeței (înainte 31): au fost adăugate slovaca, croata, slovena, bulgara, lituaniana și letona",
+              "Corectat: sacadarea previzualizării în pasajele dense, liniile rit. / 8va / pedală care dispăreau, barele de legătură rupte și indicațiile de tempo între paranteze"
+            ],
+            "hu": [
+              "Új megjelenés: letisztult panelek, menüs felső sáv és az egész darab idővonala; a lejátszófej húzható",
+              "A MuseScore palettáinak minden jele megjelenik, és minden jeltípus a maga módján világít",
+              "Az ismétlések, 1. / 2. volták, D.C., D.S., Fine és Coda abban a sorrendben szólalnak meg, ahogy a MuseScore játssza őket",
+              "Új szikraeffektus; a csúszkák értéke beírható",
+              "37 felületi nyelv (korábban 31): szlovák, horvát, szlovén, bolgár, litván és lett került be",
+              "Javítva: az előnézet akadozása sűrű részeknél, eltűnő rit. / 8va / pedálvonalak, széttört gerendák és zárójeles tempójelzések"
+            ],
+            "sv": [
+              "Nytt utseende: enkla paneler, en övre list med menyer och en tidslinje för hela stycket; uppspelningshuvudet kan dras",
+              "Alla tecken i MuseScores paletter ritas, och varje sorts tecken lyser på sitt eget sätt",
+              "Repriser, 1:a / 2:a volta, D.C., D.S., Fine och Coda spelas i den ordning MuseScore spelar dem",
+              "Ny gnisteffekt; reglagens värden kan skrivas in",
+              "37 gränssnittsspråk (tidigare 31): slovakiska, kroatiska, slovenska, bulgariska, litauiska och lettiska tillagda",
+              "Åtgärdat: hackig förhandsvisning i täta passager, försvinnande rit.- / 8va- / pedallinjer, trasiga balkar och tempobeteckningar inom parentes"
+            ],
+            "el": [
+              "Νέα εμφάνιση: λιτά πάνελ, επάνω γραμμή με μενού και χρονολόγιο όλου του έργου· η κεφαλή αναπαραγωγής σύρεται",
+              "Σχεδιάζονται όλα τα σύμβολα των παλετών του MuseScore και κάθε είδος συμβόλου λάμπει με τον δικό του τρόπο",
+              "Οι επαναλήψεις, οι 1η / 2η καταλήξεις, D.C., D.S., Fine και Coda παίζονται με τη σειρά που τα παίζει το MuseScore",
+              "Νέο εφέ σπίθες· οι τιμές των ρυθμιστικών πληκτρολογούνται",
+              "37 γλώσσες διεπαφής (πριν 31): προστέθηκαν σλοβακικά, κροατικά, σλοβενικά, βουλγαρικά, λιθουανικά και λετονικά",
+              "Διορθώσεις: κόμπιασμα της προεπισκόπησης σε πυκνά περάσματα, γραμμές rit. / 8va / πεντάλ που χάνονταν, σπασμένες δοκοί και ενδείξεις τέμπο σε παρένθεση"
+            ],
+            "uk": [
+              "Новий вигляд: прості панелі, верхня панель із меню та шкала часу всього твору; курсор відтворення можна перетягувати",
+              "Малюються всі символи палітр MuseScore, і кожен вид символу світиться по-своєму",
+              "Повтори, 1-ша / 2-га вольти, D.C., D.S., Fine і Coda відтворюються в тому порядку, у якому їх грає MuseScore",
+              "Новий ефект іскор; значення повзунків можна вводити вручну",
+              "37 мов інтерфейсу (було 31): додано словацьку, хорватську, словенську, болгарську, литовську та латиську",
+              "Виправлено: ривки попереднього перегляду в щільних пасажах, зникомі лінії rit. / 8va / педалі, розірвані ребра та темпові позначення в дужках"
+            ],
+            "id": [
+              "Tampilan baru: panel sederhana, bilah atas dengan menu, dan linimasa seluruh lagu; penanda putar bisa diseret",
+              "Semua simbol di palet MuseScore digambar, dan setiap jenis simbol bersinar dengan caranya sendiri",
+              "Pengulangan, akhiran 1 / 2, D.C., D.S., Fine, dan Coda diputar sesuai urutan yang dimainkan MuseScore",
+              "Efek percikan baru; nilai penggeser bisa diketik",
+              "37 bahasa antarmuka (sebelumnya 31): bahasa Slowakia, Kroasia, Slovenia, Bulgaria, Lituania, dan Latvia ditambahkan",
+              "Perbaikan: pratinjau tersendat di bagian padat, garis rit. / 8va / pedal yang menghilang, balok yang terputus, dan tanda tempo dalam kurung"
+            ],
+            "da": [
+              "Nyt udseende: enkle paneler, en topbjælke med menuer og en tidslinje over hele stykket; afspilningshovedet kan trækkes",
+              "Alle tegn i MuseScores paletter tegnes, og hver slags tegn lyser på sin egen måde",
+              "Gentagelser, 1. / 2. volte, D.C., D.S., Fine og Coda afspilles i den rækkefølge, MuseScore spiller dem",
+              "Ny gnisteffekt; skydernes værdier kan tastes ind",
+              "37 sprog i brugerfladen (før 31): slovakisk, kroatisk, slovensk, bulgarsk, litauisk og lettisk tilføjet",
+              "Rettet: hakkende forhåndsvisning i tætte passager, forsvindende rit.- / 8va- / pedallinjer, ødelagte bjælker og tempoangivelser i parentes"
+            ],
+            "nb": [
+              "Nytt utseende: enkle paneler, en topplinje med menyer og en tidslinje for hele stykket; avspillingshodet kan dras",
+              "Alle tegnene i MuseScores paletter tegnes, og hver type tegn lyser på sin egen måte",
+              "Repetisjoner, 1. / 2. volte, D.C., D.S., Fine og Coda spilles i den rekkefølgen MuseScore spiller dem",
+              "Ny gnisteffekt; verdiene til glidebryterne kan skrives inn",
+              "37 grensesnittspråk (før 31): slovakisk, kroatisk, slovensk, bulgarsk, litauisk og latvisk lagt til",
+              "Rettet: hakkete forhåndsvisning i tette passasjer, forsvinnende rit.- / 8va- / pedallinjer, ødelagte bjelker og tempobetegnelser i parentes"
+            ],
+            "fi": [
+              "Uusi ulkoasu: pelkistetyt paneelit, valikoilla varustettu yläpalkki ja koko kappaleen aikajana; toistokohtaa voi vetää",
+              "Kaikki MuseScoren palettien merkit piirretään, ja jokainen merkkityyppi hehkuu omalla tavallaan",
+              "Toistot, 1. / 2. maalit, D.C., D.S., Fine ja Coda soitetaan siinä järjestyksessä kuin MuseScore ne soittaa",
+              "Uusi kipinätehoste; liukusäätimien arvot voi kirjoittaa",
+              "37 käyttöliittymäkieltä (aiemmin 31): lisätty slovakki, kroatia, sloveeni, bulgaria, liettua ja latvia",
+              "Korjattu: esikatselun nykiminen tiheissä kohdissa, katoavat rit.- / 8va- / pedaaliviivat, katkenneet palkit ja sulkeissa olevat tempomerkinnät"
+            ],
+            "vi": [
+              "Giao diện mới: bảng điều khiển gọn gàng, thanh trên cùng có menu và dòng thời gian của cả bản nhạc; có thể kéo đầu phát",
+              "Vẽ mọi ký hiệu trong bảng ký hiệu của MuseScore, và mỗi loại ký hiệu phát sáng theo cách riêng",
+              "Dấu nhắc lại, khung kết 1 / 2, D.C., D.S., Fine và Coda được phát theo đúng thứ tự MuseScore chơi",
+              "Hiệu ứng tia lửa mới; có thể gõ trực tiếp giá trị của thanh trượt",
+              "37 ngôn ngữ giao diện (trước đây 31): thêm tiếng Slovakia, Croatia, Slovenia, Bulgaria, Litva và Latvia",
+              "Sửa lỗi: bản xem trước bị giật ở đoạn dày nốt, các đường rit. / 8va / pedal biến mất, vạch nối bị gãy và ký hiệu nhịp độ trong ngoặc"
+            ],
+            "ms": [
+              "Rupa baharu: panel ringkas, bar atas dengan menu dan garis masa seluruh karya; penanda main boleh diseret",
+              "Semua simbol dalam palet MuseScore dilukis, dan setiap jenis simbol bersinar dengan caranya sendiri",
+              "Ulangan, pengakhiran 1 / 2, D.C., D.S., Fine dan Coda dimainkan mengikut susunan MuseScore memainkannya",
+              "Kesan percikan api baharu; nilai gelangsar boleh ditaip",
+              "37 bahasa antara muka (dahulu 31): bahasa Slovak, Croatia, Slovenia, Bulgaria, Lithuania dan Latvia ditambah",
+              "Dibaiki: pratonton tersekat-sekat pada petikan padat, garisan rit. / 8va / pedal yang hilang, rasuk yang terputus dan tanda tempo dalam kurungan"
+            ],
+            "ar": [
+              "مظهر جديد: لوحات بسيطة وشريط علوي بقوائم وخط زمني للمقطوعة كاملة، ويمكن سحب مؤشر التشغيل",
+              "تُرسم كل رموز لوحات MuseScore، ويتوهج كل نوع من الرموز بطريقته الخاصة",
+              "تُعزف الإعادات والنهايتان الأولى / الثانية وD.C. وD.S. وFine وCoda بالترتيب الذي يعزفها به MuseScore",
+              "تأثير شرارات جديد، ويمكن كتابة قيم أشرطة التمرير",
+              "37 لغة للواجهة (كانت 31): أُضيفت السلوفاكية والكرواتية والسلوفينية والبلغارية والليتوانية واللاتفية",
+              "إصلاحات: تقطّع المعاينة في المقاطع الكثيفة، واختفاء خطوط rit. / 8va / الدواسة، والعوارض المكسورة، وعلامات السرعة بين قوسين"
+            ],
+            "fa": [
+              "ظاهر تازه: پنل‌های ساده، نوار بالایی با منو و خط زمانی کل قطعه؛ نشانگر پخش را می‌توان کشید",
+              "همه نمادهای پالت‌های MuseScore رسم می‌شوند و هر نوع نماد به شیوه خودش می‌درخشد",
+              "تکرارها، پایان‌بندی ۱ / ۲، D.C.، D.S.، Fine و Coda به همان ترتیبی که MuseScore می‌نوازد پخش می‌شوند",
+              "جلوه تازه جرقه؛ مقدار لغزنده‌ها را می‌توان تایپ کرد",
+              "۳۷ زبان رابط کاربری (پیش‌تر ۳۱): اسلواکی، کرواتی، اسلوونیایی، بلغاری، لیتوانیایی و لتونیایی افزوده شد",
+              "رفع مشکل: لرزش پیش‌نمایش در بخش‌های پرنت، ناپدید شدن خطوط rit. / 8va / پدال، تیرهای شکسته و نشانه‌های تمپو داخل پرانتز"
+            ],
+            "he": [
+              "מראה חדש: לוחות פשוטים, סרגל עליון עם תפריטים וציר זמן של היצירה כולה; אפשר לגרור את סמן הניגון",
+              "כל הסמלים שבלוחות של MuseScore מצוירים, וכל סוג סמל זוהר בדרכו",
+              "חזרות, סיומות 1 / 2, D.C.‏, D.S.‏, Fine ו-Coda מנוגנים בסדר שבו MuseScore מנגן אותם",
+              "אפקט ניצוצות חדש; אפשר להקליד את ערכי המחוונים",
+              "37 שפות ממשק (לפני כן 31): נוספו סלובקית, קרואטית, סלובנית, בולגרית, ליטאית ולטבית",
+              "תוקן: גמגום התצוגה המקדימה בקטעים צפופים, קווי rit. / 8va / פדל שנעלמו, קורות שבורות וסימוני טמפו בסוגריים"
+            ],
+            "hi": [
+              "नया रूप: सादे पैनल, मेनू वाली ऊपरी पट्टी और पूरी रचना की टाइमलाइन; प्लेहेड को खींचा जा सकता है",
+              "MuseScore पैलेट के सभी चिह्न बनाए जाते हैं, और हर तरह का चिह्न अपने ढंग से चमकता है",
+              "पुनरावृत्तियाँ, पहला / दूसरा अंत, D.C., D.S., Fine और Coda उसी क्रम में बजते हैं जिसमें MuseScore उन्हें बजाता है",
+              "नया चिंगारी इफ़ेक्ट; स्लाइडर का मान टाइप किया जा सकता है",
+              "37 इंटरफ़ेस भाषाएँ (पहले 31): स्लोवाक, क्रोएशियाई, स्लोवेनियाई, बल्गेरियाई, लिथुआनियाई और लातवियाई जोड़ी गईं",
+              "सुधार: घने अंशों में प्रीव्यू का अटकना, गायब होती rit. / 8va / पेडल रेखाएँ, टूटे बीम और कोष्ठक वाले टेम्पो चिह्न"
+            ],
+            "th": [
+              "หน้าตาใหม่: แผงเรียบง่าย แถบด้านบนพร้อมเมนู และไทม์ไลน์ของทั้งเพลง ลากหัวเล่นได้",
+              "วาดสัญลักษณ์ทุกตัวในพาเลตต์ของ MuseScore และสัญลักษณ์แต่ละประเภทเรืองแสงในแบบของตัวเอง",
+              "เครื่องหมายย้อน ตอนจบที่ 1 / 2, D.C., D.S., Fine และ Coda เล่นตามลำดับเดียวกับที่ MuseScore เล่น",
+              "เอฟเฟกต์ประกายไฟใหม่ พิมพ์ค่าของแถบเลื่อนได้",
+              "ภาษาของอินเทอร์เฟซ 37 ภาษา (เดิม 31): เพิ่มภาษาสโลวัก โครเอเชีย สโลวีเนีย บัลแกเรีย ลิทัวเนีย และลัตเวีย",
+              "แก้ไข: ตัวอย่างกระตุกในช่วงที่โน้ตหนาแน่น เส้น rit. / 8va / แป้นเหยียบที่หายไป คานโน้ตที่ขาด และเครื่องหมายจังหวะในวงเล็บ"
+            ],
+            "zh-TW": [
+              "全新外觀：簡潔的面板、附選單的頂列，以及整首樂曲的時間軸；播放頭可以拖曳",
+              "繪製 MuseScore 調色盤中的所有符號，每類符號都有自己的發光方式",
+              "反覆記號、第 1 / 2 結尾、D.C.、D.S.、Fine 和 Coda 依 MuseScore 的演奏順序播放",
+              "新增火花效果；滑桿數值可以直接輸入",
+              "37 種介面語言（原為 31 種）：新增斯洛伐克語、克羅埃西亞語、斯洛維尼亞語、保加利亞語、立陶宛語和拉脫維亞語",
+              "修正：密集段落中的預覽卡頓、消失的 rit. / 8va / 踏板線、斷開的符槓以及帶括號的速度記號"
+            ],
+            "sk": [
+              "Nový vzhľad: jednoduché panely, horná lišta s ponukami a časová os celej skladby; prehrávaciu hlavu možno ťahať",
+              "Vykresľujú sa všetky symboly z paliet MuseScore a každý druh symbolu svieti po svojom",
+              "Repetície, 1. / 2. volty, D.C., D.S., Fine a Coda sa prehrávajú v poradí, v akom ich hrá MuseScore",
+              "Nový efekt iskier; hodnoty posúvačov možno zadať ručne",
+              "37 jazykov rozhrania (predtým 31): pribudla slovenčina, chorvátčina, slovinčina, bulharčina, litovčina a lotyština",
+              "Opravené: trhanie náhľadu v hustých pasážach, miznúce čiary rit. / 8va / pedálu, rozbité trámce a tempové označenia v zátvorkách"
+            ],
+            "hr": [
+              "Novi izgled: jednostavne ploče, gornja traka s izbornicima i vremenska crta cijele skladbe; glavu reprodukcije moguće je povlačiti",
+              "Crtaju se svi simboli iz paleta MuseScorea, a svaka vrsta simbola svijetli na svoj način",
+              "Ponavljanja, 1. / 2. volte, D.C., D.S., Fine i Coda sviraju se redoslijedom kojim ih svira MuseScore",
+              "Novi efekt iskri; vrijednosti klizača mogu se upisati",
+              "37 jezika sučelja (prije 31): dodani slovački, hrvatski, slovenski, bugarski, litavski i latvijski",
+              "Ispravljeno: trzanje pregleda u gustim pasažama, nestajanje linija rit. / 8va / pedala, slomljene grede i oznake tempa u zagradama"
+            ],
+            "sl": [
+              "Nov videz: preproste plošče, zgornja vrstica z meniji in časovnica celotne skladbe; glavo predvajanja je mogoče vleči",
+              "Narisani so vsi simboli iz palet MuseScore, vsaka vrsta simbola pa sveti na svoj način",
+              "Ponovitve, 1. / 2. volte, D.C., D.S., Fine in Coda se predvajajo v vrstnem redu, v katerem jih igra MuseScore",
+              "Nov učinek isker; vrednosti drsnikov je mogoče vpisati",
+              "37 jezikov vmesnika (prej 31): dodani slovaščina, hrvaščina, slovenščina, bolgarščina, litovščina in latvijščina",
+              "Popravljeno: zatikanje predogleda v gostih pasažah, izginjajoče črte rit. / 8va / pedala, polomljeni prečni vezaji in tempovne oznake v oklepajih"
+            ],
+            "bg": [
+              "Нов облик: опростени панели, горна лента с менюта и времева линия на цялата пиеса; курсорът за възпроизвеждане може да се влачи",
+              "Изрисуват се всички символи от палитрите на MuseScore и всеки вид символ свети по свой начин",
+              "Повторенията, 1-во / 2-ро волта, D.C., D.S., Fine и Coda се възпроизвеждат в реда, в който ги свири MuseScore",
+              "Нов ефект „искри“; стойностите на плъзгачите могат да се въвеждат",
+              "37 езика на интерфейса (преди 31): добавени са словашки, хърватски, словенски, български, литовски и латвийски",
+              "Поправено: накъсване на прегледа в плътни пасажи, изчезващи линии rit. / 8va / педал, начупени ребра и темпови означения в скоби"
+            ],
+            "lt": [
+              "Nauja išvaizda: paprasti skydeliai, viršutinė juosta su meniu ir viso kūrinio laiko juosta; grojimo žymeklį galima vilkti",
+              "Piešiami visi MuseScore paletių simboliai, o kiekviena simbolių rūšis šviečia savaip",
+              "Kartojimai, 1 / 2 voltos, D.C., D.S., Fine ir Coda grojami tokia tvarka, kokia juos groja MuseScore",
+              "Naujas kibirkščių efektas; slankiklių reikšmes galima įvesti",
+              "37 sąsajos kalbos (anksčiau 31): pridėtos slovakų, kroatų, slovėnų, bulgarų, lietuvių ir latvių",
+              "Ištaisyta: peržiūros strigimas tankiose vietose, dingstančios rit. / 8va / pedalo linijos, sutrūkusios sijos ir tempo žymos skliaustuose"
+            ],
+            "lv": [
+              "Jauns izskats: vienkārši paneļi, augšējā josla ar izvēlnēm un visa skaņdarba laika josla; atskaņošanas kursoru var vilkt",
+              "Tiek zīmēti visi MuseScore palešu simboli, un katrs simbolu veids mirdz savā veidā",
+              "Atkārtojumi, 1. / 2. voltas, D.C., D.S., Fine un Coda tiek atskaņoti tādā secībā, kādā tos spēlē MuseScore",
+              "Jauns dzirksteļu efekts; slīdņu vērtības var ierakstīt",
+              "37 saskarnes valodas (iepriekš 31): pievienota slovāku, horvātu, slovēņu, bulgāru, lietuviešu un latviešu valoda",
+              "Labots: priekšskatījuma raustīšanās blīvos pasāžos, pazūdošas rit. / 8va / pedāļa līnijas, salauztas bārkstis un tempa apzīmējumi iekavās"
+            ]
+          }
+        },
         {
           "surum": "1.1.1",
           "tarih": "2026-12-07",
@@ -1594,6 +1936,7 @@ window.UYGULAMALAR = {
           "boyut": 38402552
         }
       ],
+      "saglama": "",
       "surumNotlari": [
         {
           "surum": "1.0.0",

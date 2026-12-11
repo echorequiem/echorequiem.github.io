@@ -1244,6 +1244,9 @@ body.has-player .ap-scroll { padding-bottom: 150px; }
 .ap-meta .ap-badge { position: static; }
 
 .ap-dls { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 34px; max-width: 1040px; }
+.ap-sums { margin: 12px 2px 0; font-size: 13px; }
+.ap-sums a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; transition: color .4s var(--ease); }
+.ap-sums a:hover { color: var(--text); }
 .ap-dl {
   display: inline-flex; align-items: center; gap: 14px; padding: 14px 26px 14px 20px; border-radius: 20px;
   color: var(--text); background: color-mix(in srgb, var(--c) 26%, var(--chip));
